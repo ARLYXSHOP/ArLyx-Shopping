@@ -17,7 +17,7 @@ h1{font-size:clamp(36px,6vw,62px);line-height:1.08;max-width:800px;margin:18px a
 .hero p{font-size:18px;color:var(--muted);max-width:620px;margin:0 auto 28px;line-height:1.6}
 .wrap{max-width:1180px;margin:auto;padding:58px 5%}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}
 h2{font-size:30px;margin:0 0 8px}.sub{color:var(--muted);margin:0;line-height:1.5}
-.search{width:min(100%,320px);padding:13px 15px;border:1px solid var(--line);border-radius:9px;font-size:14px}
+.search{width:min(100%,320px);padding:13px 15px;border:1px solid var(--line);border-radius:9px;font-size:14px}.sort-select{padding:13px 15px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);font-size:14px;min-width:245px;cursor:pointer}.discover-tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .empty{margin-top:25px;background:var(--bg);border:1px dashed #cbd6e5;border-radius:14px;padding:34px;text-align:center;color:var(--muted);line-height:1.6}
 .about{background:var(--bg)}.about-inner{max-width:900px;margin:auto;text-align:center;padding:58px 5%}
 footer{border-top:1px solid var(--line);padding:28px 5%;text-align:center;color:var(--muted);font-size:13px;line-height:1.7}
@@ -54,7 +54,7 @@ body.drawer-open .drawer{transform:translateX(0)}body.drawer-open .drawer-shade{
 </aside>
 <main>
 <section class="hero"><div class="eyebrow">A smarter way to discover</div><h1>Discover More.<br><span>Shop Smarter.</span></h1><p>Explore useful finds, thoughtful recommendations and product ideas selected to make everyday shopping easier.</p><button class="button" id="heroCategories">Explore categories</button></section>
-<section class="wrap" id="discover"><div class="section-head"><div><div class="eyebrow">Just added</div><h2>New arrivals</h2><p class="sub">Discover the latest products added to ARLYX SHOPPING.</p></div></div><div class="empty">Our newest product discoveries will appear here first, with the latest additions shown at the top.</div></section>
+<section class="wrap" id="discover"><div class="section-head"><div><div class="eyebrow">Just added</div><h2>Discover products</h2><p class="sub">Explore the latest additions or sort products by price.</p></div><div class="discover-tools"><select class="sort-select" id="productSort" aria-label="Sort products"><option value="newest">Newest first</option><option value="price-asc">Lowest price first</option><option value="price-desc">Highest price first</option></select></div></div><div id="productGrid"><div class="empty">Our newest product discoveries will appear here first. Use the sorting option to find the lowest-priced products as soon as products are added.</div></div></section>
 <section class="about" id="about"><div class="about-inner"><h2>Shopping, made clearer.</h2><p class="sub">ARLYX SHOPPING is a discovery platform designed to help you explore products and make informed shopping choices. Some links may be affiliate links. If you buy through them, we may earn a commission at no extra cost to you.</p></div></section>
 </main>
 <footer>© 2026 ARLYX SHOPPING. All rights reserved.<br>As an Amazon Associate, we may earn from qualifying purchases. Product availability and prices are determined by the retailer.</footer>
@@ -65,6 +65,6 @@ function closeDrawer(){document.body.classList.remove('drawer-open');drawer.setA
 openBtn.addEventListener('click',openDrawer);document.getElementById('heroCategories').addEventListener('click',openDrawer);closeBtn.addEventListener('click',closeDrawer);shade.addEventListener('click',closeDrawer);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('drawer-open'))closeDrawer()});
 document.querySelectorAll('.category-link').forEach(a=>a.addEventListener('click',closeDrawer));
-document.getElementById('categorySearch').addEventListener('input',e=>{const q=e.target.value.toLowerCase();document.querySelectorAll('.category-link').forEach(a=>a.style.display=a.innerText.toLowerCase().includes(q)?'':'none')});
+document.getElementById('categorySearch').addEventListener('input',e=>{const q=e.target.value.toLowerCase();document.querySelectorAll('.category-link').forEach(a=>a.style.display=a.innerText.toLowerCase().includes(q)?'':'none')});\n// Sort product cards by price or newest date when catalogue cards are present.\ndocument.getElementById('productSort').addEventListener('change',e=>{const grid=document.getElementById('productGrid');const cards=[...grid.querySelectorAll('.product-card')];const mode=e.target.value;cards.sort((a,b)=>mode==='price-asc'?Number(a.dataset.price)-Number(b.dataset.price):mode==='price-desc'?Number(b.dataset.price)-Number(a.dataset.price):new Date(b.dataset.date||0)-new Date(a.dataset.date||0));cards.forEach(card=>grid.appendChild(card));});
 </script>
 </body></html>
