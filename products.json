@@ -1,1 +1,56 @@
-[]
+[
+  {
+    "title": "Casques Bluetooth sans fil",
+    "category": "technology",
+    "description": "Explorez une sélection de casques sans fil pour écouter de la musique, suivre des podcasts ou travailler. Comparez les modèles, le confort et l’autonomie directement sur Amazon.",
+    "image": "./assets/products/casque.svg",
+    "amazonUrl": "https://www.amazon.fr/s?k=casque+bluetooth+sans+fil&tag=noahstudio-21",
+    "addedAt": "2026-12-25",
+    "badge": "À DÉCOUVRIR"
+  },
+  {
+    "title": "Chargeurs rapides USB-C",
+    "category": "technology",
+    "description": "Découvrez des chargeurs USB-C compacts pour recharger vos appareils au quotidien. Vérifiez la puissance et la compatibilité de chaque modèle avant l’achat.",
+    "image": "./assets/products/chargeur.svg",
+    "amazonUrl": "https://www.amazon.fr/s?k=chargeur+rapide+USB-C&tag=noahstudio-21",
+    "addedAt": "2026-12-25",
+    "badge": "CHOIX PRATIQUE"
+  },
+  {
+    "title": "Batteries externes",
+    "category": "technology",
+    "description": "Gardez de l’énergie lors de vos déplacements avec une batterie externe adaptée à vos appareils. Comparez la capacité, les ports et la puissance de recharge.",
+    "image": "./assets/products/batterie.svg",
+    "amazonUrl": "https://www.amazon.fr/s?k=batterie+externe+power+bank&tag=noahstudio-21",
+    "addedAt": "2026-12-25",
+    "badge": "MOBILITÉ"
+  },
+  {
+    "title": "Friteuses sans huile",
+    "category": "home-living",
+    "description": "Parcourez les friteuses à air chaud pour préparer différents plats avec peu ou pas d’huile ajoutée. Comparez la capacité, les programmes et les dimensions.",
+    "image": "./assets/products/airfryer.svg",
+    "amazonUrl": "https://www.amazon.fr/s?k=friteuse+sans+huile+air+fryer&tag=noahstudio-21",
+    "addedAt": "2026-12-25",
+    "badge": "CUISINE"
+  },
+  {
+    "title": "Aspirateurs robots",
+    "category": "home-living",
+    "description": "Découvrez des robots aspirateurs pour faciliter l’entretien des sols. Comparez les fonctions de navigation, l’autonomie, la station et les caractéristiques de lavage.",
+    "image": "./assets/products/robot.svg",
+    "amazonUrl": "https://www.amazon.fr/s?k=aspirateur+robot&tag=noahstudio-21",
+    "addedAt": "2026-12-25",
+    "badge": "MAISON"
+  },
+  {
+    "title": "Liseuses électroniques",
+    "category": "entertainment",
+    "description": "Explorez les liseuses conçues pour lire vos livres numériques sur un écran dédié. Comparez la taille d’écran, l’éclairage, le stockage et l’étanchéité selon les modèles.",
+    "image": "./assets/products/liseuse.svg",
+    "amazonUrl": "https://www.amazon.fr/s?k=liseuse+electronique+Kindle&tag=noahstudio-21",
+    "addedAt": "2026-12-25",
+    "badge": "LECTURE"
+  }
+]
