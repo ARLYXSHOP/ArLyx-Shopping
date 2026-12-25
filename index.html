@@ -108,8 +108,8 @@ function applyLanguage(lang){
 }
 const languageSelect=document.getElementById("languageSelect");
 const savedLanguage=localStorage.getItem("arlyx-language");
-const browserLanguage=(navigator.language||"en").slice(0,2).toLowerCase();
-languageSelect.value=savedLanguage||(["en","fr","es","de","ar"].includes(browserLanguage)?browserLanguage:"en");
+// English is the default for first-time visitors; a saved manual choice takes priority.
+languageSelect.value=savedLanguage||"en";
 applyLanguage(languageSelect.value);
 languageSelect.addEventListener("change",e=>applyLanguage(e.target.value));
 // Sort product cards by price or newest date when catalogue cards are present.
