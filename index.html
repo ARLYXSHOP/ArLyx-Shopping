@@ -32,7 +32,68 @@ body.drawer-open .drawer{transform:translateX(0)}body.drawer-open .drawer-shade{
 .category-list{overflow:auto;padding:4px 14px 20px}.category-link{display:flex;align-items:center;gap:14px;padding:14px 12px;border-radius:10px;border-bottom:1px solid #f0f3f8;font-weight:700}
 .category-link:hover{background:#eef5ff;color:var(--blue)}.category-icon{width:38px;height:38px;display:grid;place-items:center;background:#eef5ff;border-radius:10px;font-size:20px}.category-link small{display:block;color:var(--muted);font-weight:400;margin-top:4px}
 @media(max-width:900px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.product-grid{grid-template-columns:1fr}.product-image-wrap{height:240px}}@media(max-width:800px){.promo-inner{align-items:flex-start;flex-direction:column}.feature-grid{grid-template-columns:1fr}.promo-inner:after{right:2%;font-size:130px}nav{display:none}.section-head{align-items:stretch;flex-direction:column}.search{width:100%}.hero{padding:60px 6%}}
-.recommend-reset{padding:12px 14px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--blue);font-weight:700;cursor:pointer;font-size:13px}.recommend-reset:hover{background:#eef5ff}</style>
+.recommend-reset{padding:12px 14px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--blue);font-weight:700;cursor:pointer;font-size:13px}.recommend-reset:hover{background:#eef5ff}
+/* Responsive layout refinements: phone, tablet, laptop and wide desktop */
+html{scroll-behavior:smooth;max-width:100%;overflow-x:hidden}
+body{min-width:320px;overflow-x:hidden}
+img,svg{max-width:100%}
+button,select,input{max-width:100%;font:inherit}
+.wrap,.feature-section,.promo{width:100%}
+.product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.product-card{min-width:0}
+.product-card h3,.product-card p{overflow-wrap:anywhere}
+.product-image{display:block}
+@media(min-width:1200px){
+ .hero{padding:clamp(82px,8vw,118px) 6%}
+ .wrap{padding-top:68px;padding-bottom:68px}
+ .product-grid{gap:22px}
+}
+@media(min-width:561px) and (max-width:900px){
+ header{height:auto;min-height:72px;padding:14px 4%;flex-wrap:wrap}
+ .header-actions{margin-left:auto}
+ .product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .feature-card:last-child{grid-column:1/-1}
+ .discover-tools{width:100%}
+ .search{flex:1;min-width:180px}
+ .sort-select{min-width:0;flex:1}
+ .recommend-reset{flex:1}
+ .hero{padding:64px 5%}
+}
+@media(max-width:560px){
+ header{height:auto;min-height:64px;padding:10px 4%;gap:8px;flex-wrap:wrap}
+ .logo{font-size:18px}
+ .header-actions{gap:7px;margin-left:auto}
+ .locale-select{width:112px;min-width:0;padding:9px 6px;font-size:12px}
+ header .button{padding:10px 11px;font-size:12px}
+ .hero{padding:48px 5%}
+ .hero p{font-size:15px}
+ .wrap{padding:38px 4%}
+ .section-head{gap:14px}
+ h2{font-size:25px}
+ .discover-tools{display:grid;grid-template-columns:1fr;width:100%}
+ .discover-tools .search,.discover-tools .sort-select,.discover-tools .recommend-reset{width:100%;min-width:0}
+ .product-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+ .product-image-wrap{height:220px}
+ .product-card-body{padding:15px}
+ .feature-section{padding:32px 4% 8px}
+ .feature-grid{grid-template-columns:1fr}
+ .feature-card:last-child{grid-column:auto}
+ .promo{padding:0 4%;margin-top:18px}
+ .promo-inner{padding:26px 20px}
+ .promo .button{width:100%;text-align:center}
+ #countrySelect{width:100%;min-width:0}
+ footer{padding:22px 4%}
+ .drawer{width:min(360px,90vw)}
+}
+@media(max-width:360px){
+ .logo{font-size:16px}
+ .locale-select{width:100px}
+ header .button{padding:9px 8px;font-size:11px}
+ .hero h1{font-size:34px}
+ .product-image-wrap{height:190px}
+}
+</style>
 </head>
 <body>
 <header><a class="logo" href="#">ARLYX<span>SHOPPING</span></a><nav><a href="#discover">Discover</a><a href="#about">About</a></nav><div class="header-actions"><select class="locale-select" id="languageSelect" aria-label="Choose language"><option value="en">🌐 English</option><option value="fr">🇫🇷 Français</option><option value="es">🇪🇸 Español</option><option value="de">🇩🇪 Deutsch</option><option value="ar">🇸🇦 العربية</option></select><button class="button" id="openDrawer" aria-controls="categoryDrawer" aria-expanded="false">☷ Categories</button></div></header>
