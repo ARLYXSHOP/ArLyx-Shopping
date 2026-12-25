@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="ARLYX SHOPPING helps you discover useful products and shop smarter.">
+<title>Shop Products — ARLYX SHOPPING</title>
+<style>
+:root{--blue:#1769e0;--ink:#14233b;--muted:#64748b;--line:#e7edf5;--bg:#f7f9fc}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}a{color:inherit;text-decoration:none}
+header{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(5%,calc((100% - 1180px)/2));gap:20px;position:relative;z-index:2;background:#fff}
+.logo{font-size:22px;font-weight:800;letter-spacing:.5px}.logo span{color:var(--blue)}nav{display:flex;gap:25px;color:#40516b;font-size:14px}
+.button{display:inline-block;background:var(--blue);color:#fff;padding:13px 20px;border:0;border-radius:9px;font-weight:700;cursor:pointer;font-size:14px}
+.header-actions{display:flex;align-items:center;gap:10px}.locale-select{max-width:145px;padding:10px 9px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font-size:13px}
+.hero{background:linear-gradient(120deg,#eef5ff,#f8fbff 60%,#e9f2ff);padding:82px 6%;text-align:center}.eyebrow{color:var(--blue);font-weight:700;font-size:12px;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(36px,6vw,62px);line-height:1.08;max-width:800px;margin:18px auto;color:#102544}h1 span{color:var(--blue)}
+.hero p{font-size:18px;color:var(--muted);max-width:620px;margin:0 auto 28px;line-height:1.6}
+.wrap{max-width:1180px;margin:auto;padding:58px 5%}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}
+h2{font-size:30px;margin:0 0 8px}.sub{color:var(--muted);margin:0;line-height:1.5}
+.search{width:min(100%,320px);padding:13px 15px;border:1px solid var(--line);border-radius:9px;font-size:14px}.sort-select{padding:13px 15px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);font-size:14px;min-width:245px;cursor:pointer}.discover-tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.category-filter{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 18px}.category-chip{display:inline-flex;align-items:center;gap:8px;padding:9px 13px;border-radius:30px;background:#eef5ff;color:#1758b5;font-size:13px;font-weight:700}.clear-category{border:0;background:transparent;color:var(--blue);font-weight:700;cursor:pointer;font-size:13px}
+.product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.product-card{overflow:hidden;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:0 7px 24px rgba(20,45,80,.06);display:flex;flex-direction:column;min-width:0;transition:transform .2s,box-shadow .2s}.product-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(20,45,80,.11)}.product-image-wrap{height:220px;background:#f2f6fc;position:relative;overflow:hidden}.product-image{width:100%;height:100%;object-fit:contain;padding:12px}.product-badge{position:absolute;top:12px;left:12px;border-radius:20px;background:#e8f1ff;color:#1758b5;padding:6px 10px;font-size:11px;font-weight:800}.product-card-body{padding:18px;display:flex;flex:1;flex-direction:column}.product-card-category{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--blue);font-weight:800}.product-card h3{font-size:18px;line-height:1.35;margin:8px 0}.product-card p{font-size:14px;line-height:1.55;color:var(--muted);margin:0 0 18px}.product-card .button{margin-top:auto;text-align:center}.empty{margin-top:25px;background:var(--bg);border:1px dashed #cbd6e5;border-radius:14px;padding:34px;text-align:center;color:var(--muted);line-height:1.6}
+.promo{max-width:1180px;margin:28px auto 0;padding:0 5%}.promo-inner{position:relative;overflow:hidden;border-radius:20px;padding:36px clamp(24px,5vw,58px);background:linear-gradient(115deg,#102544,#1769e0);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:24px}.promo-inner:after{content:"✦";position:absolute;right:18%;top:-50px;font-size:190px;color:rgba(255,255,255,.08)}.promo-copy{position:relative;z-index:1;max-width:620px}.promo .eyebrow{color:#bcd6ff}.promo h2{font-size:clamp(25px,4vw,38px);margin:10px 0;color:#fff}.promo p{color:#e1ebff;line-height:1.6;margin:0}.promo .button{background:#fff;color:#1458bd;position:relative;z-index:1;white-space:nowrap}.feature-section{max-width:1180px;margin:auto;padding:42px 5% 10px}.feature-head{margin-bottom:18px}.feature-head h2{margin:7px 0}.feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.feature-card{border:1px solid var(--line);border-radius:15px;padding:22px;background:#fff;min-height:145px;box-shadow:0 5px 18px rgba(20,45,80,.04)}.feature-badge{display:inline-block;border-radius:20px;padding:6px 10px;font-size:11px;font-weight:800;letter-spacing:.5px;background:#fff2d9;color:#a45b00}.feature-card h3{margin:15px 0 7px;font-size:18px}.feature-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}.feature-card.hot{background:linear-gradient(145deg,#fff8f2,#fff);border-color:#ffe2c7}.feature-card.new{background:linear-gradient(145deg,#f0f6ff,#fff);border-color:#d9e8ff}.feature-card.deal{background:linear-gradient(145deg,#f3fff8,#fff);border-color:#d8f2e3}.feature-badge.hot-badge{background:#ffe8e8;color:#c13232}.feature-badge.new-badge{background:#e8f1ff;color:#1769e0}.feature-badge.deal-badge{background:#e5f8ed;color:#187344}
+.about{background:var(--bg)}.about-inner{max-width:900px;margin:auto;text-align:center;padding:58px 5%}
+footer{border-top:1px solid var(--line);padding:28px 5%;text-align:center;color:var(--muted);font-size:13px;line-height:1.7}
+/* Left-to-right category drawer */
+.drawer-shade{position:fixed;inset:0;background:rgba(12,25,45,.42);z-index:10;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.drawer{position:fixed;z-index:11;inset:0 auto 0 0;width:min(390px,88vw);background:#fff;box-shadow:12px 0 35px rgba(15,35,65,.16);transform:translateX(-105%);transition:transform .3s ease;display:flex;flex-direction:column}
+body.drawer-open .drawer{transform:translateX(0)}body.drawer-open .drawer-shade{opacity:1;visibility:visible}body.drawer-open{overflow:hidden}
+.drawer-head{padding:22px 22px 17px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+.drawer-title{font-size:20px;font-weight:800}.close-drawer{border:0;background:#f0f4fa;border-radius:50%;width:38px;height:38px;font-size:22px;cursor:pointer;color:var(--ink)}
+.drawer-search{margin:17px 18px 10px;padding:13px 14px;border:1px solid var(--line);border-radius:9px;font-size:14px}
+.category-list{overflow:auto;padding:4px 14px 20px}.category-link{display:flex;align-items:center;gap:14px;padding:14px 12px;border-radius:10px;border-bottom:1px solid #f0f3f8;font-weight:700}
+.category-link:hover{background:#eef5ff;color:var(--blue)}.category-icon{width:38px;height:38px;display:grid;place-items:center;background:#eef5ff;border-radius:10px;font-size:20px}.category-link small{display:block;color:var(--muted);font-weight:400;margin-top:4px}
+@media(max-width:900px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.product-grid{grid-template-columns:1fr}.product-image-wrap{height:240px}}@media(max-width:800px){.promo-inner{align-items:flex-start;flex-direction:column}.feature-grid{grid-template-columns:1fr}.promo-inner:after{right:2%;font-size:130px}nav{display:none}.section-head{align-items:stretch;flex-direction:column}.search{width:100%}.hero{padding:60px 6%}}
+.recommend-reset{padding:12px 14px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--blue);font-weight:700;cursor:pointer;font-size:13px}.recommend-reset:hover{background:#eef5ff}
+/* Responsive layout refinements: phone, tablet, laptop and wide desktop */
+html{scroll-behavior:smooth;max-width:100%;overflow-x:hidden}
+body{min-width:320px;overflow-x:hidden}
+img,svg{max-width:100%}
+button,select,input{max-width:100%;font:inherit}
+.wrap,.feature-section,.promo{width:100%}
+.product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.product-card{min-width:0}
+.product-card h3,.product-card p{overflow-wrap:anywhere}
+.product-image{display:block}
+@media(min-width:1200px){
+ .hero{padding:clamp(82px,8vw,118px) 6%}
+ .wrap{padding-top:68px;padding-bottom:68px}
+ .product-grid{gap:22px}
+}
+@media(min-width:561px) and (max-width:900px){
+ header{height:auto;min-height:72px;padding:14px 4%;flex-wrap:wrap}
+ .header-actions{margin-left:auto}
+ .product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .feature-card:last-child{grid-column:1/-1}
+ .discover-tools{width:100%}
+ .search{flex:1;min-width:180px}
+ .sort-select{min-width:0;flex:1}
+ .recommend-reset{flex:1}
+ .hero{padding:64px 5%}
+}
+@media(max-width:560px){
+ header{height:auto;min-height:64px;padding:10px 4%;gap:8px;flex-wrap:wrap}
+ .logo{font-size:18px}
+ .header-actions{gap:7px;margin-left:auto}
+ .locale-select{width:112px;min-width:0;padding:9px 6px;font-size:12px}
+ header .button{padding:10px 11px;font-size:12px}
+ .hero{padding:48px 5%}
+ .hero p{font-size:15px}
+ .wrap{padding:38px 4%}
+ .section-head{gap:14px}
+ h2{font-size:25px}
+ .discover-tools{display:grid;grid-template-columns:1fr;width:100%}
+ .discover-tools .search,.discover-tools .sort-select,.discover-tools .recommend-reset{width:100%;min-width:0}
+ .product-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+ .product-image-wrap{height:220px}
+ .product-card-body{padding:15px}
+ .feature-section{padding:32px 4% 8px}
+ .feature-grid{grid-template-columns:1fr}
+ .feature-card:last-child{grid-column:auto}
+ .promo{padding:0 4%;margin-top:18px}
+ .promo-inner{padding:26px 20px}
+ .promo .button{width:100%;text-align:center}
+ #countrySelect{width:100%;min-width:0}
+ footer{padding:22px 4%}
+ .drawer{width:min(360px,90vw)}
+}
+@media(max-width:360px){
+ .logo{font-size:16px}
+ .locale-select{width:100px}
+ header .button{padding:9px 8px;font-size:11px}
+ .hero h1{font-size:34px}
+ .product-image-wrap{height:190px}
+}
+</style>
+</head>
+<body>
+<header><a class="logo" href="./index.html">ARLYX<span>SHOPPING</span></a><nav><a href="./index.html">Home</a><a href="#discover">Products</a><a href="#about">About</a></nav><div class="header-actions"><select class="locale-select" id="languageSelect" aria-label="Choose language"><option value="en">🌐 English</option><option value="fr">🇫🇷 Français</option><option value="es">🇪🇸 Español</option><option value="de">🇩🇪 Deutsch</option><option value="ar">🇸🇦 العربية</option></select><button class="button" id="openDrawer" aria-controls="categoryDrawer" aria-expanded="false">☷ Categories</button></div></header>
+<div class="drawer-shade" id="drawerShade"></div>
+<aside class="drawer" id="categoryDrawer" aria-label="Shop categories" aria-hidden="true">
+ <div class="drawer-head"><div class="drawer-title">Explore categories</div><button class="close-drawer" id="closeDrawer" aria-label="Close categories">×</button></div>
+ <input class="drawer-search" id="categorySearch" type="search" placeholder="Search categories..." aria-label="Search categories">
+ <div class="category-list" id="categoryList">
+  <a class="category-link" href="#discover" data-category="home-living"><span class="category-icon">⌂</span><span>Home & Living<small>Everyday home finds</small></span></a>
+  <a class="category-link" href="#discover" data-category="technology"><span class="category-icon">✦</span><span>Technology<small>Smart tech and gadgets</small></span></a>
+  <a class="category-link" href="#discover" data-category="beauty"><span class="category-icon">◈</span><span>Beauty<small>Care and beauty ideas</small></span></a>
+  <a class="category-link" href="#discover" data-category="fashion"><span class="category-icon">♧</span><span>Fashion<small>Style and accessories</small></span></a>
+  <a class="category-link" href="#discover" data-category="sports-outdoors"><span class="category-icon">⚽</span><span>Sports & Outdoors<small>Active lifestyle essentials</small></span></a>
+  <a class="category-link" href="#discover" data-category="office"><span class="category-icon">▣</span><span>Office<small>Work and study tools</small></span></a>
+  <a class="category-link" href="#discover" data-category="entertainment"><span class="category-icon">♫</span><span>Entertainment<small>Audio and leisure</small></span></a>
+  <a class="category-link" href="#discover" data-category="wellness"><span class="category-icon">♡</span><span>Wellness<small>Daily wellness essentials</small></span></a>
+  <a class="category-link" href="#discover" data-category="garden"><span class="category-icon">♧</span><span>Garden<small>Garden and outdoor living</small></span></a>
+  <a class="category-link" href="#discover" data-category="travel"><span class="category-icon">✈</span><span>Travel<small>Travel accessories</small></span></a>
+ </div>
+</aside>
+<main>
+<section class="hero"><div class="eyebrow">A smarter way to discover</div><h1>Discover More.<br><span>Shop Smarter.</span></h1><p>Explore useful finds, thoughtful recommendations and product ideas selected to make everyday shopping easier.</p><button class="button" id="heroCategories">Explore categories</button></section>
+<section class="promo" aria-label="Shopping highlights"><div class="promo-inner"><div class="promo-copy"><div class="eyebrow">Smart finds. Better choices.</div><h2>Find something worth discovering.</h2><p>Explore hand-picked product ideas, compare prices and spot useful finds for everyday life.</p></div><button class="button" id="promoExplore">Explore products&nbsp; →</button></div></section>
+<section class="feature-section" aria-label="Featured collections"><div class="feature-head"><div class="eyebrow">Explore the highlights</div><h2>What are you looking for?</h2><p class="sub">Quick ways to discover products across the store.</p></div><div class="feature-grid"><article class="feature-card deal"><span class="feature-badge deal-badge">BEST DEALS</span><h3>Deals worth checking</h3><p>Browse products selected for their value. Prices are shown on the retailer's page.</p></article><article class="feature-card hot"><span class="feature-badge hot-badge">HOT PICKS</span><h3>Popular discoveries</h3><p>Explore interesting finds and useful products from across our categories.</p></article><article class="feature-card new"><span class="feature-badge new-badge">JUST ADDED</span><h3>Fresh arrivals</h3><p>See the newest additions first and discover what is new in the store.</p></article></div></section>
+<section class="wrap" id="discover"><div class="section-head"><div><div class="eyebrow">Just added</div><h2>Discover products</h2><p class="sub">Explore the latest additions or sort products by price.</p></div><div class="discover-tools"><input class="search" id="productSearch" type="search" placeholder="Search products..." aria-label="Search products"><select class="sort-select" id="productSort" aria-label="Sort products"><option value="newest">Newest first</option><option value="price-asc">Lowest price first</option><option value="price-desc">Highest price first</option></select><button class="recommend-reset" id="resetRecommendations" type="button">Reset my recommendations</button></div></div><div class="category-filter" id="activeCategoryBar" hidden><span class="category-chip" id="activeCategoryLabel"></span><button class="clear-category" id="clearCategory">Show all products</button></div><div id="productGrid"><div class="empty">Our newest product discoveries will appear here first. Use the sorting option to find the lowest-priced products as soon as products are added.</div></div></section>
+<section class="wrap" id="customer-help" style="padding-top:24px"><div class="feature-head"><div class="eyebrow">Here to help</div><h2>Shopping made easier</h2><p class="sub">Choose your language, search products and select your shopping region. Purchases and delivery are completed by the retailer.</p></div><div class="feature-grid"><article class="feature-card"><h3>🔎 Find what you need</h3><p>Search the catalogue and sort by newest or price.</p></article><article class="feature-card"><h3>🌍 Shop for your region</h3><p>Choose your preferred country or Amazon marketplace when product links are added.</p></article><article class="feature-card"><h3>ℹ️ Clear information</h3><p>Check the retailer page for current price, availability, delivery and returns.</p></article></div><label for="countrySelect" style="display:block;margin-top:22px;font-weight:700">Shopping country / marketplace</label><select class="sort-select" id="countrySelect" style="margin-top:9px"><option value="US">United States — Amazon.com</option><option value="GB">United Kingdom — Amazon.co.uk</option><option value="AE">United Arab Emirates — Amazon.ae</option><option value="FR">France — Amazon.fr</option><option value="DE">Germany — Amazon.de</option><option value="ES">Spain — Amazon.es</option><option value="CA">Canada — Amazon.ca</option><option value="JP">Japan — Amazon.co.jp</option><option value="IN">India — Amazon.in</option></select></section>
+<section class="about" id="about"><div class="about-inner"><h2>Shopping, made clearer.</h2><p class="sub">ARLYX SHOPPING is a discovery platform designed to help you explore products and make informed shopping choices. Some links may be affiliate links. If you buy through them, we may earn a commission at no extra cost to you.</p></div></section>
+</main>
+<footer>© 2026 ARLYX SHOPPING. All rights reserved.<br>As an Amazon Associate, we may earn from qualifying purchases. Product availability and prices are determined by the retailer.</footer>
+<script>
+const openBtn=document.getElementById('openDrawer'),closeBtn=document.getElementById('closeDrawer'),shade=document.getElementById('drawerShade'),drawer=document.getElementById('categoryDrawer');
+function openDrawer(){document.body.classList.add('drawer-open');drawer.setAttribute('aria-hidden','false');openBtn.setAttribute('aria-expanded','true');closeBtn.focus()}
+function closeDrawer(){document.body.classList.remove('drawer-open');drawer.setAttribute('aria-hidden','true');openBtn.setAttribute('aria-expanded','false');openBtn.focus()}
+openBtn.addEventListener('click',openDrawer);document.getElementById('heroCategories').addEventListener('click',openDrawer);document.getElementById('promoExplore').addEventListener('click',()=>document.getElementById('discover').scrollIntoView({behavior:'smooth'}));closeBtn.addEventListener('click',closeDrawer);shade.addEventListener('click',closeDrawer);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('drawer-open'))closeDrawer()});
+document.querySelectorAll('.category-link').forEach(a=>a.addEventListener('click',closeDrawer));
+document.getElementById('categorySearch').addEventListener('input',e=>{const q=e.target.value.toLowerCase();document.querySelectorAll('.category-link').forEach(a=>a.style.display=a.innerText.toLowerCase().includes(q)?'':'none')});
+// Complete interface translations. The visitor's choice is saved; browser language is only the first-visit default.
+const translations={
+en:{navDiscover:"Discover",navAbout:"About",categories:"Categories",drawerTitle:"Explore categories",drawerSearch:"Search categories...",heroEyebrow:"A smarter way to discover",heroTitle:"Discover More.",heroTitle2:"Shop Smarter.",heroText:"Explore useful finds, thoughtful recommendations and product ideas selected to make everyday shopping easier.",explore:"Explore categories",promoEyebrow:"Smart finds. Better choices.",promoTitle:"Find something worth discovering.",promoText:"Explore hand-picked product ideas, compare prices and spot useful finds for everyday life.",promoButton:"Explore products →",featureEyebrow:"Explore the highlights",featureTitle:"What are you looking for?",featureSub:"Quick ways to discover products across the store.",dealBadge:"BEST DEALS",dealTitle:"Deals worth checking",dealText:"Browse products selected for their value. Prices are shown on the retailer's page.",hotBadge:"HOT PICKS",hotTitle:"Popular discoveries",hotText:"Explore interesting finds and useful products from across our categories.",newBadge:"JUST ADDED",newTitle:"Fresh arrivals",newText:"See the newest additions first and discover what is new in the store.",discoverEyebrow:"Just added",discoverTitle:"Discover products",discoverSub:"Explore the latest additions or sort products by price.",searchProducts:"Search products...",newest:"Newest first",low:"Lowest price first",high:"Highest price first",empty:"Our newest product discoveries will appear here first. Use search and sorting to find what you need.",helpEyebrow:"Here to help",helpTitle:"Shopping made easier",helpSub:"Choose your language, search products and select your shopping region. Purchases and delivery are completed by the retailer.",helpFind:"🔎 Find what you need",helpFindText:"Search the catalogue and sort by newest or price.",helpRegion:"🌍 Shop for your region",helpRegionText:"Choose your preferred country or Amazon marketplace when product links are added.",helpInfo:"ℹ️ Clear information",helpInfoText:"Check the retailer page for current price, availability, delivery and returns.",countryLabel:"Shopping country / marketplace",aboutTitle:"Shopping, made clearer.",aboutText:"ARLYX SHOPPING is a discovery platform designed to help you explore products and make informed shopping choices. Some links may be affiliate links. If you buy through them, we may earn a commission at no extra cost to you.",footer:"© 2026 ARLYX SHOPPING. All rights reserved.<br>As an Amazon Associate, we may earn from qualifying purchases. Product availability and prices are determined by the retailer.",categoriesList:[["Home & Living","Everyday home finds"],["Technology","Smart tech and gadgets"],["Beauty","Care and beauty ideas"],["Fashion","Style and accessories"],["Sports & Outdoors","Active lifestyle essentials"],["Office","Work and study tools"],["Entertainment","Audio and leisure"],["Wellness","Daily wellness essentials"],["Garden","Garden and outdoor living"],["Travel","Travel accessories"]],countries:["United States — Amazon.com","United Kingdom — Amazon.co.uk","United Arab Emirates — Amazon.ae","France — Amazon.fr","Germany — Amazon.de","Spain — Amazon.es","Canada — Amazon.ca","Japan — Amazon.co.jp","India — Amazon.in"]},
+fr:{navDiscover:"Découvrir",navAbout:"À propos",categories:"Catégories",drawerTitle:"Explorer les catégories",drawerSearch:"Rechercher une catégorie...",heroEyebrow:"Une façon plus intelligente de découvrir",heroTitle:"Découvrez plus.",heroTitle2:"Achetez mieux.",heroText:"Explorez des trouvailles utiles, des recommandations réfléchies et des idées de produits pour simplifier vos achats au quotidien.",explore:"Explorer les catégories",promoEyebrow:"Bonnes trouvailles. Meilleurs choix.",promoTitle:"Trouvez votre prochaine découverte.",promoText:"Explorez des idées de produits sélectionnées, comparez les prix et trouvez des articles utiles au quotidien.",promoButton:"Voir les produits →",featureEyebrow:"À la une",featureTitle:"Que recherchez-vous ?",featureSub:"Des raccourcis pour découvrir les produits de la boutique.",dealBadge:"BONNES AFFAIRES",dealTitle:"Offres à découvrir",dealText:"Parcourez des produits sélectionnés pour leur rapport qualité-prix. Les prix sont affichés sur le site du vendeur.",hotBadge:"COUPS DE CŒUR",hotTitle:"Découvertes populaires",hotText:"Découvrez des trouvailles intéressantes et des produits utiles dans toutes nos catégories.",newBadge:"NOUVEAUTÉS",newTitle:"Dernières nouveautés",newText:"Découvrez d'abord les derniers ajouts à la boutique.",discoverEyebrow:"Nouveautés",discoverTitle:"Découvrir les produits",discoverSub:"Explorez les derniers ajouts ou triez les produits par prix.",searchProducts:"Rechercher des produits...",newest:"Plus récents",low:"Prix croissant",high:"Prix décroissant",empty:"Nos nouvelles découvertes apparaîtront ici. Utilisez la recherche et le tri pour trouver ce qu'il vous faut.",helpEyebrow:"Besoin d'aide ?",helpTitle:"Vos achats en toute simplicité",helpSub:"Choisissez votre langue, recherchez des produits et sélectionnez votre région. Les achats et la livraison sont assurés par le vendeur.",helpFind:"🔎 Trouvez ce qu'il vous faut",helpFindText:"Recherchez dans le catalogue et triez par date ou par prix.",helpRegion:"🌍 Achetez dans votre région",helpRegionText:"Choisissez votre pays ou votre boutique Amazon préférée lorsque les liens produits seront ajoutés.",helpInfo:"ℹ️ Des informations claires",helpInfoText:"Consultez le site du vendeur pour connaître le prix, la disponibilité, la livraison et les retours.",countryLabel:"Pays / boutique de shopping",aboutTitle:"Acheter en toute clarté.",aboutText:"ARLYX SHOPPING est une plateforme de découverte qui vous aide à explorer des produits et à faire des choix éclairés. Certains liens peuvent être affiliés. Si vous effectuez un achat via ces liens, nous pouvons recevoir une commission sans frais supplémentaires pour vous.",footer:"© 2026 ARLYX SHOPPING. Tous droits réservés.<br>En tant que partenaire Amazon, nous pouvons percevoir une commission sur les achats éligibles. Les prix et la disponibilité sont déterminés par le vendeur.",categoriesList:[["Maison & quotidien","Trouvailles pour la maison"],["Technologie","Technologies et gadgets"],["Beauté","Soins et beauté"],["Mode","Style et accessoires"],["Sports & plein air","Essentiels pour les activités"],["Bureau","Outils de travail et d'étude"],["Divertissement","Audio et loisirs"],["Bien-être","Essentiels du bien-être"],["Jardin","Jardin et extérieur"],["Voyage","Accessoires de voyage"]],countries:["États-Unis — Amazon.com","Royaume-Uni — Amazon.co.uk","Émirats arabes unis — Amazon.ae","France — Amazon.fr","Allemagne — Amazon.de","Espagne — Amazon.es","Canada — Amazon.ca","Japon — Amazon.co.jp","Inde — Amazon.in"]},
+es:{navDiscover:"Descubrir",navAbout:"Acerca de",categories:"Categorías",drawerTitle:"Explorar categorías",drawerSearch:"Buscar categorías...",heroEyebrow:"Una forma más inteligente de descubrir",heroTitle:"Descubre más.",heroTitle2:"Compra mejor.",heroText:"Explora hallazgos útiles, recomendaciones cuidadas e ideas de productos para facilitar tus compras diarias.",explore:"Explorar categorías",promoEyebrow:"Grandes hallazgos. Mejores elecciones.",promoTitle:"Encuentra algo que merezca la pena descubrir.",promoText:"Explora ideas de productos seleccionadas, compara precios y encuentra artículos útiles para cada día.",promoButton:"Explorar productos →",featureEyebrow:"Lo más destacado",featureTitle:"¿Qué estás buscando?",featureSub:"Formas rápidas de descubrir productos en la tienda.",dealBadge:"MEJORES OFERTAS",dealTitle:"Ofertas que vale la pena ver",dealText:"Descubre productos seleccionados por su valor. Los precios aparecen en la página del vendedor.",hotBadge:"MÁS DESTACADOS",hotTitle:"Descubrimientos populares",hotText:"Explora hallazgos interesantes y productos útiles de todas nuestras categorías.",newBadge:"RECIÉN AÑADIDOS",newTitle:"Novedades",newText:"Consulta primero las últimas incorporaciones a la tienda.",discoverEyebrow:"Recién añadidos",discoverTitle:"Descubrir productos",discoverSub:"Explora las últimas novedades u ordena los productos por precio.",searchProducts:"Buscar productos...",newest:"Más recientes",low:"Precio más bajo",high:"Precio más alto",empty:"Aquí aparecerán nuestros nuevos productos. Usa la búsqueda y el orden para encontrar lo que necesitas.",helpEyebrow:"Estamos para ayudarte",helpTitle:"Comprar es más fácil",helpSub:"Elige tu idioma, busca productos y selecciona tu región. El vendedor gestiona las compras y la entrega.",helpFind:"🔎 Encuentra lo que necesitas",helpFindText:"Busca en el catálogo y ordena por fecha o precio.",helpRegion:"🌍 Compra para tu región",helpRegionText:"Elige tu país o tienda de Amazon preferida cuando se añadan los enlaces de productos.",helpInfo:"ℹ️ Información clara",helpInfoText:"Consulta la página del vendedor para conocer el precio, la disponibilidad, la entrega y las devoluciones.",countryLabel:"País / tienda de compras",aboutTitle:"Comprar con más claridad.",aboutText:"ARLYX SHOPPING es una plataforma de descubrimiento que te ayuda a explorar productos y tomar decisiones informadas. Algunos enlaces pueden ser de afiliados. Si compras a través de ellos, podemos recibir una comisión sin coste adicional para ti.",footer:"© 2026 ARLYX SHOPPING. Todos los derechos reservados.<br>Como asociado de Amazon, podemos recibir comisiones por compras que cumplan los requisitos. El vendedor determina los precios y la disponibilidad.",categoriesList:[["Hogar y vida","Ideas útiles para el hogar"],["Tecnología","Tecnología inteligente y gadgets"],["Belleza","Cuidado y belleza"],["Moda","Estilo y accesorios"],["Deportes y aire libre","Artículos para un estilo activo"],["Oficina","Herramientas para trabajar y estudiar"],["Entretenimiento","Audio y ocio"],["Bienestar","Artículos para el bienestar diario"],["Jardín","Jardín y exteriores"],["Viajes","Accesorios de viaje"]],countries:["Estados Unidos — Amazon.com","Reino Unido — Amazon.co.uk","Emiratos Árabes Unidos — Amazon.ae","Francia — Amazon.fr","Alemania — Amazon.de","España — Amazon.es","Canadá — Amazon.ca","Japón — Amazon.co.jp","India — Amazon.in"]},
+de:{navDiscover:"Entdecken",navAbout:"Über uns",categories:"Kategorien",drawerTitle:"Kategorien entdecken",drawerSearch:"Kategorien suchen...",heroEyebrow:"Cleverer entdecken",heroTitle:"Mehr entdecken.",heroTitle2:"Smarter einkaufen.",heroText:"Entdecke nützliche Fundstücke, sorgfältige Empfehlungen und Produktideen, die den Alltagseinkauf einfacher machen.",explore:"Kategorien entdecken",promoEyebrow:"Gute Fundstücke. Bessere Entscheidungen.",promoTitle:"Finde etwas, das es wert ist, entdeckt zu werden.",promoText:"Entdecke ausgewählte Produktideen, vergleiche Preise und finde Nützliches für den Alltag.",promoButton:"Produkte entdecken →",featureEyebrow:"Unsere Highlights",featureTitle:"Wonach suchst du?",featureSub:"Entdecke Produkte aus dem gesamten Shop auf schnellen Wegen.",dealBadge:"TOP-ANGEBOTE",dealTitle:"Angebote zum Entdecken",dealText:"Entdecke Produkte mit gutem Preis-Leistungs-Verhältnis. Preise stehen auf der Händlerseite.",hotBadge:"BELIEBTE TIPPS",hotTitle:"Beliebte Entdeckungen",hotText:"Entdecke interessante Fundstücke und nützliche Produkte aus allen Kategorien.",newBadge:"NEU HINZUGEFÜGT",newTitle:"Neu eingetroffen",newText:"Sieh dir zuerst die neuesten Ergänzungen im Shop an.",discoverEyebrow:"Neu hinzugefügt",discoverTitle:"Produkte entdecken",discoverSub:"Entdecke Neuheiten oder sortiere Produkte nach Preis.",searchProducts:"Produkte suchen...",newest:"Neueste zuerst",low:"Niedrigster Preis zuerst",high:"Höchster Preis zuerst",empty:"Neue Produktentdeckungen erscheinen hier. Nutze Suche und Sortierung, um das Passende zu finden.",helpEyebrow:"Wir helfen gern",helpTitle:"Einfacher einkaufen",helpSub:"Wähle deine Sprache, suche Produkte und lege deine Einkaufsregion fest. Kauf und Lieferung erfolgen durch den Händler.",helpFind:"🔎 Finde, was du brauchst",helpFindText:"Durchsuche den Katalog und sortiere nach Datum oder Preis.",helpRegion:"🌍 Einkaufen in deiner Region",helpRegionText:"Wähle dein Land oder deinen Amazon-Marktplatz, sobald Produktlinks verfügbar sind.",helpInfo:"ℹ️ Klare Informationen",helpInfoText:"Aktuelle Preise, Verfügbarkeit, Lieferung und Rückgabe findest du auf der Händlerseite.",countryLabel:"Einkaufsland / Marktplatz",aboutTitle:"Klarer einkaufen.",aboutText:"ARLYX SHOPPING ist eine Entdeckungsplattform, die dir hilft, Produkte zu erkunden und fundierte Kaufentscheidungen zu treffen. Einige Links können Affiliate-Links sein. Wenn du darüber einkaufst, erhalten wir möglicherweise eine Provision ohne zusätzliche Kosten für dich.",footer:"© 2026 ARLYX SHOPPING. Alle Rechte vorbehalten.<br>Als Amazon-Partner verdienen wir möglicherweise an qualifizierten Käufen. Preise und Verfügbarkeit werden vom Händler festgelegt.",categoriesList:[["Haus & Wohnen","Nützliche Ideen für Zuhause"],["Technologie","Smarte Technik und Gadgets"],["Beauty","Pflege und Schönheit"],["Mode","Stil und Accessoires"],["Sport & Outdoor","Ausrüstung für einen aktiven Alltag"],["Büro","Werkzeuge für Arbeit und Lernen"],["Unterhaltung","Audio und Freizeit"],["Wohlbefinden","Produkte für das tägliche Wohlbefinden"],["Garten","Garten und Außenbereich"],["Reisen","Reisezubehör"]],countries:["USA — Amazon.com","Vereinigtes Königreich — Amazon.co.uk","Vereinigte Arabische Emirate — Amazon.ae","Frankreich — Amazon.fr","Deutschland — Amazon.de","Spanien — Amazon.es","Kanada — Amazon.ca","Japan — Amazon.co.jp","Indien — Amazon.in"]},
+ar:{navDiscover:"اكتشف",navAbout:"من نحن",categories:"الفئات",drawerTitle:"استكشف الفئات",drawerSearch:"ابحث عن الفئات...",heroEyebrow:"طريقة أذكى للاكتشاف",heroTitle:"اكتشف المزيد.",heroTitle2:"تسوّق بذكاء.",heroText:"اكتشف منتجات مفيدة وتوصيات مختارة وأفكاراً تجعل التسوق اليومي أسهل.",explore:"استكشف الفئات",promoEyebrow:"اكتشافات ذكية. خيارات أفضل.",promoTitle:"اعثر على شيء يستحق الاكتشاف.",promoText:"استكشف أفكار منتجات مختارة وقارن الأسعار واعثر على منتجات مفيدة لحياتك اليومية.",promoButton:"استكشف المنتجات ←",featureEyebrow:"أبرز الاختيارات",featureTitle:"ما الذي تبحث عنه؟",featureSub:"طرق سريعة لاكتشاف المنتجات في المتجر.",dealBadge:"أفضل العروض",dealTitle:"عروض تستحق الاطلاع",dealText:"تصفح المنتجات المختارة لقيمتها. تظهر الأسعار على صفحة البائع.",hotBadge:"اختيارات مميزة",hotTitle:"اكتشافات شائعة",hotText:"اكتشف منتجات مفيدة ومميزة من مختلف الفئات.",newBadge:"أضيف حديثاً",newTitle:"أحدث المنتجات",newText:"شاهد أحدث الإضافات إلى المتجر أولاً.",discoverEyebrow:"أضيف حديثاً",discoverTitle:"اكتشف المنتجات",discoverSub:"استكشف أحدث الإضافات أو رتّب المنتجات حسب السعر.",searchProducts:"ابحث عن المنتجات...",newest:"الأحدث أولاً",low:"الأقل سعراً أولاً",high:"الأعلى سعراً أولاً",empty:"ستظهر أحدث المنتجات هنا. استخدم البحث والترتيب للعثور على ما تحتاجه.",helpEyebrow:"نحن هنا للمساعدة",helpTitle:"تسوّق بسهولة أكبر",helpSub:"اختر لغتك وابحث عن المنتجات وحدد منطقة التسوق. يتولى البائع إتمام الشراء والتوصيل.",helpFind:"🔎 اعثر على ما تحتاجه",helpFindText:"ابحث في الكتالوج ورتّب حسب التاريخ أو السعر.",helpRegion:"🌍 تسوّق حسب منطقتك",helpRegionText:"اختر بلدك أو متجر أمازون المفضل عند إضافة روابط المنتجات.",helpInfo:"ℹ️ معلومات واضحة",helpInfoText:"راجع صفحة البائع لمعرفة السعر والتوفر والتوصيل والإرجاع.",countryLabel:"بلد التسوق / متجر أمازون",aboutTitle:"تسوّق بمعلومات أوضح.",aboutText:"ARLYX SHOPPING منصة لاكتشاف المنتجات تساعدك على استكشاف الخيارات واتخاذ قرارات شراء مدروسة. قد تتضمن بعض الروابط روابط تسويق بالعمولة. إذا اشتريت من خلالها فقد نحصل على عمولة دون تكلفة إضافية عليك.",footer:"© 2026 ARLYX SHOPPING. جميع الحقوق محفوظة.<br>بصفتنا شريكاً لأمازون، قد نحصل على عمولة من المشتريات المؤهلة. يحدد البائع الأسعار ومدى التوفر.",categoriesList:[["المنزل والمعيشة","اكتشافات مفيدة للمنزل"],["التكنولوجيا","تقنيات ذكية وأجهزة"],["الجمال","العناية والجمال"],["الأزياء","الأناقة والإكسسوارات"],["الرياضة والهواء الطلق","مستلزمات نمط الحياة النشط"],["المكتب","أدوات العمل والدراسة"],["الترفيه","الصوت وأوقات الفراغ"],["العافية","مستلزمات العناية اليومية"],["الحديقة","الحديقة والمساحات الخارجية"],["السفر","إكسسوارات السفر"]],countries:["الولايات المتحدة — Amazon.com","المملكة المتحدة — Amazon.co.uk","الإمارات العربية المتحدة — Amazon.ae","فرنسا — Amazon.fr","ألمانيا — Amazon.de","إسبانيا — Amazon.es","كندا — Amazon.ca","اليابان — Amazon.co.jp","الهند — Amazon.in"]}
+};
+const categoryIcons=["⌂","✦","◈","♧","⚽","▣","♫","♡","♧","✈"];
+function applyLanguage(lang){
+ const t=translations[lang]||translations.en;
+ document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+ const set=(selector,value)=>{const el=document.querySelector(selector);if(el)el.textContent=value};
+ set("nav a[href='#discover']",t.navDiscover);set("nav a[href='#about']",t.navAbout);
+ set("#openDrawer","☷ "+t.categories);set(".drawer-title",t.drawerTitle);
+ const ds=document.getElementById("categorySearch");ds.placeholder=t.drawerSearch;ds.setAttribute("aria-label",t.drawerSearch);
+ set(".hero .eyebrow",t.heroEyebrow);
+ const h1=document.querySelector(".hero h1");h1.innerHTML=t.heroTitle+"<br><span>"+t.heroTitle2+"</span>";
+ set(".hero p",t.heroText);set("#heroCategories",t.explore);
+ set(".promo .eyebrow",t.promoEyebrow);set(".promo h2",t.promoTitle);set(".promo p",t.promoText);set("#promoExplore",t.promoButton);
+ set(".feature-section .eyebrow",t.featureEyebrow);set(".feature-head h2",t.featureTitle);set(".feature-head .sub",t.featureSub);
+ const cards=document.querySelectorAll(".feature-card");
+ [[t.dealBadge,t.dealTitle,t.dealText],[t.hotBadge,t.hotTitle,t.hotText],[t.newBadge,t.newTitle,t.newText]].forEach((v,i)=>{if(cards[i]){cards[i].querySelector(".feature-badge").textContent=v[0];cards[i].querySelector("h3").textContent=v[1];cards[i].querySelector("p").textContent=v[2]}});
+ set("#discover .eyebrow",t.discoverEyebrow);set("#discover h2",t.discoverTitle);set("#discover .sub",t.discoverSub);
+ const ps=document.getElementById("productSearch");ps.placeholder=t.searchProducts;ps.setAttribute("aria-label",t.searchProducts);
+ const sort=document.getElementById("productSort");[t.newest,t.low,t.high].forEach((v,i)=>sort.options[i].text=v);
+ const empty=document.querySelector("#productGrid .empty");if(empty)empty.textContent=t.empty;
+ set("#customer-help .eyebrow",t.helpEyebrow);set("#customer-help h2",t.helpTitle);set("#customer-help .sub",t.helpSub);
+ const helpCards=document.querySelectorAll("#customer-help .feature-card");
+ [[t.helpFind,t.helpFindText],[t.helpRegion,t.helpRegionText],[t.helpInfo,t.helpInfoText]].forEach((v,i)=>{if(helpCards[i]){helpCards[i].querySelector("h3").textContent=v[0];helpCards[i].querySelector("p").textContent=v[1]}});
+ set("label[for='countrySelect']",t.countryLabel);
+ set("#about h2",t.aboutTitle);set("#about p",t.aboutText);
+ document.querySelector("footer").innerHTML=t.footer;
+ document.querySelectorAll(".category-link").forEach((a,i)=>{const span=a.querySelector("span:last-child");span.innerHTML=t.categoriesList[i][0]+"<small>"+t.categoriesList[i][1]+"</small>";a.setAttribute("aria-label",t.categoriesList[i][0]+" — "+t.categoriesList[i][1])});
+ [...document.querySelector("#countrySelect").options].forEach((o,i)=>o.text=t.countries[i]);
+ localStorage.setItem("arlyx-language",lang);
+}
+const languageSelect=document.getElementById("languageSelect");
+const savedLanguage=localStorage.getItem("arlyx-language");
+// English is the default for first-time visitors; a saved manual choice takes priority.
+languageSelect.value=savedLanguage||"en";
+applyLanguage(languageSelect.value);
+languageSelect.addEventListener("change",e=>applyLanguage(e.target.value));
+// Catalogue is loaded from products.json. Only verified Amazon URLs are rendered as affiliate buttons.
+const productGrid=document.getElementById('productGrid');
+const productSearch=document.getElementById('productSearch');
+const productSortControl=document.getElementById('productSort');
+const activeCategoryBar=document.getElementById('activeCategoryBar');
+const activeCategoryLabel=document.getElementById('activeCategoryLabel');
+const clearCategoryButton=document.getElementById('clearCategory');
+let selectedCategory='all';
+let catalogueProducts=[];
+const preferenceKey='arlyx-anonymous-preferences-v1';
+const preferenceLabels={en:'Reset my recommendations',fr:'Réinitialiser mes recommandations',es:'Restablecer mis recomendaciones',de:'Empfehlungen zurücksetzen',ar:'إعادة ضبط التوصيات'};
+function readPreferences(){try{return JSON.parse(localStorage.getItem(preferenceKey))||{terms:{},categories:{}}}catch{return {terms:{},categories:{}}}}
+let visitorPreferences=readPreferences();
+function savePreferences(){try{localStorage.setItem(preferenceKey,JSON.stringify(visitorPreferences))}catch{}}
+function rememberTerm(value){const words=String(value||'').toLowerCase().split(/[^a-z0-9]+/).filter(w=>w.length>2);words.forEach(w=>visitorPreferences.terms[w]=Math.min(12,(visitorPreferences.terms[w]||0)+1));savePreferences()}
+function rememberCategory(slug){if(slug&&slug!=='all'){visitorPreferences.categories[slug]=Math.min(20,(visitorPreferences.categories[slug]||0)+2);savePreferences()}}
+function recommendationScore(product){let score=(visitorPreferences.categories[product.category]||0)*3;const text=[product.title,product.description,product.category,product.badge].join(' ').toLowerCase();for(const [term,weight] of Object.entries(visitorPreferences.terms)){if(text.includes(term))score+=weight*2}return score}
+const resetRecommendationsButton=document.getElementById('resetRecommendations');
+function updateResetLabel(){if(resetRecommendationsButton)resetRecommendationsButton.textContent=preferenceLabels[languageSelect.value]||preferenceLabels.en}
+if(resetRecommendationsButton)resetRecommendationsButton.addEventListener('click',()=>{visitorPreferences={terms:{},categories:{}};savePreferences();updateCatalogue()});
+updateResetLabel();
+const productButtonLabels={en:'View on Amazon →',fr:'Voir sur Amazon →',es:'Ver en Amazon →',de:'Auf Amazon ansehen →',ar:'عرض على أمازون ←'};
+function categoryName(slug){
+ const link=document.querySelector('.category-link[data-category="'+slug+'"]');
+ return link ? link.querySelector('span:last-child').childNodes[0].textContent.trim() : slug;
+}
+function isAmazonUrl(value){
+ try{return /(^|\.)amazon\.[a-z.]+$/i.test(new URL(value).hostname)}catch{return false}
+}
+function renderProductCard(product){
+ const article=document.createElement('article');article.className='product-card';
+ article.dataset.category=String(product.category||'').toLowerCase();
+ article.dataset.price=Number.isFinite(Number(product.price))?String(Number(product.price)):'0';
+ article.dataset.date=product.addedAt||'';
+ const imageWrap=document.createElement('div');imageWrap.className='product-image-wrap';
+ if(product.image){
+  const img=document.createElement('img');img.className='product-image';img.src=product.image;img.alt=product.title||'Product image';img.loading='lazy';img.onerror=()=>{img.remove()};imageWrap.appendChild(img);
+ }
+ if(product.badge){const badge=document.createElement('span');badge.className='product-badge';badge.textContent=product.badge;imageWrap.appendChild(badge)}
+ const body=document.createElement('div');body.className='product-card-body';
+ const category=document.createElement('div');category.className='product-card-category';category.textContent=categoryName(article.dataset.category);
+ const title=document.createElement('h3');title.textContent=product.title||'';
+ const description=document.createElement('p');description.textContent=product.description||'';
+ const link=document.createElement('a');link.className='button';link.href=product.amazonUrl;link.target='_blank';link.rel='sponsored nofollow noopener';link.textContent=productButtonLabels[languageSelect.value]||productButtonLabels.en;
+ link.addEventListener('click',()=>{rememberCategory(product.category);rememberTerm(product.title||'')});body.append(category,title,description,link);article.append(imageWrap,body);return article;
+}
+function updateCatalogue(){
+ const query=productSearch.value.trim().toLowerCase();
+ const mode=productSortControl.value;
+ let products=[...catalogueProducts];
+ products=products.filter(p=>(selectedCategory==='all'||String(p.category||'').toLowerCase()===selectedCategory)&&[p.title,p.description,p.category,p.badge].join(' ').toLowerCase().includes(query));
+ products.sort((a,b)=>{if(mode==='price-asc')return Number(a.price||0)-Number(b.price||0);if(mode==='price-desc')return Number(b.price||0)-Number(a.price||0);const affinity=recommendationScore(b)-recommendationScore(a);return affinity||new Date(b.addedAt||0)-new Date(a.addedAt||0)});
+ productGrid.replaceChildren();
+ const cards=products.map(renderProductCard);cards.forEach(card=>productGrid.appendChild(card));
+ productGrid.classList.toggle('product-grid',cards.length>0);
+ activeCategoryBar.hidden=selectedCategory==='all';
+ if(selectedCategory!=='all')activeCategoryLabel.textContent=categoryName(selectedCategory);
+ if(!cards.length){
+  const empty=document.createElement('div');empty.className='empty';
+  empty.textContent=selectedCategory!=='all'?'No products are available in '+categoryName(selectedCategory)+' yet. Explore another category or show all products.':query?'No products match your search yet.':'Our newest product discoveries will appear here first.';
+  productGrid.appendChild(empty);
+ }
+}
+function selectCategory(slug){selectedCategory=slug;rememberCategory(slug);productSearch.value='';updateCatalogue()}
+document.querySelectorAll('.category-link').forEach(link=>link.addEventListener('click',()=>{
+ selectCategory(link.dataset.category);closeDrawer();document.getElementById('discover').scrollIntoView({behavior:'smooth'});
+}));
+clearCategoryButton.addEventListener('click',()=>selectCategory('all'));
+productSortControl.addEventListener('change',updateCatalogue);
+let searchMemoryTimer;productSearch.addEventListener('input',()=>{clearTimeout(searchMemoryTimer);searchMemoryTimer=setTimeout(()=>rememberTerm(productSearch.value),650);updateCatalogue()});
+document.getElementById('categorySearch').addEventListener('input',e=>{
+ const q=e.target.value.toLowerCase();
+ document.querySelectorAll('.category-link').forEach(a=>a.style.display=a.innerText.toLowerCase().includes(q)?'':'none');
+});
+const countrySelect=document.getElementById('countrySelect');
+countrySelect.value=localStorage.getItem('arlyx-country')||'US';
+countrySelect.addEventListener('change',e=>localStorage.setItem('arlyx-country',e.target.value));
+fetch('./products.json').then(response=>{if(!response.ok)throw new Error('Catalogue file unavailable');return response.json()}).then(data=>{
+ catalogueProducts=Array.isArray(data)?data.filter(p=>p&&p.title&&p.category&&isAmazonUrl(p.amazonUrl)):[];
+ updateCatalogue();
+}).catch(()=>{catalogueProducts=[];updateCatalogue()});
+</script>
+</body></html>
