@@ -17,7 +17,7 @@ h1{font-size:clamp(36px,6vw,62px);line-height:1.08;max-width:800px;margin:18px a
 .hero p{font-size:18px;color:var(--muted);max-width:620px;margin:0 auto 28px;line-height:1.6}
 .wrap{max-width:1180px;margin:auto;padding:58px 5%}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}
 h2{font-size:30px;margin:0 0 8px}.sub{color:var(--muted);margin:0;line-height:1.5}
-.search{width:min(100%,320px);padding:13px 15px;border:1px solid var(--line);border-radius:9px;font-size:14px}.sort-select{padding:13px 15px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);font-size:14px;min-width:245px;cursor:pointer}.discover-tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.search{width:min(100%,320px);padding:13px 15px;border:1px solid var(--line);border-radius:9px;font-size:14px}.sort-select{padding:13px 15px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);font-size:14px;min-width:245px;cursor:pointer}.discover-tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.category-filter{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 18px}.category-chip{display:inline-flex;align-items:center;gap:8px;padding:9px 13px;border-radius:30px;background:#eef5ff;color:#1758b5;font-size:13px;font-weight:700}.clear-category{border:0;background:transparent;color:var(--blue);font-weight:700;cursor:pointer;font-size:13px}
 .empty{margin-top:25px;background:var(--bg);border:1px dashed #cbd6e5;border-radius:14px;padding:34px;text-align:center;color:var(--muted);line-height:1.6}
 .promo{max-width:1180px;margin:28px auto 0;padding:0 5%}.promo-inner{position:relative;overflow:hidden;border-radius:20px;padding:36px clamp(24px,5vw,58px);background:linear-gradient(115deg,#102544,#1769e0);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:24px}.promo-inner:after{content:"✦";position:absolute;right:18%;top:-50px;font-size:190px;color:rgba(255,255,255,.08)}.promo-copy{position:relative;z-index:1;max-width:620px}.promo .eyebrow{color:#bcd6ff}.promo h2{font-size:clamp(25px,4vw,38px);margin:10px 0;color:#fff}.promo p{color:#e1ebff;line-height:1.6;margin:0}.promo .button{background:#fff;color:#1458bd;position:relative;z-index:1;white-space:nowrap}.feature-section{max-width:1180px;margin:auto;padding:42px 5% 10px}.feature-head{margin-bottom:18px}.feature-head h2{margin:7px 0}.feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.feature-card{border:1px solid var(--line);border-radius:15px;padding:22px;background:#fff;min-height:145px;box-shadow:0 5px 18px rgba(20,45,80,.04)}.feature-badge{display:inline-block;border-radius:20px;padding:6px 10px;font-size:11px;font-weight:800;letter-spacing:.5px;background:#fff2d9;color:#a45b00}.feature-card h3{margin:15px 0 7px;font-size:18px}.feature-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}.feature-card.hot{background:linear-gradient(145deg,#fff8f2,#fff);border-color:#ffe2c7}.feature-card.new{background:linear-gradient(145deg,#f0f6ff,#fff);border-color:#d9e8ff}.feature-card.deal{background:linear-gradient(145deg,#f3fff8,#fff);border-color:#d8f2e3}.feature-badge.hot-badge{background:#ffe8e8;color:#c13232}.feature-badge.new-badge{background:#e8f1ff;color:#1769e0}.feature-badge.deal-badge{background:#e5f8ed;color:#187344}
 .about{background:var(--bg)}.about-inner{max-width:900px;margin:auto;text-align:center;padding:58px 5%}
@@ -41,23 +41,23 @@ body.drawer-open .drawer{transform:translateX(0)}body.drawer-open .drawer-shade{
  <div class="drawer-head"><div class="drawer-title">Explore categories</div><button class="close-drawer" id="closeDrawer" aria-label="Close categories">×</button></div>
  <input class="drawer-search" id="categorySearch" type="search" placeholder="Search categories..." aria-label="Search categories">
  <div class="category-list" id="categoryList">
-  <a class="category-link" href="#discover"><span class="category-icon">⌂</span><span>Home & Living<small>Everyday home finds</small></span></a>
-  <a class="category-link" href="#discover"><span class="category-icon">✦</span><span>Technology<small>Smart tech and gadgets</small></span></a>
-  <a class="category-link" href="#discover"><span class="category-icon">◈</span><span>Beauty<small>Care and beauty ideas</small></span></a>
-  <a class="category-link" href="#discover"><span class="category-icon">♧</span><span>Fashion<small>Style and accessories</small></span></a>
-  <a class="category-link" href="#discover"><span class="category-icon">⚽</span><span>Sports & Outdoors<small>Active lifestyle essentials</small></span></a>
-  <a class="category-link" href="#discover"><span class="category-icon">▣</span><span>Office<small>Work and study tools</small></span></a>
-  <a class="category-link" href="#discover"><span class="category-icon">♫</span><span>Entertainment<small>Audio and leisure</small></span></a>
-  <a class="category-link" href="#discover"><span class="category-icon">♡</span><span>Wellness<small>Daily wellness essentials</small></span></a>
-  <a class="category-link" href="#discover"><span class="category-icon">♧</span><span>Garden<small>Garden and outdoor living</small></span></a>
-  <a class="category-link" href="#discover"><span class="category-icon">✈</span><span>Travel<small>Travel accessories</small></span></a>
+  <a class="category-link" href="#discover" data-category="home-living"><span class="category-icon">⌂</span><span>Home & Living<small>Everyday home finds</small></span></a>
+  <a class="category-link" href="#discover" data-category="technology"><span class="category-icon">✦</span><span>Technology<small>Smart tech and gadgets</small></span></a>
+  <a class="category-link" href="#discover" data-category="beauty"><span class="category-icon">◈</span><span>Beauty<small>Care and beauty ideas</small></span></a>
+  <a class="category-link" href="#discover" data-category="fashion"><span class="category-icon">♧</span><span>Fashion<small>Style and accessories</small></span></a>
+  <a class="category-link" href="#discover" data-category="sports-outdoors"><span class="category-icon">⚽</span><span>Sports & Outdoors<small>Active lifestyle essentials</small></span></a>
+  <a class="category-link" href="#discover" data-category="office"><span class="category-icon">▣</span><span>Office<small>Work and study tools</small></span></a>
+  <a class="category-link" href="#discover" data-category="entertainment"><span class="category-icon">♫</span><span>Entertainment<small>Audio and leisure</small></span></a>
+  <a class="category-link" href="#discover" data-category="wellness"><span class="category-icon">♡</span><span>Wellness<small>Daily wellness essentials</small></span></a>
+  <a class="category-link" href="#discover" data-category="garden"><span class="category-icon">♧</span><span>Garden<small>Garden and outdoor living</small></span></a>
+  <a class="category-link" href="#discover" data-category="travel"><span class="category-icon">✈</span><span>Travel<small>Travel accessories</small></span></a>
  </div>
 </aside>
 <main>
 <section class="hero"><div class="eyebrow">A smarter way to discover</div><h1>Discover More.<br><span>Shop Smarter.</span></h1><p>Explore useful finds, thoughtful recommendations and product ideas selected to make everyday shopping easier.</p><button class="button" id="heroCategories">Explore categories</button></section>
 <section class="promo" aria-label="Shopping highlights"><div class="promo-inner"><div class="promo-copy"><div class="eyebrow">Smart finds. Better choices.</div><h2>Find something worth discovering.</h2><p>Explore hand-picked product ideas, compare prices and spot useful finds for everyday life.</p></div><button class="button" id="promoExplore">Explore products&nbsp; →</button></div></section>
 <section class="feature-section" aria-label="Featured collections"><div class="feature-head"><div class="eyebrow">Explore the highlights</div><h2>What are you looking for?</h2><p class="sub">Quick ways to discover products across the store.</p></div><div class="feature-grid"><article class="feature-card deal"><span class="feature-badge deal-badge">BEST DEALS</span><h3>Deals worth checking</h3><p>Browse products selected for their value. Prices are shown on the retailer's page.</p></article><article class="feature-card hot"><span class="feature-badge hot-badge">HOT PICKS</span><h3>Popular discoveries</h3><p>Explore interesting finds and useful products from across our categories.</p></article><article class="feature-card new"><span class="feature-badge new-badge">JUST ADDED</span><h3>Fresh arrivals</h3><p>See the newest additions first and discover what is new in the store.</p></article></div></section>
-<section class="wrap" id="discover"><div class="section-head"><div><div class="eyebrow">Just added</div><h2>Discover products</h2><p class="sub">Explore the latest additions or sort products by price.</p></div><div class="discover-tools"><input class="search" id="productSearch" type="search" placeholder="Search products..." aria-label="Search products"><select class="sort-select" id="productSort" aria-label="Sort products"><option value="newest">Newest first</option><option value="price-asc">Lowest price first</option><option value="price-desc">Highest price first</option></select></div></div><div id="productGrid"><div class="empty">Our newest product discoveries will appear here first. Use the sorting option to find the lowest-priced products as soon as products are added.</div></div></section>
+<section class="wrap" id="discover"><div class="section-head"><div><div class="eyebrow">Just added</div><h2>Discover products</h2><p class="sub">Explore the latest additions or sort products by price.</p></div><div class="discover-tools"><input class="search" id="productSearch" type="search" placeholder="Search products..." aria-label="Search products"><select class="sort-select" id="productSort" aria-label="Sort products"><option value="newest">Newest first</option><option value="price-asc">Lowest price first</option><option value="price-desc">Highest price first</option></select></div></div><div class="category-filter" id="activeCategoryBar" hidden><span class="category-chip" id="activeCategoryLabel"></span><button class="clear-category" id="clearCategory">Show all products</button></div><div id="productGrid"><div class="empty">Our newest product discoveries will appear here first. Use the sorting option to find the lowest-priced products as soon as products are added.</div></div></section>
 <section class="wrap" id="customer-help" style="padding-top:24px"><div class="feature-head"><div class="eyebrow">Here to help</div><h2>Shopping made easier</h2><p class="sub">Choose your language, search products and select your shopping region. Purchases and delivery are completed by the retailer.</p></div><div class="feature-grid"><article class="feature-card"><h3>🔎 Find what you need</h3><p>Search the catalogue and sort by newest or price.</p></article><article class="feature-card"><h3>🌍 Shop for your region</h3><p>Choose your preferred country or Amazon marketplace when product links are added.</p></article><article class="feature-card"><h3>ℹ️ Clear information</h3><p>Check the retailer page for current price, availability, delivery and returns.</p></article></div><label for="countrySelect" style="display:block;margin-top:22px;font-weight:700">Shopping country / marketplace</label><select class="sort-select" id="countrySelect" style="margin-top:9px"><option value="US">United States — Amazon.com</option><option value="GB">United Kingdom — Amazon.co.uk</option><option value="AE">United Arab Emirates — Amazon.ae</option><option value="FR">France — Amazon.fr</option><option value="DE">Germany — Amazon.de</option><option value="ES">Spain — Amazon.es</option><option value="CA">Canada — Amazon.ca</option><option value="JP">Japan — Amazon.co.jp</option><option value="IN">India — Amazon.in</option></select></section>
 <section class="about" id="about"><div class="about-inner"><h2>Shopping, made clearer.</h2><p class="sub">ARLYX SHOPPING is a discovery platform designed to help you explore products and make informed shopping choices. Some links may be affiliate links. If you buy through them, we may earn a commission at no extra cost to you.</p></div></section>
 </main>
@@ -112,14 +112,63 @@ const savedLanguage=localStorage.getItem("arlyx-language");
 languageSelect.value=savedLanguage||"en";
 applyLanguage(languageSelect.value);
 languageSelect.addEventListener("change",e=>applyLanguage(e.target.value));
-// Sort product cards by price or newest date when catalogue cards are present.
-const productSort=document.getElementById("productSort");
-function sortProducts(){const grid=document.getElementById("productGrid"),cards=[...grid.querySelectorAll(".product-card")],mode=productSort.value;cards.sort((a,b)=>mode==="price-asc"?Number(a.dataset.price)-Number(b.dataset.price):mode==="price-desc"?Number(b.dataset.price)-Number(a.dataset.price):new Date(b.dataset.date||0)-new Date(a.dataset.date||0));cards.forEach(card=>grid.appendChild(card))}
-productSort.addEventListener("change",sortProducts);
-document.getElementById("productSearch").addEventListener("input",e=>{const q=e.target.value.toLowerCase();document.querySelectorAll("#productGrid .product-card").forEach(card=>card.style.display=card.innerText.toLowerCase().includes(q)?"":"none")});
-const countrySelect=document.getElementById('countrySelect');countrySelect.value=localStorage.getItem('arlyx-country')||'US';countrySelect.addEventListener('change',e=>localStorage.setItem('arlyx-country',e.target.value));
-function sortProducts(){const grid=document.getElementById('productGrid'),cards=[...grid.querySelectorAll('.product-card')],mode=document.getElementById('productSort').value;cards.sort((a,b)=>mode==='price-asc'?Number(a.dataset.price)-Number(b.dataset.price):mode==='price-desc'?Number(b.dataset.price)-Number(a.dataset.price):new Date(b.dataset.date||0)-new Date(a.dataset.date||0));cards.forEach(card=>grid.appendChild(card))}
-document.getElementById('productSort').addEventListener('change',sortProducts);
-document.getElementById('productSearch').addEventListener('input',e=>{const q=e.target.value.toLowerCase();document.querySelectorAll('#productGrid .product-card').forEach(card=>card.style.display=card.innerText.toLowerCase().includes(q)?'':'none')});
+// Category-aware catalogue: each product card can declare data-category, data-price and data-date.
+const productGrid=document.getElementById('productGrid');
+const productSearch=document.getElementById('productSearch');
+const productSortControl=document.getElementById('productSort');
+const activeCategoryBar=document.getElementById('activeCategoryBar');
+const activeCategoryLabel=document.getElementById('activeCategoryLabel');
+const clearCategoryButton=document.getElementById('clearCategory');
+let selectedCategory='all';
+function categoryName(slug){
+ const link=document.querySelector('.category-link[data-category="'+slug+'"]');
+ return link ? link.querySelector('span:last-child').childNodes[0].textContent.trim() : slug;
+}
+function updateCatalogue(){
+ const cards=[...productGrid.querySelectorAll('.product-card')];
+ const query=productSearch.value.trim().toLowerCase();
+ const mode=productSortControl.value;
+ cards.sort((a,b)=>mode==='price-asc'?Number(a.dataset.price||0)-Number(b.dataset.price||0):mode==='price-desc'?Number(b.dataset.price||0)-Number(a.dataset.price||0):new Date(b.dataset.date||0)-new Date(a.dataset.date||0));
+ cards.forEach(card=>productGrid.appendChild(card));
+ let visible=0;
+ cards.forEach(card=>{
+  const category=(card.dataset.category||'').toLowerCase().trim();
+  const categoryMatch=selectedCategory==='all'||category===selectedCategory;
+  const searchMatch=card.innerText.toLowerCase().includes(query);
+  card.hidden=!(categoryMatch&&searchMatch);
+  if(!card.hidden)visible++;
+ });
+ activeCategoryBar.hidden=selectedCategory==='all';
+ if(selectedCategory!=='all')activeCategoryLabel.textContent=categoryName(selectedCategory);
+ let empty=productGrid.querySelector('.empty');
+ if(!empty){empty=document.createElement('div');empty.className='empty';productGrid.appendChild(empty)}
+ empty.hidden=visible>0;
+ if(visible===0){
+  empty.textContent=selectedCategory==='all'
+   ? (query?'No products match your search yet.':'Our newest product discoveries will appear here first.')
+   : 'No products are available in '+categoryName(selectedCategory)+' yet. Explore another category or show all products.';
+ }
+}
+function selectCategory(slug){
+ selectedCategory=slug;
+ productSearch.value='';
+ updateCatalogue();
+}
+document.querySelectorAll('.category-link').forEach(link=>link.addEventListener('click',()=>{
+ selectCategory(link.dataset.category);
+ closeDrawer();
+ document.getElementById('discover').scrollIntoView({behavior:'smooth'});
+}));
+clearCategoryButton.addEventListener('click',()=>{selectCategory('all')});
+productSortControl.addEventListener('change',updateCatalogue);
+productSearch.addEventListener('input',updateCatalogue);
+document.getElementById('categorySearch').addEventListener('input',e=>{
+ const q=e.target.value.toLowerCase();
+ document.querySelectorAll('.category-link').forEach(a=>a.style.display=a.innerText.toLowerCase().includes(q)?'':'none');
+});
+const countrySelect=document.getElementById('countrySelect');
+countrySelect.value=localStorage.getItem('arlyx-country')||'US';
+countrySelect.addEventListener('change',e=>localStorage.setItem('arlyx-country',e.target.value));
+updateCatalogue();
 </script>
 </body></html>
