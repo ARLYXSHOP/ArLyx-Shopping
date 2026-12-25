@@ -140,7 +140,7 @@ function categoryName(slug){
  return link ? link.querySelector('span:last-child').childNodes[0].textContent.trim() : slug;
 }
 function isAmazonUrl(value){
- try{return /(^|\\.)amazon\\.[a-z.]+$/i.test(new URL(value).hostname)}catch{return false}
+ try{return /(^|\.)amazon\.[a-z.]+$/i.test(new URL(value).hostname)}catch{return false}
 }
 function renderProductCard(product){
  const article=document.createElement('article');article.className='product-card';
