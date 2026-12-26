@@ -1,0 +1,30 @@
+name: Validate product catalogue
+
+on:
+  push:
+    paths:
+      - "products.json"
+      - "scripts/validate_catalogue.py"
+      - ".github/workflows/validate-catalogue.yml"
+  pull_request:
+    paths:
+      - "products.json"
+      - "scripts/validate_catalogue.py"
+      - ".github/workflows/validate-catalogue.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Validate catalogue
+        run: python scripts/validate_catalogue.py
