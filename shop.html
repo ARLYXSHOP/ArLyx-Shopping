@@ -100,7 +100,7 @@ button,select,input{max-width:100%;font:inherit}
 .product-image-wrap{height:245px;aspect-ratio:4/3;background:radial-gradient(circle at 50% 40%,#fff 0,#f8faff 68%,#eff4fb 100%);display:grid;place-items:center;padding:16px;position:relative;overflow:hidden}
 .product-image{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center;display:block;padding:0;margin:0;mix-blend-mode:multiply;transition:transform .25s}
 .product-card:hover .product-image{transform:scale(1.045)}
-.product-image-fallback{display:grid;place-items:center;width:100%;height:100%;color:#8da2c0;font-size:48px;background:linear-gradient(145deg,#f5f8fd,#eaf1fb);border-radius:14px}
+.product-image-fallback{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;width:100%;height:100%;color:#8da2c0;background:linear-gradient(145deg,#f5f8fd,#eaf1fb);border-radius:14px}.product-image-fallback>span{font-size:48px;line-height:1}.product-image-fallback>small{font-size:12px;font-weight:650;letter-spacing:.2px;color:#7185a2}
 .product-badge{top:13px;left:13px;z-index:1;box-shadow:0 3px 10px rgba(20,45,80,.08)}
 .product-card-body{padding:19px;gap:0}
 .product-card-category{display:inline-flex;align-self:flex-start;padding:6px 9px;border-radius:20px;background:#eef5ff;color:#2362bd;font-size:10px;letter-spacing:.8px}
@@ -642,7 +642,11 @@ function renderProductCard(product){
  article.dataset.price=Number.isFinite(numericPrice)&&numericPrice>0?String(numericPrice):'';
  article.dataset.date=product.addedAt||'';
  const imageWrap=document.createElement('div');imageWrap.className='product-image-wrap';
- const fallback=document.createElement('div');fallback.className='product-image-fallback';fallback.textContent='✧';fallback.setAttribute('aria-label','Product image unavailable');
+ const fallback=document.createElement('div');fallback.className='product-image-fallback';
+ const fallbackLabels={en:'Image unavailable',fr:'Image indisponible',es:'Imagen no disponible',de:'Bild nicht verfügbar',ar:'الصورة غير متاحة'};
+ const fallbackIcon=document.createElement('span');fallbackIcon.textContent='✧';
+ const fallbackText=document.createElement('small');fallbackText.textContent=fallbackLabels[languageSelect.value]||fallbackLabels.en;
+ fallback.append(fallbackIcon,fallbackText);fallback.setAttribute('role','img');fallback.setAttribute('aria-label',fallbackText.textContent);
  if(product.image){
   const img=document.createElement('img');img.className='product-image';img.src=product.image;img.alt=product.title||'Product image';img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';
   img.onerror=()=>{img.remove();if(!imageWrap.querySelector('.product-image-fallback'))imageWrap.appendChild(fallback)};
