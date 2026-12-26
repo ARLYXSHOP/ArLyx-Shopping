@@ -266,13 +266,39 @@ body.shopping-modal-open{overflow:hidden}
 @media(max-width:560px){.review-form{padding:12px}.review-item{padding:12px}}
 
 
-/* One compact bottom button contains all browsing controls */
+/* Collapsed explorer-style controls: only a slim handle stays visible */
 header{height:68px;min-height:68px;padding:0 5%;justify-content:center}
 header nav,header .header-actions{display:none!important}
-#browseToolsToggle{position:fixed;left:18px;right:auto;bottom:calc(22px + env(safe-area-inset-bottom));z-index:120;display:grid;place-items:center;width:54px;height:54px;border:0;border-radius:50%;background:#1769e0;color:#fff;font-size:32px;line-height:1;box-shadow:0 9px 28px rgba(23,105,224,.35);cursor:pointer;transition:transform .22s,background .22s}
-#browseToolsToggle[aria-expanded="true"]{transform:rotate(180deg);background:#102544}
-#browseToolsPanel{position:fixed;left:12px;right:auto;width:min(620px,calc(100vw - 24px));bottom:calc(88px + env(safe-area-inset-bottom));z-index:119;max-width:620px;margin-left:0;max-height:min(76vh,680px);overflow:auto;overscroll-behavior:contain;padding:18px;background:rgba(255,255,255,.98);border:1px solid #dce6f3;border-radius:20px;box-shadow:0 18px 55px rgba(12,31,58,.24);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);opacity:0;visibility:hidden;pointer-events:none;transform:translateY(14px) scale(.98);transform-origin:bottom right;transition:opacity .2s,transform .2s,visibility .2s}
-#browseToolsPanel.open{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0) scale(1)}
+#discover .section-head .discover-tools,
+#discover .catalogue-tabs,
+#discover .catalogue-note,
+#discover .refine-panel,
+#discover #subcategoryFilters{display:none!important}
+#browseToolsToggle{
+ position:fixed!important;left:0!important;right:auto!important;top:50%!important;bottom:auto!important;
+ transform:translateY(-50%)!important;z-index:2147483000!important;
+ display:flex!important;align-items:center;justify-content:center;
+ width:34px!important;height:76px!important;padding:0!important;
+ border:0!important;border-radius:0 14px 14px 0!important;
+ background:#1769e0!important;color:#fff!important;
+ font-size:25px!important;font-weight:800!important;line-height:1!important;
+ box-shadow:0 5px 22px rgba(23,105,224,.35)!important;cursor:pointer!important;
+ visibility:visible!important;opacity:1!important;pointer-events:auto!important;
+}
+#browseToolsToggle[aria-expanded="true"]{background:#102544!important}
+#browseToolsPanel{
+ position:fixed!important;left:10px!important;right:auto!important;top:50%!important;bottom:auto!important;
+ width:min(620px,calc(100vw - 56px))!important;max-width:620px!important;
+ max-height:82vh!important;overflow:auto!important;overscroll-behavior:contain;
+ padding:18px!important;background:rgba(255,255,255,.99)!important;
+ border:1px solid #dce6f3!important;border-radius:18px!important;
+ box-shadow:0 18px 55px rgba(12,31,58,.24)!important;
+ opacity:0!important;visibility:hidden!important;pointer-events:none!important;
+ transform:translate(-12px,-50%) scale(.98)!important;
+ transition:opacity .2s,transform .2s,visibility .2s!important;
+ z-index:2147482999!important;
+}
+#browseToolsPanel.open{opacity:1!important;visibility:visible!important;pointer-events:auto!important;transform:translate(0,-50%) scale(1)!important}
 #browseToolsPanel .browse-panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
 #browseToolsPanel .browse-panel-head strong{font-size:17px}
 #browseToolsClose{width:36px;height:36px;border:0;border-radius:50%;background:#eef3fa;color:#14233b;font-size:23px;cursor:pointer}
@@ -280,29 +306,26 @@ header nav,header .header-actions{display:none!important}
 #browseToolsPanel .browse-panel-controls>*{max-width:100%}
 #browseToolsPanel .locale-select{width:auto;max-width:100%;min-width:135px}
 #browseToolsPanel #openDrawer{padding:11px 14px}
-#browseToolsPanel .search-box{width:100%;max-width:none}
-#browseToolsPanel .search{width:100%;max-width:none}
+#browseToolsPanel .search-box,#browseToolsPanel .search{width:100%;max-width:none}
 #browseToolsPanel .discover-tools{display:flex;flex-direction:column;align-items:stretch;width:100%;gap:9px}
 #browseToolsPanel .recommend-reset{width:100%}
 #browseToolsPanel .catalogue-tabs{position:static!important;display:flex;flex-wrap:wrap;margin:0 0 12px;padding:0;background:transparent;backdrop-filter:none}
-#browseToolsPanel .refine-panel{margin-bottom:12px}
-#browseToolsPanel .subcategory-filters{max-height:120px;overflow:auto}
+#browseToolsPanel .refine-panel{display:block!important;margin-bottom:12px}
+#browseToolsPanel .subcategory-filters{display:flex!important;max-height:120px;overflow:auto}
 #browseToolsPanel .browse-country{display:flex;flex-direction:column;gap:7px;margin-top:12px;font-size:12px;font-weight:700;color:#53657e}
 #browseToolsPanel #countrySelect{width:100%;min-width:0}
 #browseToolsPanel .browse-panel-note{font-size:12px;color:#71829a;margin:0 0 12px}
 @media(max-width:560px){
  header{height:60px;min-height:60px}
- #browseToolsToggle{left:14px;right:auto;bottom:calc(16px + env(safe-area-inset-bottom));width:52px;height:52px}
- #browseToolsPanel{left:8px;right:8px;bottom:calc(78px + env(safe-area-inset-bottom));max-height:78vh;padding:15px;border-radius:18px}
+ #browseToolsToggle{width:30px!important;height:68px!important}
+ #browseToolsPanel{left:7px!important;width:calc(100vw - 45px)!important;max-height:84vh!important;padding:14px!important}
  #browseToolsPanel .refine-controls{grid-template-columns:1fr 1fr}
  #browseToolsPanel .refine-controls label:last-child{grid-column:1/-1}
-}
-
-</style>
+}</style>
 </head>
 <body>
 <header><a class="logo" href="./index.html">ARLYX<span>SHOPPING</span></a><nav><a href="./index.html">Home</a><a href="#discover">Products</a><a href="#about">About</a></nav><div class="header-actions"><select class="locale-select" id="languageSelect" aria-label="Choose language"><option value="en">🌐 English</option><option value="fr">🇫🇷 Français</option><option value="es">🇪🇸 Español</option><option value="de">🇩🇪 Deutsch</option><option value="ar">🇸🇦 العربية</option></select><button class="button" id="openDrawer" aria-controls="categoryDrawer" aria-expanded="false">☷ Categories</button></div></header>
-<button type="button" id="browseToolsToggle" aria-label="Open filters and shopping tools" aria-controls="browseToolsPanel" aria-expanded="false">›</button>
+<button type="button" id="browseToolsToggle" aria-label="Open search, filters and shopping tools" aria-controls="browseToolsPanel" aria-expanded="false">‹</button>
 <section id="browseToolsPanel" aria-label="Search and shopping filters" aria-hidden="true">
  <div class="browse-panel-head"><strong>Search &amp; filters</strong><button type="button" id="browseToolsClose" aria-label="Close">×</button></div>
  <div class="browse-panel-controls" id="browsePanelHeaderControls"></div>
@@ -611,7 +634,7 @@ moveTo('#subcategoryFilters','browsePanelCategories');
 const countryLabel=document.querySelector("label[for='countrySelect']");
 const countrySelectNode=document.getElementById('countrySelect');
 const countryWrap=document.getElementById('browseCountryWrap');
-if(countryLabel&&countrySelectNode&&countryWrap){countryLabel.textContent='Shopping country / marketplace';countryWrap.appendChild(countrySelectNode)}
+if(countryLabel&&countrySelectNode&&countryWrap){countryLabel.textContent='Shopping country / marketplace';countryWrap.appendChild(countryLabel);countryWrap.appendChild(countrySelectNode)}
 function setBrowsePanel(open){browsePanel.classList.toggle('open',open);browsePanel.setAttribute('aria-hidden',String(!open));browseToggle.setAttribute('aria-expanded',String(open));browseToggle.textContent=open?'×':'›';if(open)browseClose.focus()}
 browseToggle.addEventListener('click',()=>setBrowsePanel(!browsePanel.classList.contains('open')));
 browseClose.addEventListener('click',()=>{setBrowsePanel(false);browseToggle.focus()});
