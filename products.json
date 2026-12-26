@@ -3,13 +3,13 @@
     "title": "JBL Tune 530BT — casque Bluetooth noir",
     "category": "technology",
     "description": "Découvrez le casque sans fil JBL Tune 530BT avec son JBL Pure Bass, Bluetooth 6.0 et jusqu’à 76 heures d’autonomie annoncées. Vérifiez les caractéristiques, la disponibilité et les conditions de livraison sur Amazon.",
-    "image": "./assets/products/casque.svg",
+    "image": "https://pl.jbl.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4f738fd7/01.LS_JBL_Tune_530BT_Product-Image_Hero_Black.png?sfrm=png&sw=537",
     "amazonUrl": "https://www.amazon.fr/JBL-530BT-Casque-Audio-Supra-Auriculaire/dp/B0FSGN86M9?pd_rd_w=kWQ8J&content-id=amzn1.sym.000804c4-b313-4ecf-8ca3-48710bd15a44%3Aamzn1.symc.30e3dbb4-8dd8-4bad-b7a1-a45bcdbc49b8&pf_rd_p=000804c4-b313-4ecf-8ca3-48710bd15a44&pf_rd_r=3VDA1XQQWVNBKFJJWP5N&pd_rd_wg=0d44o&pd_rd_r=5a382bc0-c75b-4c0f-8633-f4f64b203933&pd_rd_i=B0FSGN86M9&th=1&linkCode=ll2&tag=noahstudio-21&linkId=9dd2fe10a482db54fc842c8ae365e62b&gaOptInStatus=true&ref_=as_li_ss_tl",
     "addedAt": "2026-12-25",
     "badge": "À DÉCOUVRIR",
     "asin": "B0FSGN86M9",
     "model": "JBLT530BTBLKEU",
-    "imageStatus": "awaiting_official_sit stripe_image"
+    "imageStatus": "official_jbl_product_image"
   },
   {
     "title": "Chargeurs rapides USB-C",
