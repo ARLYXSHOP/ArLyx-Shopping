@@ -12,48 +12,58 @@
     "imageStatus": "official_jbl_product_image"
   },
   {
-    "title": "Chargeurs rapides USB-C",
+    "title": "Anker 511 Nano 3 — chargeur USB-C 30 W",
     "category": "technology",
-    "description": "Découvrez des chargeurs USB-C compacts pour recharger vos appareils au quotidien. Vérifiez la puissance et la compatibilité de chaque modèle avant l’achat.",
+    "description": "Chargeur compact Anker 511 Nano 3 de 30 W avec port USB-C et prise européenne. Vérifiez la compatibilité avec votre appareil et le contenu de la boîte sur Amazon.",
     "image": "./assets/products/chargeur.svg",
-    "amazonUrl": "https://www.amazon.fr/s?k=chargeur+rapide+USB-C&tag=noahstudio-21",
+    "amazonUrl": "https://www.amazon.fr/dp/B0B2VC6J8Q?tag=noahstudio-21",
     "addedAt": "2026-12-25",
-    "badge": "CHOIX PRATIQUE"
+    "badge": "CHOIX PRATIQUE",
+    "asin": "B0B2VC6J8Q",
+    "model": "A2147"
   },
   {
-    "title": "Batteries externes",
+    "title": "Anker Power Bank 20 000 mAh",
     "category": "technology",
-    "description": "Gardez de l’énergie lors de vos déplacements avec une batterie externe adaptée à vos appareils. Comparez la capacité, les ports et la puissance de recharge.",
+    "description": "Batterie externe Anker de grande capacité pour recharger vos appareils en déplacement. Comparez les ports, la puissance et la compatibilité sur Amazon.",
     "image": "./assets/products/batterie.svg",
-    "amazonUrl": "https://www.amazon.fr/s?k=batterie+externe+power+bank&tag=noahstudio-21",
+    "amazonUrl": "https://www.amazon.fr/s?k=Anker+325+Power+Bank+20000+mAh+A1286&tag=noahstudio-21",
     "addedAt": "2026-12-25",
-    "badge": "MOBILITÉ"
+    "badge": "MOBILITÉ",
+    "model": "A1286",
+    "imageStatus": "awaiting_exact_product_image"
   },
   {
-    "title": "Friteuses sans huile",
+    "title": "Ninja Air Fryer MAX PRO 6,2 L",
     "category": "home-living",
-    "description": "Parcourez les friteuses à air chaud pour préparer différents plats avec peu ou pas d’huile ajoutée. Comparez la capacité, les programmes et les dimensions.",
+    "description": "Friteuse à air chaud Ninja MAX PRO AF180EU de 6,2 litres, avec plusieurs modes de cuisson. Vérifiez la variante, la prise européenne et la disponibilité sur Amazon.",
     "image": "./assets/products/airfryer.svg",
-    "amazonUrl": "https://www.amazon.fr/s?k=friteuse+sans+huile+air+fryer&tag=noahstudio-21",
+    "amazonUrl": "https://www.amazon.fr/dp/B0CPFT191B?tag=noahstudio-21",
     "addedAt": "2026-12-25",
-    "badge": "CUISINE"
+    "badge": "CUISINE",
+    "asin": "B0CPFT191B",
+    "model": "AF180EU"
   },
   {
-    "title": "Aspirateurs robots",
+    "title": "Roborock Q5 Pro — aspirateur robot",
     "category": "home-living",
-    "description": "Découvrez des robots aspirateurs pour faciliter l’entretien des sols. Comparez les fonctions de navigation, l’autonomie, la station et les caractéristiques de lavage.",
+    "description": "Aspirateur robot Roborock Q5 Pro avec navigation LiDAR, brosse DuoRoller et aspiration annoncée jusqu’à 5 500 Pa. Vérifiez la variante et le contenu sur Amazon.",
     "image": "./assets/products/robot.svg",
-    "amazonUrl": "https://www.amazon.fr/s?k=aspirateur+robot&tag=noahstudio-21",
+    "amazonUrl": "https://www.amazon.fr/dp/B0C8182997?tag=noahstudio-21",
     "addedAt": "2026-12-25",
-    "badge": "MAISON"
+    "badge": "MAISON",
+    "asin": "B0C8182997",
+    "model": "Q5 Pro"
   },
   {
-    "title": "Liseuses électroniques",
+    "title": "Amazon Kindle 2024 — 16 Go",
     "category": "entertainment",
-    "description": "Explorez les liseuses conçues pour lire vos livres numériques sur un écran dédié. Comparez la taille d’écran, l’éclairage, le stockage et l’étanchéité selon les modèles.",
+    "description": "Liseuse Kindle compacte de génération 2024 avec 16 Go de stockage. Comparez les coloris, la présence de publicités et les conditions de livraison sur Amazon.",
     "image": "./assets/products/liseuse.svg",
-    "amazonUrl": "https://www.amazon.fr/s?k=liseuse+electronique+Kindle&tag=noahstudio-21",
+    "amazonUrl": "https://www.amazon.fr/s?k=Kindle+2024+16+Go&tag=noahstudio-21",
     "addedAt": "2026-12-25",
-    "badge": "LECTURE"
+    "badge": "LECTURE",
+    "model": "Kindle 2024 16 Go",
+    "imageStatus": "awaiting_exact_product_image"
   }
 ]
