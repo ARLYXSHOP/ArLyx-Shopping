@@ -625,6 +625,7 @@ products.sort((a,b)=>{const pa=a.price===undefined||a.price===null||a.price===""
  if(!cards.length){
   const empty=document.createElement('div');empty.className='empty';
   empty.textContent=selectedCategory!=='all'?'No products are available in '+categoryName(selectedCategory)+' yet. Explore another category or show all products.':query?'No products match your search yet.':'Our newest product discoveries will appear here first.';
+  if(query){const clearSearch=document.createElement('button');clearSearch.type='button';clearSearch.className='button clear-search-button';clearSearch.textContent='Clear search';clearSearch.addEventListener('click',()=>{productSearch.value='';closeSearchSuggestions();updateCatalogue();productSearch.focus()});empty.appendChild(document.createElement('br'));empty.appendChild(clearSearch);}
   productGrid.appendChild(empty);
  }
 }
