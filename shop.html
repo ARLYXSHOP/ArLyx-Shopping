@@ -470,6 +470,7 @@ languageSelect.addEventListener("change",updateCatalogueViewText);
 // Catalogue is loaded from products.json. Only verified Amazon URLs are rendered as affiliate buttons.
 const productGrid=document.getElementById('productGrid');
 const productSearch=document.getElementById('productSearch');
+document.getElementById('productSearchButton')?.addEventListener('click',()=>productSearch.focus());
 
 const suggestionBox=document.getElementById('searchSuggestions');
 let activeSuggestion=-1;
