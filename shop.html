@@ -93,6 +93,29 @@ button,select,input{max-width:100%;font:inherit}
  .hero h1{font-size:34px}
  .product-image-wrap{height:190px}
 }
+/* Premium catalogue cards and mobile-first product photography */
+.product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.product-card{border:1px solid #e8edf5;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 8px 26px rgba(18,43,78,.055);transition:transform .22s,box-shadow .22s}
+.product-card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(18,43,78,.11)}
+.product-image-wrap{height:245px;aspect-ratio:4/3;background:radial-gradient(circle at 50% 40%,#fff 0,#f8faff 68%,#eff4fb 100%);display:grid;place-items:center;padding:16px;position:relative;overflow:hidden}
+.product-image{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center;display:block;padding:0;margin:0;mix-blend-mode:multiply;transition:transform .25s}
+.product-card:hover .product-image{transform:scale(1.045)}
+.product-image-fallback{display:grid;place-items:center;width:100%;height:100%;color:#8da2c0;font-size:48px;background:linear-gradient(145deg,#f5f8fd,#eaf1fb);border-radius:14px}
+.product-badge{top:13px;left:13px;z-index:1;box-shadow:0 3px 10px rgba(20,45,80,.08)}
+.product-card-body{padding:19px;gap:0}
+.product-card-category{display:inline-flex;align-self:flex-start;padding:6px 9px;border-radius:20px;background:#eef5ff;color:#2362bd;font-size:10px;letter-spacing:.8px}
+.product-card h3{font-size:17px;line-height:1.4;min-height:48px;margin:12px 0 8px}
+.product-card p{font-size:13px;line-height:1.6;margin:0 0 18px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.product-card .button{width:100%;border-radius:11px;padding:13px 14px;box-shadow:0 5px 14px rgba(23,105,224,.15)}
+.catalogue-tabs{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 22px}
+.catalogue-tab{border:1px solid #e3eaf4;background:#fff;color:#53657e;border-radius:30px;padding:11px 17px;font-size:13px;font-weight:800;cursor:pointer}
+.catalogue-tab[aria-pressed="true"]{background:#1769e0;color:#fff;border-color:#1769e0;box-shadow:0 6px 16px rgba(23,105,224,.18)}
+.catalogue-note{font-size:12px;color:#71829a;margin:-10px 0 20px;line-height:1.5}
+.product-subcategory{display:block;color:#8a98ab;font-size:10px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;margin-top:5px}
+@media(max-width:900px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.product-image-wrap{height:auto;aspect-ratio:1/1;padding:10px}.product-card{border-radius:15px}.product-card-body{padding:12px}.product-card h3{font-size:14px;min-height:40px;margin:9px 0 6px}.product-card p{font-size:12px;line-height:1.45;-webkit-line-clamp:2;margin-bottom:12px}.product-card-category{font-size:9px;padding:5px 7px}.product-card .button{font-size:11px;padding:11px 7px}.product-badge{font-size:9px;padding:5px 7px;top:8px;left:8px}}
+@media(max-width:360px){.product-grid{grid-template-columns:1fr}.product-image-wrap{aspect-ratio:1.2/1}}
+
 </style>
 </head>
 <body>
@@ -118,7 +141,7 @@ button,select,input{max-width:100%;font:inherit}
 <section class="hero"><div class="eyebrow">A smarter way to discover</div><h1>Discover More.<br><span>Shop Smarter.</span></h1><p>Explore useful finds, thoughtful recommendations and product ideas selected to make everyday shopping easier.</p><button class="button" id="heroCategories">Explore categories</button></section>
 <section class="promo" aria-label="Shopping highlights"><div class="promo-inner"><div class="promo-copy"><div class="eyebrow">Smart finds. Better choices.</div><h2>Find something worth discovering.</h2><p>Explore hand-picked product ideas, compare prices and spot useful finds for everyday life.</p></div><button class="button" id="promoExplore">Explore products&nbsp; →</button></div></section>
 <section class="feature-section" aria-label="Featured collections"><div class="feature-head"><div class="eyebrow">Explore the highlights</div><h2>What are you looking for?</h2><p class="sub">Quick ways to discover products across the store.</p></div><div class="feature-grid"><article class="feature-card deal"><span class="feature-badge deal-badge">BEST DEALS</span><h3>Deals worth checking</h3><p>Browse products selected for their value. Prices are shown on the retailer's page.</p></article><article class="feature-card hot"><span class="feature-badge hot-badge">HOT PICKS</span><h3>Popular discoveries</h3><p>Explore interesting finds and useful products from across our categories.</p></article><article class="feature-card new"><span class="feature-badge new-badge">JUST ADDED</span><h3>Fresh arrivals</h3><p>See the newest additions first and discover what is new in the store.</p></article></div></section>
-<section class="wrap" id="discover"><div class="section-head"><div><div class="eyebrow">Just added</div><h2>Discover products</h2><p class="sub">Explore the latest additions or sort products by price.</p></div><div class="discover-tools"><input class="search" id="productSearch" type="search" placeholder="Search products..." aria-label="Search products"><select class="sort-select" id="productSort" aria-label="Sort products"><option value="newest">Newest first</option><option value="price-asc">Lowest price first</option><option value="price-desc">Highest price first</option></select><button class="recommend-reset" id="resetRecommendations" type="button">Reset my recommendations</button></div></div><div class="category-filter" id="activeCategoryBar" hidden><span class="category-chip" id="activeCategoryLabel"></span><button class="clear-category" id="clearCategory">Show all products</button></div><div id="productGrid"><div class="empty">Our newest product discoveries will appear here first. Use the sorting option to find the lowest-priced products as soon as products are added.</div></div></section>
+<section class="wrap" id="discover"><div class="section-head"><div><div class="eyebrow">Just added</div><h2>Discover products</h2><p class="sub">Explore the latest additions or sort products by price.</p></div><div class="discover-tools"><input class="search" id="productSearch" type="search" placeholder="Search products..." aria-label="Search products"><select class="sort-select" id="productSort" aria-label="Sort products"><option value="newest">Newest first</option><option value="price-asc">Lowest price first</option><option value="price-desc">Highest price first</option></select><button class="recommend-reset" id="resetRecommendations" type="button">Reset my recommendations</button></div></div><div class="catalogue-tabs" role="group" aria-label="Product views"><button class="catalogue-tab" id="allProductsTab" type="button" aria-pressed="true">All products</button><button class="catalogue-tab" id="forYouTab" type="button" aria-pressed="false">For you ✦</button></div><p class="catalogue-note" id="catalogueNote">Explore every product, or see recommendations shaped by products you view and searches on this device.</p><div class="category-filter" id="activeCategoryBar" hidden><span class="category-chip" id="activeCategoryLabel"></span><button class="clear-category" id="clearCategory">Show all products</button></div><div id="productGrid"><div class="empty">Our newest product discoveries will appear here first. Use the sorting option to find the lowest-priced products as soon as products are added.</div></div></section>
 <section class="wrap" id="customer-help" style="padding-top:24px"><div class="feature-head"><div class="eyebrow">Here to help</div><h2>Shopping made easier</h2><p class="sub">Choose your language, search products and select your shopping region. Purchases and delivery are completed by the retailer.</p></div><div class="feature-grid"><article class="feature-card"><h3>🔎 Find what you need</h3><p>Search the catalogue and sort by newest or price.</p></article><article class="feature-card"><h3>🌍 Shop for your region</h3><p>Choose your preferred country or Amazon marketplace when product links are added.</p></article><article class="feature-card"><h3>ℹ️ Clear information</h3><p>Check the retailer page for current price, availability, delivery and returns.</p></article></div><label for="countrySelect" style="display:block;margin-top:22px;font-weight:700">Shopping country / marketplace</label><select class="sort-select" id="countrySelect" style="margin-top:9px"><option value="US">United States — Amazon.com</option><option value="GB">United Kingdom — Amazon.co.uk</option><option value="AE">United Arab Emirates — Amazon.ae</option><option value="FR">France — Amazon.fr</option><option value="DE">Germany — Amazon.de</option><option value="ES">Spain — Amazon.es</option><option value="CA">Canada — Amazon.ca</option><option value="JP">Japan — Amazon.co.jp</option><option value="IN">India — Amazon.in</option></select></section>
 <section class="about" id="about"><div class="about-inner"><h2>Shopping, made clearer.</h2><p class="sub">ARLYX SHOPPING is a discovery platform designed to help you explore products and make informed shopping choices. Some links may be affiliate links. If you buy through them, we may earn a commission at no extra cost to you.</p></div></section>
 </main>
@@ -182,18 +205,19 @@ const activeCategoryBar=document.getElementById('activeCategoryBar');
 const activeCategoryLabel=document.getElementById('activeCategoryLabel');
 const clearCategoryButton=document.getElementById('clearCategory');
 let selectedCategory='all';
+let catalogueMode='all';
 let catalogueProducts=[];
 const preferenceKey='arlyx-anonymous-preferences-v1';
 const preferenceLabels={en:'Reset my recommendations',fr:'Réinitialiser mes recommandations',es:'Restablecer mis recomendaciones',de:'Empfehlungen zurücksetzen',ar:'إعادة ضبط التوصيات'};
-function readPreferences(){try{return JSON.parse(localStorage.getItem(preferenceKey))||{terms:{},categories:{}}}catch{return {terms:{},categories:{}}}}
+function readPreferences(){try{return JSON.parse(localStorage.getItem(preferenceKey))||{terms:{},categories:{},viewed:{}}}catch{return {terms:{},categories:{},viewed:{}}}}
 let visitorPreferences=readPreferences();
 function savePreferences(){try{localStorage.setItem(preferenceKey,JSON.stringify(visitorPreferences))}catch{}}
 function rememberTerm(value){const words=String(value||'').toLowerCase().split(/[^a-z0-9]+/).filter(w=>w.length>2);words.forEach(w=>visitorPreferences.terms[w]=Math.min(12,(visitorPreferences.terms[w]||0)+1));savePreferences()}
 function rememberCategory(slug){if(slug&&slug!=='all'){visitorPreferences.categories[slug]=Math.min(20,(visitorPreferences.categories[slug]||0)+2);savePreferences()}}
-function recommendationScore(product){let score=(visitorPreferences.categories[product.category]||0)*3;const text=[product.title,product.description,product.category,product.badge].join(' ').toLowerCase();for(const [term,weight] of Object.entries(visitorPreferences.terms)){if(text.includes(term))score+=weight*2}return score}
+function recommendationScore(product){let score=(visitorPreferences.categories[product.category]||0)*3;const productKey=String(product.asin||product.model||product.title);score+=(visitorPreferences.viewed?.[productKey]||0)*12;const text=[product.title,product.description,product.category,product.badge].join(' ').toLowerCase();for(const [term,weight] of Object.entries(visitorPreferences.terms)){if(text.includes(term))score+=weight*2}return score}
 const resetRecommendationsButton=document.getElementById('resetRecommendations');
 function updateResetLabel(){if(resetRecommendationsButton)resetRecommendationsButton.textContent=preferenceLabels[languageSelect.value]||preferenceLabels.en}
-if(resetRecommendationsButton)resetRecommendationsButton.addEventListener('click',()=>{visitorPreferences={terms:{},categories:{}};savePreferences();updateCatalogue()});
+if(resetRecommendationsButton)resetRecommendationsButton.addEventListener('click',()=>{visitorPreferences={terms:{},categories:{},viewed:{}};savePreferences();updateCatalogue()});
 updateResetLabel();
 const productButtonLabels={en:'View on Amazon →',fr:'Voir sur Amazon →',es:'Ver en Amazon →',de:'Auf Amazon ansehen →',ar:'عرض على أمازون ←'};
 function categoryName(slug){
@@ -203,6 +227,7 @@ function categoryName(slug){
 function isAmazonUrl(value){
  try{return /(^|\.)amazon\.[a-z.]+$/i.test(new URL(value).hostname)}catch{return false}
 }
+function rememberProduct(product){const key=String(product.asin||product.model||product.title);visitorPreferences.viewed=visitorPreferences.viewed||{};visitorPreferences.viewed[key]=Math.min(30,(visitorPreferences.viewed[key]||0)+1);rememberCategory(product.category);rememberTerm(product.title||'');savePreferences()}
 function renderProductCard(product){
  const article=document.createElement('article');article.className='product-card';
  article.dataset.category=String(product.category||'').toLowerCase();
@@ -210,24 +235,28 @@ function renderProductCard(product){
  article.dataset.date=product.addedAt||'';
  const imageWrap=document.createElement('div');imageWrap.className='product-image-wrap';
  if(product.image){
-  const img=document.createElement('img');img.className='product-image';img.src=product.image;img.alt=product.title||'Product image';img.loading='lazy';img.onerror=()=>{img.remove()};imageWrap.appendChild(img);
+  const img=document.createElement('img');img.className='product-image';img.src=product.image;img.alt=product.title||'Product image';img.loading='lazy';img.onerror=()=>{img.remove();const fallback=document.createElement('div');fallback.className='product-image-fallback';fallback.textContent='✧';fallback.setAttribute('aria-label','Product image unavailable');imageWrap.appendChild(fallback)};imageWrap.appendChild(img);
  }
  if(product.badge){const badge=document.createElement('span');badge.className='product-badge';badge.textContent=product.badge;imageWrap.appendChild(badge)}
  const body=document.createElement('div');body.className='product-card-body';
- const category=document.createElement('div');category.className='product-card-category';category.textContent=categoryName(article.dataset.category);
+ const category=document.createElement('div');category.className='product-card-category';category.textContent=product.subcategoryLabel||categoryName(article.dataset.category);
  const title=document.createElement('h3');title.textContent=product.title||'';
  const description=document.createElement('p');description.textContent=product.description||'';
  const link=document.createElement('a');link.className='button';link.href=product.amazonUrl;link.target='_blank';link.rel='sponsored nofollow noopener';link.textContent=productButtonLabels[languageSelect.value]||productButtonLabels.en;
- link.addEventListener('click',()=>{rememberCategory(product.category);rememberTerm(product.title||'')});body.append(category,title,description,link);article.append(imageWrap,body);return article;
+ link.addEventListener('click',()=>rememberProduct(product));body.append(category,title,description,link);article.append(imageWrap,body);return article;
 }
 function updateCatalogue(){
  const query=productSearch.value.trim().toLowerCase();
  const mode=productSortControl.value;
  let products=[...catalogueProducts];
+ if(catalogueMode==='for-you'){products.sort((a,b)=>recommendationScore(b)-recommendationScore(a));}
  products=products.filter(p=>(selectedCategory==='all'||String(p.category||'').toLowerCase()===selectedCategory)&&[p.title,p.description,p.category,p.badge].join(' ').toLowerCase().includes(query));
  products.sort((a,b)=>{if(mode==='price-asc')return Number(a.price||0)-Number(b.price||0);if(mode==='price-desc')return Number(b.price||0)-Number(a.price||0);const affinity=recommendationScore(b)-recommendationScore(a);return affinity||new Date(b.addedAt||0)-new Date(a.addedAt||0)});
  productGrid.replaceChildren();
  const cards=products.map(renderProductCard);cards.forEach(card=>productGrid.appendChild(card));
+ document.getElementById('allProductsTab').setAttribute('aria-pressed',String(catalogueMode==='all'));
+ document.getElementById('forYouTab').setAttribute('aria-pressed',String(catalogueMode==='for-you'));
+ document.getElementById('catalogueNote').textContent=catalogueMode==='for-you'?'Recommendations are based on products you view and searches saved only in this browser.':'Browse the complete catalogue across every category.';
  productGrid.classList.toggle('product-grid',cards.length>0);
  activeCategoryBar.hidden=selectedCategory==='all';
  if(selectedCategory!=='all')activeCategoryLabel.textContent=categoryName(selectedCategory);
@@ -237,7 +266,9 @@ function updateCatalogue(){
   productGrid.appendChild(empty);
  }
 }
-function selectCategory(slug){selectedCategory=slug;rememberCategory(slug);productSearch.value='';updateCatalogue()}
+function selectCategory(slug){selectedCategory=slug;catalogueMode='all';rememberCategory(slug);productSearch.value='';updateCatalogue()}
+document.getElementById('allProductsTab').addEventListener('click',()=>{catalogueMode='all';selectedCategory='all';updateCatalogue()});
+document.getElementById('forYouTab').addEventListener('click',()=>{catalogueMode='for-you';selectedCategory='all';updateCatalogue()});
 document.querySelectorAll('.category-link').forEach(link=>link.addEventListener('click',()=>{
  selectCategory(link.dataset.category);closeDrawer();document.getElementById('discover').scrollIntoView({behavior:'smooth'});
 }));
