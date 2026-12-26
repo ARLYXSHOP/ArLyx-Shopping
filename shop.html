@@ -181,6 +181,22 @@ button,select,input{max-width:100%;font:inherit}
 #discover .section-head h2{font-size:clamp(25px,3vw,34px);margin:0 0 5px}
 #discover .section-head .sub{font-size:14px}
 @media(max-width:560px){#discover.wrap{padding-top:18px}#discover .section-head h2{font-size:24px}}
+
+/* Predictive product search */
+.search-box{position:relative;min-width:0;flex:1}
+.search-box>.search{width:100%}
+.search-suggestions{position:absolute;z-index:20;top:calc(100% + 7px);left:0;right:0;max-height:min(420px,65vh);overflow:auto;background:#fff;border:1px solid #dfe7f2;border-radius:14px;box-shadow:0 18px 45px rgba(17,40,75,.16);padding:8px}
+.search-suggestions[hidden]{display:none}
+.suggestion-heading{padding:8px 10px 6px;color:#71819a;font-size:10px;font-weight:900;letter-spacing:1px;text-transform:uppercase}
+.suggestion-option{width:100%;border:0;background:#fff;border-radius:9px;padding:10px;display:flex;align-items:center;gap:11px;text-align:left;color:var(--ink);cursor:pointer}
+.suggestion-option:hover,.suggestion-option[aria-selected="true"]{background:#eef5ff}
+.suggestion-icon{width:34px;height:34px;flex:0 0 34px;border-radius:9px;background:#f0f5fc;display:grid;place-items:center;color:var(--blue);font-size:16px}
+.suggestion-copy{min-width:0;display:flex;flex-direction:column;gap:3px}
+.suggestion-copy strong{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.suggestion-copy small{font-size:11px;color:var(--muted)}
+.suggestion-empty{padding:13px 10px;color:var(--muted);font-size:13px}
+@media(max-width:560px){.search-box{width:100%}.search-suggestions{max-height:55vh}}
+
 </style>
 </head>
 <body>
@@ -206,7 +222,7 @@ button,select,input{max-width:100%;font:inherit}
 <section class="hero"><div class="eyebrow">A smarter way to discover</div><h1>Discover More.<br><span>Shop Smarter.</span></h1><p>Explore useful finds, thoughtful recommendations and product ideas selected to make everyday shopping easier.</p><button class="button" id="heroCategories">Explore categories</button></section>
 <section class="promo" aria-label="Shopping highlights"><div class="promo-inner"><div class="promo-copy"><div class="eyebrow">Smart finds. Better choices.</div><h2>Find something worth discovering.</h2><p>Explore hand-picked product ideas, compare prices and spot useful finds for everyday life.</p></div><button class="button" id="promoExplore">Explore products&nbsp; →</button></div></section>
 <section class="feature-section" aria-label="Featured collections"><div class="feature-head"><div class="eyebrow">Explore the highlights</div><h2>What are you looking for?</h2><p class="sub">Quick ways to discover products across the store.</p></div><div class="feature-grid"><article class="feature-card deal"><span class="feature-badge deal-badge">BEST DEALS</span><h3>Deals worth checking</h3><p>Browse products selected for their value. Prices are shown on the retailer's page.</p></article><article class="feature-card hot"><span class="feature-badge hot-badge">HOT PICKS</span><h3>Popular discoveries</h3><p>Explore interesting finds and useful products from across our categories.</p></article><article class="feature-card new"><span class="feature-badge new-badge">JUST ADDED</span><h3>Fresh arrivals</h3><p>See the newest additions first and discover what is new in the store.</p></article></div></section>
-<section class="wrap" id="discover"><div class="section-head"><div><div class="eyebrow">Just added</div><h2>Discover products</h2><p class="sub">Explore the latest additions or sort products by price.</p></div><div class="discover-tools"><input class="search" id="productSearch" type="search" placeholder="Search products..." aria-label="Search products"><select class="sort-select" id="productSort" aria-label="Sort products"><option value="newest">Newest first</option><option value="price-asc">Lowest price first</option><option value="price-desc">Highest price first</option></select><button class="recommend-reset" id="resetRecommendations" type="button">Reset my recommendations</button></div></div><div class="catalogue-tabs" role="group" aria-label="Product views"><button class="catalogue-tab" id="allProductsTab" type="button" aria-pressed="true">All products</button><button class="catalogue-tab" id="forYouTab" type="button" aria-pressed="false">For you ✦</button></div><p class="catalogue-note" id="catalogueNote">Explore every product, or see recommendations shaped by products you view and searches on this device.</p><div class="subcategory-filters" id="subcategoryFilters" aria-label="Product subcategories"></div><div class="category-filter" id="activeCategoryBar" hidden><span class="category-chip" id="activeCategoryLabel"></span><button class="clear-category" id="clearCategory">Show all products</button></div><div id="productGrid"><div class="empty">Our newest product discoveries will appear here first. Use the sorting option to find the lowest-priced products as soon as products are added.</div></div></section>
+<section class="wrap" id="discover"><div class="section-head"><div><div class="eyebrow">Just added</div><h2>Discover products</h2><p class="sub">Explore the latest additions or sort products by price.</p></div><div class="discover-tools"><div class="search-box"><input class="search" id="productSearch" type="search" placeholder="Search products..." aria-label="Search products" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="searchSuggestions"><div class="search-suggestions" id="searchSuggestions" role="listbox" hidden></div></div><select class="sort-select" id="productSort" aria-label="Sort products"><option value="newest">Newest first</option><option value="price-asc">Lowest price first</option><option value="price-desc">Highest price first</option></select><button class="recommend-reset" id="resetRecommendations" type="button">Reset my recommendations</button></div></div><div class="catalogue-tabs" role="group" aria-label="Product views"><button class="catalogue-tab" id="allProductsTab" type="button" aria-pressed="true">All products</button><button class="catalogue-tab" id="forYouTab" type="button" aria-pressed="false">For you ✦</button></div><p class="catalogue-note" id="catalogueNote">Explore every product, or see recommendations shaped by products you view and searches on this device.</p><div class="subcategory-filters" id="subcategoryFilters" aria-label="Product subcategories"></div><div class="category-filter" id="activeCategoryBar" hidden><span class="category-chip" id="activeCategoryLabel"></span><button class="clear-category" id="clearCategory">Show all products</button></div><div id="productGrid"><div class="empty">Our newest product discoveries will appear here first. Use the sorting option to find the lowest-priced products as soon as products are added.</div></div></section>
 <section class="wrap" id="customer-help" style="padding-top:24px"><div class="feature-head"><div class="eyebrow">Here to help</div><h2>Shopping made easier</h2><p class="sub">Choose your language, search products and select your shopping region. Purchases and delivery are completed by the retailer.</p></div><div class="feature-grid"><article class="feature-card"><h3>🔎 Find what you need</h3><p>Search the catalogue and sort by newest or price.</p></article><article class="feature-card"><h3>🌍 Shop for your region</h3><p>Choose your preferred country or Amazon marketplace when product links are added.</p></article><article class="feature-card"><h3>ℹ️ Clear information</h3><p>Check the retailer page for current price, availability, delivery and returns.</p></article></div><label for="countrySelect" style="display:block;margin-top:22px;font-weight:700">Shopping country / marketplace</label><select class="sort-select" id="countrySelect" style="margin-top:9px"><option value="US">United States — Amazon.com</option><option value="GB">United Kingdom — Amazon.co.uk</option><option value="AE">United Arab Emirates — Amazon.ae</option><option value="FR">France — Amazon.fr</option><option value="DE">Germany — Amazon.de</option><option value="ES">Spain — Amazon.es</option><option value="CA">Canada — Amazon.ca</option><option value="JP">Japan — Amazon.co.jp</option><option value="IN">India — Amazon.in</option></select></section>
 <section class="about" id="about"><div class="about-inner"><h2>Shopping, made clearer.</h2><p class="sub">ARLYX SHOPPING is a discovery platform designed to help you explore products and make informed shopping choices. Some links may be affiliate links. If you buy through them, we may earn a commission at no extra cost to you.</p></div></section>
 </main>
@@ -276,6 +292,52 @@ languageSelect.addEventListener("change",updateCatalogueViewText);
 // Catalogue is loaded from products.json. Only verified Amazon URLs are rendered as affiliate buttons.
 const productGrid=document.getElementById('productGrid');
 const productSearch=document.getElementById('productSearch');
+
+const suggestionBox=document.getElementById('searchSuggestions');
+let activeSuggestion=-1;
+const recentSearchKey='arlyx-recent-searches-v1';
+const searchWords={en:{recent:'RECENT SEARCHES',suggested:'SUGGESTED PRODUCTS',popular:'POPULAR SEARCHES',noResults:'No suggestions found'},fr:{recent:'RECHERCHES RÉCENTES',suggested:'PRODUITS SUGGÉRÉS',popular:'RECHERCHES POPULAIRES',noResults:'Aucune suggestion trouvée'},es:{recent:'BÚSQUEDAS RECIENTES',suggested:'PRODUCTOS SUGERIDOS',popular:'BÚSQUEDAS POPULARES',noResults:'No hay sugerencias'},de:{recent:'LETZTE SUCHEN',suggested:'PRODUKTVORSCHLÄGE',popular:'BELIEBTE SUCHEN',noResults:'Keine Vorschläge gefunden'},ar:{recent:'عمليات البحث الأخيرة',suggested:'منتجات مقترحة',popular:'عمليات بحث شائعة',noResults:'لا توجد اقتراحات'}};
+function readRecentSearches(){try{return JSON.parse(localStorage.getItem(recentSearchKey))||[]}catch{return []}}
+function saveRecentSearch(value){const q=value.trim();if(q.length<2)return;const list=[q,...readRecentSearches().filter(x=>x.toLowerCase()!==q.toLowerCase())].slice(0,7);try{localStorage.setItem(recentSearchKey,JSON.stringify(list))}catch{}}
+function suggestionButton(title,detail,icon){
+ const b=document.createElement('button');b.type='button';b.className='suggestion-option';b.setAttribute('role','option');b.dataset.value=title;
+ const ic=document.createElement('span');ic.className='suggestion-icon';ic.textContent=icon||'⌕';
+ const copy=document.createElement('span');copy.className='suggestion-copy';
+ const strong=document.createElement('strong');strong.textContent=title;
+ const small=document.createElement('small');small.textContent=detail||'';
+ copy.append(strong,small);b.append(ic,copy);
+ b.addEventListener('pointerdown',e=>e.preventDefault());
+ b.addEventListener('click',()=>chooseSearchSuggestion(title));
+ return b;
+}
+function closeSearchSuggestions(){suggestionBox.hidden=true;productSearch.setAttribute('aria-expanded','false');productSearch.removeAttribute('aria-activedescendant');activeSuggestion=-1}
+function chooseSearchSuggestion(value){productSearch.value=value;saveRecentSearch(value);closeSearchSuggestions();rememberTerm(value);updateCatalogue();productSearch.focus()}
+function showSearchSuggestions(){
+ const q=productSearch.value.trim().toLowerCase(), labels=searchWords[languageSelect.value]||searchWords.en;
+ suggestionBox.replaceChildren();activeSuggestion=-1;
+ const addGroup=(label,items)=>{if(!items.length)return;const heading=document.createElement('div');heading.className='suggestion-heading';heading.textContent=label;suggestionBox.appendChild(heading);items.forEach(item=>suggestionBox.appendChild(suggestionButton(item.title,item.detail,item.icon)))};
+ const recent=readRecentSearches().filter(x=>!q||x.toLowerCase().includes(q)).slice(0,4).map(x=>({title:x,detail:labels.recent,icon:'↺'}));
+ const productMatches=catalogueProducts.filter(p=>[p.title,p.category,p.subcategoryLabel,p.description].join(' ').toLowerCase().includes(q)).slice(0,6).map(p=>({title:p.title,detail:p.subcategoryLabel||categoryName(p.category),icon:'▣'}));
+ const popular=[...new Set(catalogueProducts.map(p=>p.subcategoryLabel||categoryName(p.category)).filter(Boolean))].slice(0,5).map(x=>({title:x,detail:labels.popular,icon:'✦'}));
+ if(q){addGroup(labels.suggested,productMatches);addGroup(labels.recent,recent)}
+ else{addGroup(labels.recent,recent);addGroup(labels.popular,popular)}
+ if(!suggestionBox.children.length){const empty=document.createElement('div');empty.className='suggestion-empty';empty.textContent=labels.noResults;suggestionBox.appendChild(empty)}
+ suggestionBox.hidden=false;productSearch.setAttribute('aria-expanded','true');
+}
+productSearch.addEventListener('focus',showSearchSuggestions);
+productSearch.addEventListener('input',showSearchSuggestions);
+productSearch.addEventListener('keydown',e=>{
+ const options=[...suggestionBox.querySelectorAll('.suggestion-option')];
+ if(e.key==='ArrowDown'&&options.length){e.preventDefault();activeSuggestion=(activeSuggestion+1)%options.length}
+ else if(e.key==='ArrowUp'&&options.length){e.preventDefault();activeSuggestion=(activeSuggestion-1+options.length)%options.length}
+ else if(e.key==='Enter'&&activeSuggestion>=0&&options[activeSuggestion]){e.preventDefault();chooseSearchSuggestion(options[activeSuggestion].dataset.value);return}
+ else if(e.key==='Escape'){closeSearchSuggestions();return}
+ else return;
+ options.forEach((o,i)=>{o.setAttribute('aria-selected',String(i===activeSuggestion));o.removeAttribute('id')});
+ if(options[activeSuggestion]){options[activeSuggestion].id='search-option-'+activeSuggestion;productSearch.setAttribute('aria-activedescendant',options[activeSuggestion].id);options[activeSuggestion].scrollIntoView({block:'nearest'})}
+});
+document.addEventListener('click',e=>{if(!e.target.closest('.search-box'))closeSearchSuggestions()});
+
 const productSortControl=document.getElementById('productSort');
 const activeCategoryBar=document.getElementById('activeCategoryBar');
 const activeCategoryLabel=document.getElementById('activeCategoryLabel');
@@ -353,7 +415,7 @@ document.querySelectorAll('.category-link').forEach(link=>link.addEventListener(
 }));
 clearCategoryButton.addEventListener('click',()=>selectCategory('all'));
 productSortControl.addEventListener('change',updateCatalogue);
-let searchMemoryTimer;productSearch.addEventListener('input',()=>{clearTimeout(searchMemoryTimer);searchMemoryTimer=setTimeout(()=>rememberTerm(productSearch.value),650);updateCatalogue()});
+let searchMemoryTimer;productSearch.addEventListener('input',()=>{clearTimeout(searchMemoryTimer);searchMemoryTimer=setTimeout(()=>{rememberTerm(productSearch.value);saveRecentSearch(productSearch.value)},650);updateCatalogue()});
 document.getElementById('categorySearch').addEventListener('input',e=>{
  const q=e.target.value.toLowerCase();
  document.querySelectorAll('.category-link').forEach(a=>a.style.display=a.innerText.toLowerCase().includes(q)?'':'none');
