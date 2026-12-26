@@ -522,7 +522,7 @@ function showSearchSuggestions(){
  suggestionBox.replaceChildren();activeSuggestion=-1;
  const addGroup=(label,items)=>{if(!items.length)return;const heading=document.createElement('div');heading.className='suggestion-heading';heading.textContent=label;suggestionBox.appendChild(heading);items.forEach(item=>suggestionBox.appendChild(suggestionButton(item)))};
  const recent=readRecentSearches().filter(x=>!q||x.toLowerCase().includes(q)).slice(0,4).map(x=>({title:x,detail:labels.recent,icon:'↺'}));
- const productMatches=catalogueProducts.filter(p=>[p.title,p.category,p.subcategory,p.subcategoryLabel,p.department,p.model,p.description].join(' ').toLowerCase().includes(q)).slice(0,6).map(p=>({title:p.title,detail:p.subcategoryLabel||categoryName(p.category),image:p.image||''}));
+ const productMatches=catalogueProducts.map(p=>({product:p,score:searchProductScore(p,q)})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score).slice(0,6).map(({product:p})=>({title:p.title,detail:p.subcategoryLabel||categoryName(p.category),image:p.image||''}));
  const popular=[...new Set(catalogueProducts.map(p=>p.subcategoryLabel||categoryName(p.category)).filter(Boolean))].slice(0,5).map(x=>({title:x,detail:labels.popular,icon:'✦'}));
  if(q){addGroup(labels.suggested,productMatches);addGroup(labels.recent,recent)}
  else{addGroup(labels.recent,recent);addGroup(labels.popular,popular)}
@@ -653,14 +653,54 @@ function renderProductCard(product){
  const actions=document.createElement('div');actions.className='card-actions';actions.append(listButton,fav);
  body.append(compareLabel,category,title,price,priceMeta,description,link,actions);article.append(imageWrap,body);return article;
 }
+function normalizeSearchText(value){return String(value||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().replace(/\\s+/g,' ')}
+const searchSynonymGroups=[
+ ['casque','casques','headphone','headphones','headset','audio'],
+ ['ecouteur','ecouteurs','earbuds','earphones','wireless earbuds'],
+ ['chargeur','chargeurs','charger','chargers','usb c','usb-c','power adapter'],
+ ['batterie externe','power bank','powerbank','portable charger','external battery'],
+ ['friteuse','friteuse a air','air fryer','airfryer'],
+ ['aspirateur','aspirateur robot','robot vacuum','robot cleaner','vacuum cleaner'],
+ ['liseuse','kindle','ebook reader','e reader','ereader'],
+ ['telephone','smartphone','mobile phone','cell phone'],
+ ['ordinateur','laptop','notebook','computer'],
+ ['enceinte','speaker','speakers','bluetooth speaker']
+];
+function searchProductScore(product,rawQuery){
+ const query=normalizeSearchText(rawQuery);if(!query)return 1;
+ const fields={title:normalizeSearchText(product.title),model:normalizeSearchText(product.model),category:normalizeSearchText([product.category,product.subcategory,product.subcategoryLabel,product.department].join(' ')),other:normalizeSearchText([product.description,product.badge].join(' '))};
+ const full=[fields.title,fields.model,fields.category,fields.other].join(' ');
+ const tokens=query.split(' ').filter(Boolean);let score=0,matched=0;
+ if(fields.title.includes(query))score+=120;
+ else if(full.includes(query))score+=65;
+ const expanded=tokens.map(token=>{
+  const group=searchSynonymGroups.find(g=>g.some(term=>normalizeSearchText(term)===token||normalizeSearchText(term).split(' ').includes(token)));
+  return group?group.map(normalizeSearchText):[token];
+ });
+ const words=full.split(' ');
+ const near=(a,b)=>{if(a===b)return true;if(Math.abs(a.length-b.length)>1||Math.min(a.length,b.length)<5)return false;let i=0,j=0,edits=0;while(i<a.length&&j<b.length){if(a[i]===b[j]){i++;j++}else{edits++;if(edits>1)return false;if(a.length>=b.length)i++;if(b.length>=a.length)j++}}return edits+(i<a.length||j<b.length?1:0)<=1};
+ expanded.forEach((choices,index)=>{
+  let hit=false,weight=0;
+  for(const choice of choices){if(!choice)continue;
+   if(fields.title.split(' ').some(w=>w===choice||near(w,choice))){hit=true;weight=Math.max(weight,14)}
+   else if(fields.model.split(' ').some(w=>w===choice||near(w,choice))){hit=true;weight=Math.max(weight,12)}
+   else if(fields.category.split(' ').some(w=>w===choice||near(w,choice))||fields.category.includes(choice)){hit=true;weight=Math.max(weight,9)}
+   else if(fields.other.split(' ').some(w=>w===choice||near(w,choice))||fields.other.includes(choice)){hit=true;weight=Math.max(weight,4)}
+  }
+  if(hit){matched++;score+=weight}
+ });
+ if(matched===tokens.length)score+=35;
+ else if(matched)score+=matched*3;
+ return matched?score:0;
+}
 function updateCatalogue(){
  const query=productSearch.value.trim().toLowerCase();
  const mode=productSortControl.value;
  let products=[...catalogueProducts];if(catalogueMode==='favourites')products=products.filter(p=>isFavourite(p));
  if(catalogueMode==='for-you'){products.sort((a,b)=>recommendationScore(b)-recommendationScore(a));}
  const minRaw=document.getElementById("minPrice").value.trim(),maxRaw=document.getElementById("maxPrice").value.trim(),min=minRaw===""?null:Number(minRaw),max=maxRaw===""?null:Number(maxRaw);
-products=products.filter(p=>{const words=[p.title,p.description,p.category,p.subcategory,p.subcategoryLabel,p.department,p.badge,p.model].join(" ").toLowerCase(),price=p.price===undefined||p.price===null||p.price===""?null:Number(p.price);return(selectedCategory==="all"||String(p.category||"").toLowerCase()===selectedCategory)&&(selectedSubcategory==="all"||p.subcategory===selectedSubcategory)&&words.includes(query)&&(min===null||(price!==null&&Number.isFinite(price)&&price>=min))&&(max===null||(price!==null&&Number.isFinite(price)&&price<=max))});
-products.sort((a,b)=>{const pa=a.price===undefined||a.price===null||a.price===""?null:Number(a.price),pb=b.price===undefined||b.price===null||b.price===""?null:Number(b.price);if(mode==="price-asc"||mode==="price-desc"){if(pa===null||!Number.isFinite(pa))return 1;if(pb===null||!Number.isFinite(pb))return -1;return mode==="price-asc"?pa-pb:pb-pa}if(mode==="oldest")return new Date(a.addedAt||0)-new Date(b.addedAt||0);if(mode==="newest")return new Date(b.addedAt||0)-new Date(a.addedAt||0);const affinity=recommendationScore(b)-recommendationScore(a);return affinity||new Date(b.addedAt||0)-new Date(a.addedAt||0)});
+products=products.filter(p=>{const price=p.price===undefined||p.price===null||p.price===""?null:Number(p.price);return(selectedCategory==="all"||String(p.category||"").toLowerCase()===selectedCategory)&&(selectedSubcategory==="all"||p.subcategory===selectedSubcategory)&&(!query||searchProductScore(p,query)>0)&&(min===null||(price!==null&&Number.isFinite(price)&&price>=min))&&(max===null||(price!==null&&Number.isFinite(price)&&price<=max))});
+products.sort((a,b)=>{const pa=a.price===undefined||a.price===null||a.price===""?null:Number(a.price),pb=b.price===undefined||b.price===null||b.price===""?null:Number(b.price);if(mode==="price-asc"||mode==="price-desc"){if(pa===null||!Number.isFinite(pa))return 1;if(pb===null||!Number.isFinite(pb))return -1;return mode==="price-asc"?pa-pb:pb-pa}if(mode==="oldest")return new Date(a.addedAt||0)-new Date(b.addedAt||0);if(mode==="newest")return new Date(b.addedAt||0)-new Date(a.addedAt||0);const relevance=searchProductScore(b,query)-searchProductScore(a,query);if(query&&relevance)return relevance;const affinity=recommendationScore(b)-recommendationScore(a);return affinity||new Date(b.addedAt||0)-new Date(a.addedAt||0)});
  productGrid.replaceChildren();
  renderSubcategoryFilters();
  const pc=catalogueProducts.filter(p=>p.price!==undefined&&p.price!==null&&p.price!==""&&Number.isFinite(Number(p.price))).length;document.getElementById("priceFilterNote").textContent=pc?"Price filters include "+pc+" products with listed prices. Confirm the final price on Amazon.":"No verified prices are available yet. Unpriced items stay separate when sorting by price; check Amazon for current prices.";
