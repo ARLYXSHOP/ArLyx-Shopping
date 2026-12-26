@@ -15,55 +15,63 @@
     "title": "Anker 511 Nano 3 — chargeur USB-C 30 W",
     "category": "technology",
     "description": "Chargeur compact Anker 511 Nano 3 de 30 W avec port USB-C et prise européenne. Vérifiez la compatibilité avec votre appareil et le contenu de la boîte sur Amazon.",
-    "image": "./assets/products/chargeur.svg",
+    "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx21gb8wl68pb7",
     "amazonUrl": "https://www.amazon.fr/dp/B0B2VC6J8Q?tag=noahstudio-21",
     "addedAt": "2026-12-25",
     "badge": "CHOIX PRATIQUE",
     "asin": "B0B2VC6J8Q",
-    "model": "A2147"
+    "model": "A2147",
+    "imageStatus": "product_image_found_online",
+    "imageSource": "Shopee product listing"
   },
   {
     "title": "Anker Power Bank 20 000 mAh",
     "category": "technology",
     "description": "Batterie externe Anker de grande capacité pour recharger vos appareils en déplacement. Comparez les ports, la puissance et la compatibilité sur Amazon.",
-    "image": "./assets/products/batterie.svg",
+    "image": "https://file.hstatic.net/1000153276/file/pin_du_phong_anker_325_20000_15w_-_a1286_8_78f45d6ccb58440c849df4fdc71cee01_grande.png",
     "amazonUrl": "https://www.amazon.fr/s?k=Anker+325+Power+Bank+20000+mAh+A1286&tag=noahstudio-21",
     "addedAt": "2026-12-25",
     "badge": "MOBILITÉ",
     "model": "A1286",
-    "imageStatus": "awaiting_exact_product_image"
+    "imageStatus": "product_image_found_online",
+    "imageSource": "Anker Vietnam product listing"
   },
   {
     "title": "Ninja Air Fryer MAX PRO 6,2 L",
     "category": "home-living",
     "description": "Friteuse à air chaud Ninja MAX PRO AF180EU de 6,2 litres, avec plusieurs modes de cuisson. Vérifiez la variante, la prise européenne et la disponibilité sur Amazon.",
-    "image": "./assets/products/airfryer.svg",
+    "image": "https://ninjahome.cz/cdn/shop/files/af180ukeu_hero_straight-on.png?v=1777366731",
     "amazonUrl": "https://www.amazon.fr/dp/B0CPFT191B?tag=noahstudio-21",
     "addedAt": "2026-12-25",
     "badge": "CUISINE",
     "asin": "B0CPFT191B",
-    "model": "AF180EU"
+    "model": "AF180EU",
+    "imageStatus": "product_image_found_online",
+    "imageSource": "Ninja official product page"
   },
   {
     "title": "Roborock Q5 Pro — aspirateur robot",
     "category": "home-living",
     "description": "Aspirateur robot Roborock Q5 Pro avec navigation LiDAR, brosse DuoRoller et aspiration annoncée jusqu’à 5 500 Pa. Vérifiez la variante et le contenu sur Amazon.",
-    "image": "./assets/products/robot.svg",
+    "image": "https://media2.nbb-cdn.de/images/products/Roborock-Q5-Pro-Front_2d09.jpg",
     "amazonUrl": "https://www.amazon.fr/dp/B0C8182997?tag=noahstudio-21",
     "addedAt": "2026-12-25",
     "badge": "MAISON",
     "asin": "B0C8182997",
-    "model": "Q5 Pro"
+    "model": "Q5 Pro",
+    "imageStatus": "product_image_found_online",
+    "imageSource": "Notebookbilliger product listing"
   },
   {
     "title": "Amazon Kindle 2024 — 16 Go",
     "category": "entertainment",
     "description": "Liseuse Kindle compacte de génération 2024 avec 16 Go de stockage. Comparez les coloris, la présence de publicités et les conditions de livraison sur Amazon.",
-    "image": "./assets/products/liseuse.svg",
+    "image": "https://www.digiexpert.si/_media/cvoEshop/image/6752daf6a444ad001c77764c_amazon-kindle-2024-16gb-black-1_original.png",
     "amazonUrl": "https://www.amazon.fr/s?k=Kindle+2024+16+Go&tag=noahstudio-21",
     "addedAt": "2026-12-25",
     "badge": "LECTURE",
     "model": "Kindle 2024 16 Go",
-    "imageStatus": "awaiting_exact_product_image"
+    "imageStatus": "product_image_found_online",
+    "imageSource": "Digiexpert product listing"
   }
 ]
