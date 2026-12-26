@@ -173,6 +173,14 @@ button,select,input{max-width:100%;font:inherit}
  .product-card:hover .product-image{transform:none}
 }
 
+/* Product-first storefront: keep the catalogue above promotional content */
+.hero,.promo,.feature-section{display:none!important}
+#discover.wrap{padding-top:24px;padding-bottom:46px}
+#discover .section-head{margin-bottom:16px}
+#discover .section-head .eyebrow{display:none}
+#discover .section-head h2{font-size:clamp(25px,3vw,34px);margin:0 0 5px}
+#discover .section-head .sub{font-size:14px}
+@media(max-width:560px){#discover.wrap{padding-top:18px}#discover .section-head h2{font-size:24px}}
 </style>
 </head>
 <body>
