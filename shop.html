@@ -616,14 +616,24 @@ function formatProductPrice(product){
  return 'Price unavailable';
 }
 function productPriceFreshness(product){
- if(!product?.priceCheckedAt)return 'Price not verified recently · check retailer';
+ const lang=languageSelect.value||'en';
+ const labels={
+  en:{missing:'Price not verified recently · check retailer',invalid:'Price date unavailable · check retailer',today:'Checked today',days:n=>'Checked '+n+' days ago',indicative:'Indicative price · checked ',old:'Older price · checked '},
+  fr:{missing:'Prix non vérifié récemment · vérifier le vendeur',invalid:'Date du prix indisponible · vérifier le vendeur',today:'Vérifié aujourd’hui',days:n=>'Vérifié il y a '+n+' jours',indicative:'Prix indicatif · vérifié le ',old:'Ancien prix · vérifié le '},
+  es:{missing:'Precio no verificado recientemente · consultar vendedor',invalid:'Fecha del precio no disponible · consultar vendedor',today:'Verificado hoy',days:n=>'Verificado hace '+n+' días',indicative:'Precio orientativo · verificado el ',old:'Precio antiguo · verificado el '},
+  de:{missing:'Preis nicht kürzlich geprüft · Händler prüfen',invalid:'Preisdatum nicht verfügbar · Händler prüfen',today:'Heute geprüft',days:n=>'Vor '+n+' Tagen geprüft',indicative:'Richtpreis · geprüft am ',old:'Älterer Preis · geprüft am '},
+  ar:{missing:'لم يتم التحقق من السعر مؤخرًا · راجع المتجر',invalid:'تاريخ السعر غير متاح · راجع المتجر',today:'تم التحقق اليوم',days:n=>'تم التحقق قبل '+n+' يومًا',indicative:'سعر إرشادي · تاريخ التحقق ',old:'سعر قديم · تاريخ التحقق '}
+ };
+ const t=labels[lang]||labels.en;
+ if(!product?.priceCheckedAt)return t.missing;
  const checked=new Date(product.priceCheckedAt+'T12:00:00');
- if(!Number.isFinite(checked.getTime()))return 'Price date unavailable · check retailer';
+ if(!Number.isFinite(checked.getTime()))return t.invalid;
  const age=Math.max(0,Math.floor((Date.now()-checked.getTime())/86400000));
- const date=checked.toLocaleDateString(languageSelect.value==='fr'?'fr-FR':'en-GB',{day:'numeric',month:'short',year:'numeric'});
- if(age<=7)return 'Checked '+(age===0?'today':age+' days ago')+' · '+date;
- if(age<=30)return 'Indicative price · checked '+date;
- return 'Older price · checked '+date;
+ const locale={en:'en-GB',fr:'fr-FR',es:'es-ES',de:'de-DE',ar:'ar' }[lang]||'en-GB';
+ const date=checked.toLocaleDateString(locale,{day:'numeric',month:'short',year:'numeric'});
+ if(age<=7)return (age===0?t.today:t.days(age))+' · '+date;
+ if(age<=30)return t.indicative+date;
+ return t.old+date;
 }
 function renderProductCard(product){
  const article=document.createElement('article');article.className='product-card';
