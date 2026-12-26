@@ -198,6 +198,17 @@ const savedLanguage=localStorage.getItem("arlyx-language");
 languageSelect.value=savedLanguage||"en";
 applyLanguage(languageSelect.value);
 languageSelect.addEventListener("change",e=>applyLanguage(e.target.value));
+
+const catalogueViewText={
+ en:{all:"All products",you:"For you ✦",allTypes:"All types",allNote:"Browse the complete catalogue across every category.",youNote:"Recommendations are based on products you view and searches saved only in this browser."},
+ fr:{all:"Tous les produits",you:"Pour vous ✦",allTypes:"Tous les types",allNote:"Parcourez tout le catalogue, toutes catégories confondues.",youNote:"Les recommandations utilisent les produits consultés et les recherches enregistrées sur cet appareil."},
+ es:{all:"Todos los productos",you:"Para ti ✦",allTypes:"Todos los tipos",allNote:"Explora todo el catálogo en todas las categorías.",youNote:"Las recomendaciones se basan en los productos vistos y las búsquedas guardadas en este navegador."},
+ de:{all:"Alle Produkte",you:"Für dich ✦",allTypes:"Alle Typen",allNote:"Durchsuche den gesamten Katalog in allen Kategorien.",youNote:"Empfehlungen basieren auf angesehenen Produkten und Suchanfragen in diesem Browser."},
+ ar:{all:"كل المنتجات",you:"لك ✦",allTypes:"كل الأنواع",allNote:"تصفح الكتالوج الكامل من جميع الفئات.",youNote:"تعتمد التوصيات على المنتجات التي تشاهدها وعمليات البحث المحفوظة في هذا المتصفح."}
+};
+function updateCatalogueViewText(){const t=catalogueViewText[languageSelect.value]||catalogueViewText.en;document.getElementById('allProductsTab').textContent=t.all;document.getElementById('forYouTab').textContent=t.you;const allTypes=document.querySelector('#subcategoryFilters .subcategory-chip');if(allTypes&&allTypes.dataset.allTypes==='1')allTypes.textContent=t.allTypes;document.getElementById('catalogueNote').textContent=catalogueMode==='for-you'?t.youNote:t.allNote}
+languageSelect.addEventListener("change",updateCatalogueViewText);
+
 // Catalogue is loaded from products.json. Only verified Amazon URLs are rendered as affiliate buttons.
 const productGrid=document.getElementById('productGrid');
 const productSearch=document.getElementById('productSearch');
@@ -259,7 +270,7 @@ function updateCatalogue(){
  const cards=products.map(renderProductCard);cards.forEach(card=>productGrid.appendChild(card));
  document.getElementById('allProductsTab').setAttribute('aria-pressed',String(catalogueMode==='all'));
  document.getElementById('forYouTab').setAttribute('aria-pressed',String(catalogueMode==='for-you'));
- document.getElementById('catalogueNote').textContent=catalogueMode==='for-you'?'Recommendations are based on products you view and searches saved only in this browser.':'Browse the complete catalogue across every category.';
+ const viewText=catalogueViewText[languageSelect.value]||catalogueViewText.en;document.getElementById('catalogueNote').textContent=catalogueMode==='for-you'?viewText.youNote:viewText.allNote;
  productGrid.classList.toggle('product-grid',cards.length>0);
  activeCategoryBar.hidden=selectedCategory==='all';
  if(selectedCategory!=='all')activeCategoryLabel.textContent=categoryName(selectedCategory);
@@ -269,7 +280,7 @@ function updateCatalogue(){
   productGrid.appendChild(empty);
  }
 }
-function renderSubcategoryFilters(){const root=document.getElementById('subcategoryFilters');if(!root)return;root.replaceChildren();const entries=[...new Map(catalogueProducts.filter(p=>p.subcategory).map(p=>[p.subcategory,{key:p.subcategory,label:p.subcategoryLabel||p.subcategory}])).values()];if(!entries.length){root.hidden=true;return}root.hidden=false;const all=document.createElement('button');all.type='button';all.className='subcategory-chip'+(selectedSubcategory==='all'?' active':'');all.textContent='All types';all.addEventListener('click',()=>{selectedSubcategory='all';updateCatalogue()});root.appendChild(all);entries.forEach(item=>{const b=document.createElement('button');b.type='button';b.className='subcategory-chip'+(selectedSubcategory===item.key?' active':'');b.textContent=item.label;b.addEventListener('click',()=>{selectedSubcategory=item.key;selectedCategory='all';catalogueMode='all';updateCatalogue()});root.appendChild(b)})}
+function renderSubcategoryFilters(){const root=document.getElementById('subcategoryFilters');if(!root)return;root.replaceChildren();const entries=[...new Map(catalogueProducts.filter(p=>p.subcategory).map(p=>[p.subcategory,{key:p.subcategory,label:p.subcategoryLabel||p.subcategory}])).values()];if(!entries.length){root.hidden=true;return}root.hidden=false;const all=document.createElement('button');all.type='button';all.className='subcategory-chip'+(selectedSubcategory==='all'?' active':'');all.textContent=(catalogueViewText[languageSelect.value]||catalogueViewText.en).allTypes;all.dataset.allTypes='1';all.addEventListener('click',()=>{selectedSubcategory='all';updateCatalogue()});root.appendChild(all);entries.forEach(item=>{const b=document.createElement('button');b.type='button';b.className='subcategory-chip'+(selectedSubcategory===item.key?' active':'');b.textContent=item.label;b.addEventListener('click',()=>{selectedSubcategory=item.key;selectedCategory='all';catalogueMode='all';updateCatalogue()});root.appendChild(b)})}
 function selectCategory(slug){selectedCategory=slug;selectedSubcategory='all';catalogueMode='all';rememberCategory(slug);productSearch.value='';updateCatalogue()}
 document.getElementById('allProductsTab').addEventListener('click',()=>{catalogueMode='all';selectedCategory='all';selectedSubcategory='all';updateCatalogue()});
 document.getElementById('forYouTab').addEventListener('click',()=>{catalogueMode='for-you';selectedCategory='all';selectedSubcategory='all';updateCatalogue()});
