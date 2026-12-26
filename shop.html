@@ -457,18 +457,20 @@ document.getElementById('categorySearch').addEventListener('input',e=>{
  document.querySelectorAll('.category-link').forEach(a=>a.style.display=a.innerText.toLowerCase().includes(q)?'':'none');
 });
 
-// Scroll-aware floating shortcuts. They appear while moving down and tuck away while moving up.
+// Reliable scroll-aware floating shortcuts.
 const quickMenu=document.getElementById('quickMenu');
-let lastScrollY=window.scrollY,scrollDirectionTimer;
+let lastScrollY=window.scrollY;
 window.addEventListener('scroll',()=>{
- const currentY=window.scrollY,delta=currentY-lastScrollY;
- if(Math.abs(delta)>4){
-  if(currentY>180&&delta>0){quickMenu.classList.add('visible')}
-  else if(delta<0){quickMenu.classList.remove('visible')}
-  lastScrollY=currentY;
+ const currentY=window.scrollY;
+ const delta=currentY-lastScrollY;
+ if(currentY<=180){
+  quickMenu.classList.remove('visible');
+ }else if(delta>0){
+  quickMenu.classList.add('visible');
+ }else if(delta<0){
+  quickMenu.classList.remove('visible');
  }
- clearTimeout(scrollDirectionTimer);
- scrollDirectionTimer=setTimeout(()=>{if(window.scrollY<180)quickMenu.classList.remove('visible')},180);
+ lastScrollY=currentY;
 },{passive:true});
 document.getElementById('quickCategories').addEventListener('click',()=>document.getElementById('openDrawer').click());
 document.getElementById('quickSearch').addEventListener('click',()=>{
