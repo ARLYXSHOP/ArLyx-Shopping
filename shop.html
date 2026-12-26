@@ -470,7 +470,7 @@ languageSelect.addEventListener("change",updateCatalogueViewText);
 // Catalogue is loaded from products.json. Only verified Amazon URLs are rendered as affiliate buttons.
 const productGrid=document.getElementById('productGrid');
 const productSearch=document.getElementById('productSearch');
-document.getElementById('productSearchButton')?.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();const term=productSearch.value.trim();closeSearchSuggestions();setBrowsePanel(false);if(term){rememberTerm(term);saveRecentSearch(term)}updateCatalogue();requestAnimationFrame(()=>document.getElementById('productGrid')?.scrollIntoView({behavior:'smooth',block:'start'}));});
+document.getElementById('productSearchButton')?.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();submitProductSearch();});
 
 const suggestionBox=document.getElementById('searchSuggestions');
 let activeSuggestion=-1;
@@ -496,6 +496,7 @@ function suggestionButton(item){
 }
 function makeSuggestionIcon(symbol){const ic=document.createElement('span');ic.className='suggestion-icon';ic.textContent=symbol;return ic;}
 function closeSearchSuggestions(){suggestionBox.hidden=true;productSearch.setAttribute('aria-expanded','false');productSearch.removeAttribute('aria-activedescendant');activeSuggestion=-1}
+function submitProductSearch(){const term=productSearch.value.trim();closeSearchSuggestions();setBrowsePanel(false);if(term){rememberTerm(term);saveRecentSearch(term)}updateCatalogue();requestAnimationFrame(()=>document.getElementById('productGrid')?.scrollIntoView({behavior:'smooth',block:'start'}));}
 function chooseSearchSuggestion(value){productSearch.value=value;saveRecentSearch(value);closeSearchSuggestions();rememberTerm(value);updateCatalogue();productSearch.focus()}
 function showSearchSuggestions(){
  const q=productSearch.value.trim().toLowerCase(), labels=searchWords[languageSelect.value]||searchWords.en;
@@ -513,9 +514,9 @@ productSearch.addEventListener('focus',showSearchSuggestions);
 productSearch.addEventListener('input',showSearchSuggestions);
 productSearch.addEventListener('keydown',e=>{
  const options=[...suggestionBox.querySelectorAll('.suggestion-option')];
+ if(e.key==='Enter'){e.preventDefault();if(activeSuggestion>=0&&options[activeSuggestion])productSearch.value=options[activeSuggestion].dataset.value;submitProductSearch();return}
  if(e.key==='ArrowDown'&&options.length){e.preventDefault();activeSuggestion=(activeSuggestion+1)%options.length}
  else if(e.key==='ArrowUp'&&options.length){e.preventDefault();activeSuggestion=(activeSuggestion-1+options.length)%options.length}
- else if(e.key==='Enter'&&activeSuggestion>=0&&options[activeSuggestion]){e.preventDefault();chooseSearchSuggestion(options[activeSuggestion].dataset.value);return}
  else if(e.key==='Escape'){closeSearchSuggestions();return}
  else return;
  options.forEach((o,i)=>{o.setAttribute('aria-selected',String(i===activeSuggestion));o.removeAttribute('id')});
