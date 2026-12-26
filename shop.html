@@ -269,9 +269,9 @@ body.shopping-modal-open{overflow:hidden}
 /* One compact bottom button contains all browsing controls */
 header{height:68px;min-height:68px;padding:0 5%;justify-content:center}
 header nav,header .header-actions{display:none!important}
-#browseToolsToggle{position:fixed;right:18px;bottom:calc(22px + env(safe-area-inset-bottom));z-index:120;display:grid;place-items:center;width:54px;height:54px;border:0;border-radius:50%;background:#1769e0;color:#fff;font-size:32px;line-height:1;box-shadow:0 9px 28px rgba(23,105,224,.35);cursor:pointer;transition:transform .22s,background .22s}
+#browseToolsToggle{position:fixed;left:18px;right:auto;bottom:calc(22px + env(safe-area-inset-bottom));z-index:120;display:grid;place-items:center;width:54px;height:54px;border:0;border-radius:50%;background:#1769e0;color:#fff;font-size:32px;line-height:1;box-shadow:0 9px 28px rgba(23,105,224,.35);cursor:pointer;transition:transform .22s,background .22s}
 #browseToolsToggle[aria-expanded="true"]{transform:rotate(180deg);background:#102544}
-#browseToolsPanel{position:fixed;left:12px;right:12px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:119;max-width:620px;margin-left:auto;max-height:min(76vh,680px);overflow:auto;overscroll-behavior:contain;padding:18px;background:rgba(255,255,255,.98);border:1px solid #dce6f3;border-radius:20px;box-shadow:0 18px 55px rgba(12,31,58,.24);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);opacity:0;visibility:hidden;pointer-events:none;transform:translateY(14px) scale(.98);transform-origin:bottom right;transition:opacity .2s,transform .2s,visibility .2s}
+#browseToolsPanel{position:fixed;left:12px;right:auto;width:min(620px,calc(100vw - 24px));bottom:calc(88px + env(safe-area-inset-bottom));z-index:119;max-width:620px;margin-left:0;max-height:min(76vh,680px);overflow:auto;overscroll-behavior:contain;padding:18px;background:rgba(255,255,255,.98);border:1px solid #dce6f3;border-radius:20px;box-shadow:0 18px 55px rgba(12,31,58,.24);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);opacity:0;visibility:hidden;pointer-events:none;transform:translateY(14px) scale(.98);transform-origin:bottom right;transition:opacity .2s,transform .2s,visibility .2s}
 #browseToolsPanel.open{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0) scale(1)}
 #browseToolsPanel .browse-panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
 #browseToolsPanel .browse-panel-head strong{font-size:17px}
@@ -292,7 +292,7 @@ header nav,header .header-actions{display:none!important}
 #browseToolsPanel .browse-panel-note{font-size:12px;color:#71829a;margin:0 0 12px}
 @media(max-width:560px){
  header{height:60px;min-height:60px}
- #browseToolsToggle{right:14px;bottom:calc(16px + env(safe-area-inset-bottom));width:52px;height:52px}
+ #browseToolsToggle{left:14px;right:auto;bottom:calc(16px + env(safe-area-inset-bottom));width:52px;height:52px}
  #browseToolsPanel{left:8px;right:8px;bottom:calc(78px + env(safe-area-inset-bottom));max-height:78vh;padding:15px;border-radius:18px}
  #browseToolsPanel .refine-controls{grid-template-columns:1fr 1fr}
  #browseToolsPanel .refine-controls label:last-child{grid-column:1/-1}
@@ -603,11 +603,9 @@ const browseClose=document.getElementById('browseToolsClose');
 const moveTo=(selector,target)=>{const node=document.querySelector(selector),dest=document.getElementById(target);if(node&&dest)dest.appendChild(node)};
 moveTo('#languageSelect','browsePanelHeaderControls');
 moveTo('#openDrawer','browsePanelHeaderControls');
-moveTo('#productSearch','browsePanelSearchControls');
+moveTo('.search-box','browsePanelSearchControls');
 moveTo('#resetRecommendations','browsePanelSearchControls');
-moveTo('#allProductsTab','browsePanelTabs');
-moveTo('#forYouTab','browsePanelTabs');
-moveTo('#favouritesTab','browsePanelTabs');
+moveTo('.catalogue-tabs','browsePanelTabs');
 moveTo('.refine-panel','browsePanelFilters');
 moveTo('#subcategoryFilters','browsePanelCategories');
 const countryLabel=document.querySelector("label[for='countrySelect']");
