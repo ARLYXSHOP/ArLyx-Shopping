@@ -470,7 +470,7 @@ languageSelect.addEventListener("change",updateCatalogueViewText);
 // Catalogue is loaded from products.json. Only verified Amazon URLs are rendered as affiliate buttons.
 const productGrid=document.getElementById('productGrid');
 const productSearch=document.getElementById('productSearch');
-document.getElementById('productSearchButton')?.addEventListener('click',()=>{closeSearchSuggestions();setBrowsePanel(false);updateCatalogue();document.getElementById('productGrid')?.scrollIntoView({behavior:'smooth',block:'start'});});
+document.getElementById('productSearchButton')?.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();const term=productSearch.value.trim();closeSearchSuggestions();setBrowsePanel(false);if(term){rememberTerm(term);saveRecentSearch(term)}updateCatalogue();requestAnimationFrame(()=>document.getElementById('productGrid')?.scrollIntoView({behavior:'smooth',block:'start'}));});
 
 const suggestionBox=document.getElementById('searchSuggestions');
 let activeSuggestion=-1;
@@ -660,7 +660,7 @@ const countryLabel=document.querySelector("label[for='countrySelect']");
 const countrySelectNode=document.getElementById('countrySelect');
 const countryWrap=document.getElementById('browseCountryWrap');
 if(countryLabel&&countrySelectNode&&countryWrap){countryLabel.textContent='Shopping country / marketplace';countryWrap.appendChild(countryLabel);countryWrap.appendChild(countrySelectNode)}
-function setBrowsePanel(open){browsePanel.classList.toggle('open',open);browsePanel.setAttribute('aria-hidden',String(!open));browseToggle.setAttribute('aria-expanded',String(open));browseToggle.innerHTML=open?'×':'›';if(open){showSearchSuggestions();productSearch.focus();}}
+function setBrowsePanel(open){browsePanel.classList.toggle('open',open);browsePanel.setAttribute('aria-hidden',String(!open));browseToggle.setAttribute('aria-expanded',String(open));browseToggle.innerHTML=open?'×':'›';browsePanel.style.setProperty('display',open?'block':'none','important');browsePanel.style.setProperty('visibility',open?'visible':'hidden','important');browsePanel.style.setProperty('pointer-events',open?'auto':'none','important');if(open){showSearchSuggestions();productSearch.focus();}}
 browseToggle.addEventListener('click',()=>setBrowsePanel(!browsePanel.classList.contains('open')));
 browseClose.addEventListener('click',()=>{setBrowsePanel(false);browseToggle.focus()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&browsePanel.classList.contains('open'))setBrowsePanel(false)});
