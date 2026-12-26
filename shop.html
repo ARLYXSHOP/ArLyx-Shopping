@@ -265,14 +265,53 @@ body.shopping-modal-open{overflow:hidden}
 .review-status{font-size:13px;color:#64748b;line-height:1.5}
 @media(max-width:560px){.review-form{padding:12px}.review-item{padding:12px}}
 
+
+/* One compact bottom button contains all browsing controls */
+header{height:68px;min-height:68px;padding:0 5%;justify-content:center}
+header nav,header .header-actions{display:none!important}
+#browseToolsToggle{position:fixed;right:18px;bottom:calc(22px + env(safe-area-inset-bottom));z-index:120;display:grid;place-items:center;width:54px;height:54px;border:0;border-radius:50%;background:#1769e0;color:#fff;font-size:32px;line-height:1;box-shadow:0 9px 28px rgba(23,105,224,.35);cursor:pointer;transition:transform .22s,background .22s}
+#browseToolsToggle[aria-expanded="true"]{transform:rotate(180deg);background:#102544}
+#browseToolsPanel{position:fixed;left:12px;right:12px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:119;max-width:620px;margin-left:auto;max-height:min(76vh,680px);overflow:auto;overscroll-behavior:contain;padding:18px;background:rgba(255,255,255,.98);border:1px solid #dce6f3;border-radius:20px;box-shadow:0 18px 55px rgba(12,31,58,.24);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);opacity:0;visibility:hidden;pointer-events:none;transform:translateY(14px) scale(.98);transform-origin:bottom right;transition:opacity .2s,transform .2s,visibility .2s}
+#browseToolsPanel.open{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0) scale(1)}
+#browseToolsPanel .browse-panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+#browseToolsPanel .browse-panel-head strong{font-size:17px}
+#browseToolsClose{width:36px;height:36px;border:0;border-radius:50%;background:#eef3fa;color:#14233b;font-size:23px;cursor:pointer}
+#browseToolsPanel .browse-panel-controls{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+#browseToolsPanel .browse-panel-controls>*{max-width:100%}
+#browseToolsPanel .locale-select{width:auto;max-width:100%;min-width:135px}
+#browseToolsPanel #openDrawer{padding:11px 14px}
+#browseToolsPanel .search-box{width:100%;max-width:none}
+#browseToolsPanel .search{width:100%;max-width:none}
+#browseToolsPanel .discover-tools{display:flex;flex-direction:column;align-items:stretch;width:100%;gap:9px}
+#browseToolsPanel .recommend-reset{width:100%}
+#browseToolsPanel .catalogue-tabs{position:static!important;display:flex;flex-wrap:wrap;margin:0 0 12px;padding:0;background:transparent;backdrop-filter:none}
+#browseToolsPanel .refine-panel{margin-bottom:12px}
+#browseToolsPanel .subcategory-filters{max-height:120px;overflow:auto}
+#browseToolsPanel .browse-country{display:flex;flex-direction:column;gap:7px;margin-top:12px;font-size:12px;font-weight:700;color:#53657e}
+#browseToolsPanel #countrySelect{width:100%;min-width:0}
+#browseToolsPanel .browse-panel-note{font-size:12px;color:#71829a;margin:0 0 12px}
+@media(max-width:560px){
+ header{height:60px;min-height:60px}
+ #browseToolsToggle{right:14px;bottom:calc(16px + env(safe-area-inset-bottom));width:52px;height:52px}
+ #browseToolsPanel{left:8px;right:8px;bottom:calc(78px + env(safe-area-inset-bottom));max-height:78vh;padding:15px;border-radius:18px}
+ #browseToolsPanel .refine-controls{grid-template-columns:1fr 1fr}
+ #browseToolsPanel .refine-controls label:last-child{grid-column:1/-1}
+}
+
 </style>
 </head>
 <body>
 <header><a class="logo" href="./index.html">ARLYX<span>SHOPPING</span></a><nav><a href="./index.html">Home</a><a href="#discover">Products</a><a href="#about">About</a></nav><div class="header-actions"><select class="locale-select" id="languageSelect" aria-label="Choose language"><option value="en">🌐 English</option><option value="fr">🇫🇷 Français</option><option value="es">🇪🇸 Español</option><option value="de">🇩🇪 Deutsch</option><option value="ar">🇸🇦 العربية</option></select><button class="button" id="openDrawer" aria-controls="categoryDrawer" aria-expanded="false">☷ Categories</button></div></header>
-<div class="quick-menu" id="quickMenu" aria-label="Quick navigation">
- <button type="button" class="quick-menu-button" id="quickCategories"><span aria-hidden="true">☷</span><span>Categories</span></button>
- <button type="button" class="quick-menu-button quick-search-button" id="quickSearch"><span aria-hidden="true">⌕</span><span>Search</span></button>
-</div>
+<button type="button" id="browseToolsToggle" aria-label="Open filters and shopping tools" aria-controls="browseToolsPanel" aria-expanded="false">›</button>
+<section id="browseToolsPanel" aria-label="Search and shopping filters" aria-hidden="true">
+ <div class="browse-panel-head"><strong>Search &amp; filters</strong><button type="button" id="browseToolsClose" aria-label="Close">×</button></div>
+ <div class="browse-panel-controls" id="browsePanelHeaderControls"></div>
+ <div class="browse-panel-controls" id="browsePanelSearchControls"></div>
+ <div id="browsePanelTabs"></div>
+ <p class="browse-panel-note">All browsing tools are together here. Close this panel to return to the products.</p>
+ <div id="browsePanelFilters"></div><div id="browsePanelCategories"></div>
+ <label class="browse-country" id="browseCountryWrap">Shopping country / marketplace</label>
+</section>
 <div class="drawer-shade" id="drawerShade"></div>
 <aside class="drawer" id="categoryDrawer" aria-label="Shop categories" aria-hidden="true">
  <div class="drawer-head"><div class="drawer-title">Explore categories</div><button class="close-drawer" id="closeDrawer" aria-label="Close categories">×</button></div>
@@ -558,25 +597,28 @@ document.getElementById('categorySearch').addEventListener('input',e=>{
 });
 
 // Reliable scroll-aware floating shortcuts.
-const quickMenu=document.getElementById('quickMenu');
-let lastScrollY=window.scrollY;
-window.addEventListener('scroll',()=>{
- const currentY=window.scrollY;
- const delta=currentY-lastScrollY;
- if(currentY<=180){
-  quickMenu.classList.remove('visible');
- }else if(delta>0){
-  quickMenu.classList.add('visible');
- }else if(delta<0){
-  quickMenu.classList.remove('visible');
- }
- lastScrollY=currentY;
-},{passive:true});
-document.getElementById('quickCategories').addEventListener('click',()=>document.getElementById('openDrawer').click());
-document.getElementById('quickSearch').addEventListener('click',()=>{
- document.getElementById('discover').scrollIntoView({behavior:'smooth',block:'start'});
- setTimeout(()=>document.getElementById('productSearch').focus({preventScroll:true}),350);
-});
+const browsePanel=document.getElementById('browseToolsPanel');
+const browseToggle=document.getElementById('browseToolsToggle');
+const browseClose=document.getElementById('browseToolsClose');
+const moveTo=(selector,target)=>{const node=document.querySelector(selector),dest=document.getElementById(target);if(node&&dest)dest.appendChild(node)};
+moveTo('#languageSelect','browsePanelHeaderControls');
+moveTo('#openDrawer','browsePanelHeaderControls');
+moveTo('#productSearch','browsePanelSearchControls');
+moveTo('#resetRecommendations','browsePanelSearchControls');
+moveTo('#allProductsTab','browsePanelTabs');
+moveTo('#forYouTab','browsePanelTabs');
+moveTo('#favouritesTab','browsePanelTabs');
+moveTo('.refine-panel','browsePanelFilters');
+moveTo('#subcategoryFilters','browsePanelCategories');
+const countryLabel=document.querySelector("label[for='countrySelect']");
+const countrySelectNode=document.getElementById('countrySelect');
+const countryWrap=document.getElementById('browseCountryWrap');
+if(countryLabel&&countrySelectNode&&countryWrap){countryLabel.textContent='Shopping country / marketplace';countryWrap.appendChild(countrySelectNode)}
+function setBrowsePanel(open){browsePanel.classList.toggle('open',open);browsePanel.setAttribute('aria-hidden',String(!open));browseToggle.setAttribute('aria-expanded',String(open));browseToggle.textContent=open?'×':'›';if(open)browseClose.focus()}
+browseToggle.addEventListener('click',()=>setBrowsePanel(!browsePanel.classList.contains('open')));
+browseClose.addEventListener('click',()=>{setBrowsePanel(false);browseToggle.focus()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&browsePanel.classList.contains('open'))setBrowsePanel(false)});
+document.addEventListener('click',e=>{if(browsePanel.classList.contains('open')&&!browsePanel.contains(e.target)&&!browseToggle.contains(e.target))setBrowsePanel(false)});
 const countrySelect=document.getElementById('countrySelect');
 countrySelect.value=localStorage.getItem('arlyx-country')||'US';
 countrySelect.addEventListener('change',e=>localStorage.setItem('arlyx-country',e.target.value));
