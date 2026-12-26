@@ -344,6 +344,18 @@ header nav,header .header-actions{display:none!important}
   #browseToolsPanel{top:54px!important;left:7px!important;width:calc(100vw - 45px)!important}
 }
 
+
+/* Clear product pricing and trust cues on catalogue cards */
+.product-card-body{gap:0}
+.product-price{display:block;font-size:20px;line-height:1.2;font-weight:900;letter-spacing:-.35px;color:#102544;margin:4px 0 3px}
+.product-price.price-unavailable{font-size:13px;letter-spacing:0;color:#64748b;font-weight:800}
+.product-price-meta{font-size:10px;line-height:1.45;color:#8391a5;margin:0 0 12px;min-height:14px}
+.product-card p{margin-top:0}
+.product-image-fallback{min-height:100%;font-size:46px}
+@media(max-width:560px){
+ #productGrid .product-price{font-size:16px;margin:4px 0 2px}
+ #productGrid .product-price-meta{font-size:9px;margin-bottom:8px;min-height:12px}
+}
 </style>
 </head>
 <body>
@@ -587,23 +599,52 @@ function isAmazonUrl(value){
  try{return /(^|\.)amazon\.[a-z.]+$/i.test(new URL(value).hostname)}catch{return false}
 }
 function rememberProduct(product){const key=String(product.asin||product.model||product.title);visitorPreferences.viewed=visitorPreferences.viewed||{};visitorPreferences.viewed[key]=Math.min(30,(visitorPreferences.viewed[key]||0)+1);rememberCategory(product.category);rememberTerm(product.title||'');savePreferences()}
-function formatProductPrice(product){const value=product?.price;const amount=value!==undefined&&value!==null&&value!==''?Number(value):NaN;if(Number.isFinite(amount)&&amount>0)return new Intl.NumberFormat(languageSelect.value==='fr'?'fr-FR':'en-US',{style:'currency',currency:product.priceCurrency||product.currency||'EUR'}).format(amount);return 'Check price'}
+function formatProductPrice(product){
+ const value=product?.price,amount=value!==undefined&&value!==null&&value!==''?Number(value):NaN;
+ if(Number.isFinite(amount)&&amount>0){
+  const locales={fr:'fr-FR',en:'en-US',es:'es-ES',de:'de-DE',ar:'ar-AE'};
+  return new Intl.NumberFormat(locales[languageSelect.value]||'en-US',{style:'currency',currency:product.priceCurrency||product.currency||'EUR'}).format(amount);
+ }
+ return 'Price unavailable';
+}
+function productPriceFreshness(product){
+ if(!product?.priceCheckedAt)return 'Price not verified recently · check retailer';
+ const checked=new Date(product.priceCheckedAt+'T12:00:00');
+ if(!Number.isFinite(checked.getTime()))return 'Price date unavailable · check retailer';
+ const age=Math.max(0,Math.floor((Date.now()-checked.getTime())/86400000));
+ const date=checked.toLocaleDateString(languageSelect.value==='fr'?'fr-FR':'en-GB',{day:'numeric',month:'short',year:'numeric'});
+ if(age<=7)return 'Checked '+(age===0?'today':age+' days ago')+' · '+date;
+ if(age<=30)return 'Indicative price · checked '+date;
+ return 'Older price · checked '+date;
+}
 function renderProductCard(product){
  const article=document.createElement('article');article.className='product-card';
  article.dataset.category=String(product.category||'').toLowerCase();
- article.dataset.price=Number.isFinite(Number(product.price))?String(Number(product.price)):'0';
+ const numericPrice=product.price!==undefined&&product.price!==null&&product.price!==''?Number(product.price):NaN;
+ article.dataset.price=Number.isFinite(numericPrice)&&numericPrice>0?String(numericPrice):'';
  article.dataset.date=product.addedAt||'';
  const imageWrap=document.createElement('div');imageWrap.className='product-image-wrap';
+ const fallback=document.createElement('div');fallback.className='product-image-fallback';fallback.textContent='✧';fallback.setAttribute('aria-label','Product image unavailable');
  if(product.image){
-  const img=document.createElement('img');img.className='product-image';img.src=product.image;img.alt=product.title||'Product image';img.loading='lazy';img.onerror=()=>{img.remove();const fallback=document.createElement('div');fallback.className='product-image-fallback';fallback.textContent='✧';fallback.setAttribute('aria-label','Product image unavailable');imageWrap.appendChild(fallback)};imageWrap.appendChild(img);
- }
+  const img=document.createElement('img');img.className='product-image';img.src=product.image;img.alt=product.title||'Product image';img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';
+  img.onerror=()=>{img.remove();if(!imageWrap.querySelector('.product-image-fallback'))imageWrap.appendChild(fallback)};
+  imageWrap.appendChild(img);
+ }else imageWrap.appendChild(fallback);
  if(product.badge){const badge=document.createElement('span');badge.className='product-badge';badge.textContent=product.badge;imageWrap.appendChild(badge)}
  const body=document.createElement('div');body.className='product-card-body';
  const category=document.createElement('div');category.className='product-card-category';category.textContent=product.subcategoryLabel||categoryName(article.dataset.category);
- const compareLabel=document.createElement("label");compareLabel.className="compare-toggle";const compareInput=document.createElement("input");compareInput.type="checkbox";compareInput.checked=compareSelection.has(productKey(product));compareInput.addEventListener("change",()=>toggleCompare(product,compareInput.checked));compareLabel.append(compareInput,document.createTextNode(" Compare"));
- const title=document.createElement('h3');title.textContent=product.title||'';
- const description=document.createElement('p');description.textContent=product.description||'';
- const link=document.createElement('button');link.type='button';link.className='button';link.textContent='View details →';link.addEventListener('click',()=>openProductDetail(product));const fav=document.createElement('button');fav.type='button';fav.className='favourite-button'+(isFavourite(product)?' active':'');fav.textContent=isFavourite(product)?'♥ Saved':'♡ Save';fav.setAttribute('aria-pressed',String(isFavourite(product)));fav.addEventListener('click',()=>toggleFavourite(product));const listButton=document.createElement('button');listButton.type='button';listButton.className='shopping-list-add';listButton.dataset.productKey=String(product.asin||product.model||product.title);listButton.setAttribute('aria-pressed',String(inShoppingList(product)));listButton.textContent=inShoppingList(product)?'✓ Added to my shopping list':'+ Add to shopping list';listButton.addEventListener('click',()=>toggleShoppingList(product));const actions=document.createElement('div');actions.className='card-actions';actions.append(listButton,fav);body.append(compareLabel,category,title,description,link,actions);article.append(imageWrap,body);return article;
+ const compareLabel=document.createElement('label');compareLabel.className='compare-toggle';
+ const compareInput=document.createElement('input');compareInput.type='checkbox';compareInput.checked=compareSelection.has(productKey(product));compareInput.addEventListener('change',()=>toggleCompare(product,compareInput.checked));
+ compareLabel.append(compareInput,document.createTextNode(' Compare'));
+ const title=document.createElement('h3');title.textContent=product.title||'Untitled product';
+ const price=document.createElement('div');price.className='product-price'+(Number.isFinite(numericPrice)&&numericPrice>0?'':' price-unavailable');price.textContent=formatProductPrice(product);
+ const priceMeta=document.createElement('div');priceMeta.className='product-price-meta';priceMeta.textContent=productPriceFreshness(product);if(product.priceSource)priceMeta.title=product.priceSource;
+ const description=document.createElement('p');description.textContent=product.description||'Product details will be updated as more information becomes available.';
+ const link=document.createElement('button');link.type='button';link.className='button';link.textContent='View details →';link.addEventListener('click',()=>openProductDetail(product));
+ const fav=document.createElement('button');fav.type='button';fav.className='favourite-button'+(isFavourite(product)?' active':'');fav.textContent=isFavourite(product)?'♥ Saved':'♡ Save';fav.setAttribute('aria-pressed',String(isFavourite(product)));fav.addEventListener('click',()=>toggleFavourite(product));
+ const listButton=document.createElement('button');listButton.type='button';listButton.className='shopping-list-add';listButton.dataset.productKey=String(product.asin||product.model||product.title);listButton.setAttribute('aria-pressed',String(inShoppingList(product)));listButton.textContent=inShoppingList(product)?'✓ Added to my shopping list':'+ Add to shopping list';listButton.addEventListener('click',()=>toggleShoppingList(product));
+ const actions=document.createElement('div');actions.className='card-actions';actions.append(listButton,fav);
+ body.append(compareLabel,category,title,price,priceMeta,description,link,actions);article.append(imageWrap,body);return article;
 }
 function updateCatalogue(){
  const query=productSearch.value.trim().toLowerCase();
