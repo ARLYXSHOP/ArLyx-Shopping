@@ -9,7 +9,10 @@
     "badge": "À DÉCOUVRIR",
     "asin": "B0FSGN86M9",
     "model": "JBLT530BTBLKEU",
-    "imageStatus": "official_jbl_product_image"
+    "imageStatus": "official_jbl_product_image",
+    "subcategory": "audio",
+    "subcategoryLabel": "Audio",
+    "department": "Technology"
   },
   {
     "title": "Anker 511 Nano 3 — chargeur USB-C 30 W",
@@ -22,7 +25,10 @@
     "asin": "B0B2VC6J8Q",
     "model": "A2147",
     "imageStatus": "product_image_found_online",
-    "imageSource": "Shopee product listing"
+    "imageSource": "Shopee product listing",
+    "subcategory": "charging",
+    "subcategoryLabel": "Chargeurs & alimentation",
+    "department": "Technology"
   },
   {
     "title": "Anker Power Bank 20 000 mAh",
@@ -34,7 +40,10 @@
     "badge": "MOBILITÉ",
     "model": "A1286",
     "imageStatus": "product_image_found_online",
-    "imageSource": "Anker Vietnam product listing"
+    "imageSource": "Anker Vietnam product listing",
+    "subcategory": "power",
+    "subcategoryLabel": "Batteries externes",
+    "department": "Technology"
   },
   {
     "title": "Ninja Air Fryer MAX PRO 6,2 L",
@@ -47,7 +56,10 @@
     "asin": "B0CPFT191B",
     "model": "AF180EU",
     "imageStatus": "official_sharkninja_image",
-    "imageSource": "SharkNinja official"
+    "imageSource": "SharkNinja official",
+    "subcategory": "kitchen",
+    "subcategoryLabel": "Cuisine",
+    "department": "Maison & quotidien"
   },
   {
     "title": "Roborock Q5 Pro — aspirateur robot",
@@ -60,7 +72,10 @@
     "asin": "B0C8182997",
     "model": "Q5 Pro",
     "imageStatus": "product_image_found_online",
-    "imageSource": "Notebookbilliger product listing"
+    "imageSource": "Notebookbilliger product listing",
+    "subcategory": "cleaning",
+    "subcategoryLabel": "Nettoyage",
+    "department": "Maison & quotidien"
   },
   {
     "title": "Amazon Kindle 2024 — 16 Go",
@@ -72,6 +87,9 @@
     "badge": "LECTURE",
     "model": "Kindle 2024 16 Go",
     "imageStatus": "matching_kind le_2024_image",
-    "imageSource": "Target Australia product listing"
+    "imageSource": "Target Australia product listing",
+    "subcategory": "reading",
+    "subcategoryLabel": "Livres & liseuses",
+    "department": "Divertissement"
   }
 ]
