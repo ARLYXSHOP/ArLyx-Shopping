@@ -40,14 +40,14 @@
     "title": "Ninja Air Fryer MAX PRO 6,2 L",
     "category": "home-living",
     "description": "Friteuse à air chaud Ninja MAX PRO AF180EU de 6,2 litres, avec plusieurs modes de cuisson. Vérifiez la variante, la prise européenne et la disponibilité sur Amazon.",
-    "image": "https://ninjahome.cz/cdn/shop/files/af180ukeu_hero_straight-on.png?v=1777366731",
+    "image": "https://res.cloudinary.com/sharkninja/image/upload/f_auto%2Cq_auto/v1707837236/Spain/Ninja/Products/AF180EU/AF180EU_ES_00.jpg",
     "amazonUrl": "https://www.amazon.fr/dp/B0CPFT191B?tag=noahstudio-21",
     "addedAt": "2026-12-25",
     "badge": "CUISINE",
     "asin": "B0CPFT191B",
     "model": "AF180EU",
-    "imageStatus": "product_image_found_online",
-    "imageSource": "Ninja official product page"
+    "imageStatus": "official_sharkninja_image",
+    "imageSource": "SharkNinja official"
   },
   {
     "title": "Roborock Q5 Pro — aspirateur robot",
@@ -66,12 +66,12 @@
     "title": "Amazon Kindle 2024 — 16 Go",
     "category": "entertainment",
     "description": "Liseuse Kindle compacte de génération 2024 avec 16 Go de stockage. Comparez les coloris, la présence de publicités et les conditions de livraison sur Amazon.",
-    "image": "https://www.digiexpert.si/_media/cvoEshop/image/6752daf6a444ad001c77764c_amazon-kindle-2024-16gb-black-1_original.png",
+    "image": "https://assets.target.com.au/transform/bd9e62aa-1619-4cae-85d1-84d72811de89/43526758-1?io=transform%3Afit%2Cwidth%3A1400%2Cheight%3A1600&output=webp&quality=90",
     "amazonUrl": "https://www.amazon.fr/s?k=Kindle+2024+16+Go&tag=noahstudio-21",
     "addedAt": "2026-12-25",
     "badge": "LECTURE",
     "model": "Kindle 2024 16 Go",
-    "imageStatus": "product_image_found_online",
-    "imageSource": "Digiexpert product listing"
+    "imageStatus": "matching_kind le_2024_image",
+    "imageSource": "Target Australia product listing"
   }
 ]
