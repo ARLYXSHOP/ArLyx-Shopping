@@ -12,7 +12,11 @@
     "imageStatus": "official_jbl_product_image",
     "subcategory": "audio",
     "subcategoryLabel": "Audio",
-    "department": "Technology"
+    "department": "Technology",
+    "price": 29.99,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": "2026-12-21",
+    "priceSource": "Amazon.fr price tracker; verify at checkout"
   },
   {
     "title": "Anker 511 Nano 3 — chargeur USB-C 30 W",
@@ -28,7 +32,11 @@
     "imageSource": "Shopee product listing",
     "subcategory": "charging",
     "subcategoryLabel": "Chargeurs & alimentation",
-    "department": "Technology"
+    "department": "Technology",
+    "price": 10.99,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": "2026-11-26",
+    "priceSource": "Amazon.fr price comparison listing; verify at checkout"
   },
   {
     "title": "Anker Power Bank 20 000 mAh",
@@ -43,7 +51,11 @@
     "imageSource": "Anker Vietnam product listing",
     "subcategory": "power",
     "subcategoryLabel": "Batteries externes",
-    "department": "Technology"
+    "department": "Technology",
+    "price": 39.99,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": "2026-10-01",
+    "priceSource": "Anker France product listing; currently marked sold out"
   },
   {
     "title": "Ninja Air Fryer MAX PRO 6,2 L",
@@ -59,7 +71,11 @@
     "imageSource": "SharkNinja official",
     "subcategory": "kitchen",
     "subcategoryLabel": "Cuisine",
-    "department": "Maison & quotidien"
+    "department": "Maison & quotidien",
+    "price": 119.99,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": "2026-12-26",
+    "priceSource": "Recent French retail listing; verify Amazon seller price"
   },
   {
     "title": "Roborock Q5 Pro — aspirateur robot",
@@ -75,7 +91,11 @@
     "imageSource": "Notebookbilliger product listing",
     "subcategory": "cleaning",
     "subcategoryLabel": "Nettoyage",
-    "department": "Maison & quotidien"
+    "department": "Maison & quotidien",
+    "price": 279.19,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": "2026-10-26",
+    "priceSource": "French Amazon Marketplace comparison listing; verify at checkout"
   },
   {
     "title": "Amazon Kindle 2024 — 16 Go",
