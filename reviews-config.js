@@ -1,4 +1,3 @@
-// Add your Supabase project URL and publishable/anon key here.
-// This file is public: NEVER put a service_role key or database password here.
-window.ARLYX_SUPABASE_URL = "";
-window.ARLYX_SUPABASE_ANON_KEY = "";
+// Public Supabase browser settings. The publishable key is designed for client-side use.
+window.ARLYX_SUPABASE_URL = "https://hmjwtqycfywogufvasde.supabase.co";
+window.ARLYX_SUPABASE_ANON_KEY = "sb_publishable_lFlLF24nm7A3wlYcCNxZ7g_wzLqp3z2";
