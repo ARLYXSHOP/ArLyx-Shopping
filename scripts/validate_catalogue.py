@@ -45,7 +45,7 @@ for index, product in enumerate(products, start=1):
 
     amazon_url = urlparse(product.get("amazonUrl", ""))
     host = amazon_url.hostname or ""
-    if amazon_url.scheme != "https" or not re.fullmatch(r"(?:www\\.)?amazon\\.[a-z.]{2,}", host):
+    if amazon_url.scheme != "https" or not re.fullmatch(r"(?:www\.)?amazon\.[a-z.]{2,}", host):
         report("ERROR", index, "amazonUrl must point to an Amazon marketplace HTTPS domain")
 
     asin = product.get("asin")
