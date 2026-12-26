@@ -110,6 +110,10 @@
     "imageSource": "Target Australia product listing",
     "subcategory": "reading",
     "subcategoryLabel": "Livres & liseuses",
-    "department": "Divertissement"
+    "department": "Divertissement",
+    "price": 109.99,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": "2024-10-16",
+    "priceSource": "Amazon France launch price; current offer may differ"
   }
 ]
