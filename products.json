@@ -160,7 +160,38 @@
     "price": 119.99,
     "priceCurrency": "EUR",
     "priceCheckedAt": "2026-12-26",
-    "priceSource": "Recent French retail listing; verify Amazon seller price"
+    "priceSource": "Recent French retail listing; verify Amazon seller price",
+    "specifications": [
+      [
+        "Capacité",
+        "6,2 L"
+      ],
+      [
+        "Programmes",
+        "6 : Air Fry, Max Crisp, Roast, Bake, Dehydrate, Reheat"
+      ],
+      [
+        "Puissance",
+        "2 000 W"
+      ],
+      [
+        "Tension",
+        "240 V"
+      ],
+      [
+        "Poids",
+        "6,4 kg"
+      ],
+      [
+        "Dimensions annoncées",
+        "30,5 × 28 × 36 cm"
+      ],
+      [
+        "Entretien",
+        "Tiroir et plaque compatibles lave-vaisselle"
+      ]
+    ],
+    "specificationsSource": "https://www.sharkninja.fr/air-fryer-ninja-1-tiroir-6-en-1-62-l-noir-af180eu/AF180EU.html"
   },
   {
     "title": "Roborock Q5 Pro — aspirateur robot",
