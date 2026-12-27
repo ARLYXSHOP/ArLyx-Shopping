@@ -940,14 +940,11 @@ function productMarketplace(product){
  }catch{return null}
 }
 function detectInitialCountry(){
- const timezone=Intl.DateTimeFormat().resolvedOptions().timeZone||'';
- const timezoneCountry={'Asia/Dubai':'AE','Asia/Abu_Dhabi':'AE','Europe/Paris':'FR','Europe/Berlin':'DE','Europe/London':'GB','America/New_York':'US','America/Los_Angeles':'US','America/Toronto':'CA','Asia/Tokyo':'JP','Asia/Kolkata':'IN','Europe/Madrid':'ES'};
- if(timezoneCountry[timezone])return timezoneCountry[timezone];
- const locales=[...(navigator.languages||[]),navigator.language||''];
- for(const locale of locales){const match=locale.match(/[-_]([A-Z]{2})(?:$|[-_])/);if(match&&AMAZON_MARKETPLACES[match[1]])return match[1]}
- return 'AE';
+ // France is the only active affiliate catalogue for this launch.
+ // Do not infer a different shopping country from language or timezone.
+ return 'FR';
 }
-function selectedMarketplace(){return countrySelect?.value||'AE'}
+function selectedMarketplace(){return countrySelect?.value||'FR'}
 function updateCatalogue(){
  const query=productSearch.value.trim().toLowerCase();
  const mode=productSortControl.value;
