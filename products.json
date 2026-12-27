@@ -1340,21 +1340,22 @@
     "subcategory": "kitchen",
     "subcategoryLabel": "Cuisine",
     "department": "Maison & quotidien",
-    "price": null,
+    "price": 123.2,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Darty — offre Electro Store relevée le 27/12/2026 pour la référence exacte L897SB74; prix susceptible de changer",
     "imageStatus": "product_image_matched",
     "imageSource": "https://www.elipso.hr/posude/tave/TEFAL-L897SB74/",
-    "image": "https://cdn5.elipso.hr/elipsowebmedia/images/xbig/164940.jpg"
+    "image": "https://cdn5.elipso.hr/elipsowebmedia/images/xbig/164940.jpg",
+    "priceSourceUrl": "https://www.darty.com/nav/q/cuisine-set-ingenio-tefal.html"
   },
   {
     "addedAt": "2026-12-27",
     "badge": "TENDANCE FRANCE",
-    "price": null,
+    "price": 129.96,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et disponibilité non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Amazon.fr — prix relevé le 26/12/2026 à 20:18 CET via Hifyr; vérifier le prix final avant achat",
     "imageStatus": "product_image_matched",
     "title": "Apple AirPods 5 — écouteurs sans fil",
     "category": "technology",
@@ -1365,7 +1366,8 @@
     "model": "AirPods 5",
     "subcategory": "audio",
     "subcategoryLabel": "Audio",
-    "department": "Technology"
+    "department": "Technology",
+    "priceSourceUrl": "https://hifyr.com/fr-fr/produits/apple-airpods-5-reguliere-oplaadcase-k1kd4eync7"
   },
   {
     "addedAt": "2026-12-27",
