@@ -1,0 +1,44 @@
+name: Automatic search-engine notifications
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'shop.html'
+      - 'selection.html'
+      - 'products.json'
+      - 'sitemap.xml'
+      - 'robots.txt'
+      - 'assets/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  notify-indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Notify IndexNow participating search engines
+        env:
+          INDEXNOW_KEY: 59280434d2bde92d33f7a9274cbb24c6
+        run: |
+          set -euo pipefail
+          cat > payload.json <<'JSON'
+          {
+            "host": "arlyxshop.github.io",
+            "key": "59280434d2bde92d33f7a9274cbb24c6",
+            "urlList": [
+              "https://arlyxshop.github.io/ArLyx-Shopping/",
+              "https://arlyxshop.github.io/ArLyx-Shopping/shop.html",
+              "https://arlyxshop.github.io/ArLyx-Shopping/selection.html",
+              "https://arlyxshop.github.io/ArLyx-Shopping/sitemap.xml"
+            ]
+          }
+          JSON
+          curl --fail-with-body --silent --show-error \
+            -H "Content-Type: application/json; charset=utf-8" \
+            --data-binary @payload.json \
+            https://api.indexnow.org/indexnow
+          echo "IndexNow accepted the notification request."
