@@ -1613,7 +1613,7 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "product_image_matched",
+    "imageStatus": "official_jbl_product_image",
     "title": "JBL Flip 7 — enceinte Bluetooth portable",
     "model": "JBL Flip 7",
     "category": "technology",
@@ -1621,8 +1621,8 @@
     "subcategoryLabel": "Audio",
     "department": "Technology",
     "description": "Enceinte portable JBL Flip 7 avec son JBL Pro et conception résistante à l’eau et à la poussière. Vérifiez la couleur et les accessoires sur Amazon.fr.",
-    "image": "https://www.jbl.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw5c7fca1d/JBL_FLIP_7_HERO_BLACK_001.png?sw=537&sh=537",
-    "imageSource": "https://www.jbl.com/FLIP-7.html",
+    "image": "https://mm.jbl.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0951f0fa/JBL_FLIP_7_HERO_PINK_068_x1.jpg?sw=1200&sh=1200&sm=fit&sfrm=png",
+    "imageSource": "JBL official product catalogue",
     "amazonUrl": "https://www.amazon.fr/s?k=JBL+Flip+7&tag=noahstudio-21"
   },
   {
@@ -2168,9 +2168,9 @@
     "subcategory": "gaming",
     "subcategoryLabel": "Gaming",
     "description": "Souris gaming sans fil Logitech G305 LIGHTSPEED avec capteur HERO. Vérifiez la version, la couleur et les caractéristiques sur Amazon.fr.",
-    "image": null,
-    "imageSource": null,
-    "imageStatus": "image_pending",
+    "image": "https://resource.logitechg.com/w_544%2Ch_466%2Car_7%3A6%2Cc_pad%2Cq_auto%2Cf_auto%2Cdpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g305/2025-update/g305-lightspeed-mouse-top-angle-white-gallery-1.png",
+    "imageSource": "Logitech G official product page",
+    "imageStatus": "official_logitech_product_image",
     "amazonUrl": "https://www.amazon.fr/s?k=Logitech%20G305%20LIGHTSPEED%20%20%20souris%20gaming&tag=noahstudio-21",
     "asin": null,
     "model": null,
@@ -2234,9 +2234,9 @@
     "subcategory": "smart-home",
     "subcategoryLabel": "Maison connectée",
     "description": "Mini prise connectée TP-Link Tapo P100 pour contrôler un appareil compatible depuis l’application. Vérifiez la puissance maximale et la compatibilité Wi-Fi.",
-    "image": null,
-    "imageSource": null,
-    "imageStatus": "image_pending",
+    "image": "https://static.tp-link.com/upload/image-line/01_1-pack_normal_20240928023319m.jpg",
+    "imageSource": "TP-Link official product page",
+    "imageStatus": "official_tp_link_product_image",
     "amazonUrl": "https://www.amazon.fr/s?k=TP-Link%20Tapo%20P100%20%20%20mini%20prise%20connect%C3%A9e%20Wi-Fi&tag=noahstudio-21",
     "asin": null,
     "model": null,
@@ -3048,9 +3048,9 @@
     "subcategory": "audio",
     "subcategoryLabel": "Audio",
     "description": "Casque Bluetooth Soundcore Space One avec réduction de bruit selon la version. Vérifiez l’autonomie annoncée, les codecs et le coloris.",
-    "image": null,
-    "imageSource": null,
-    "imageStatus": "image_pending",
+    "image": "https://cdn.shopify.com/s/files/1/0743/7769/1325/files/63fa1776-8ad3-4ad3-a54f-f4c3484cfbe7_A3035Z11_Rich_image_TD01_US_V1.png?v=1778665765&width=1600",
+    "imageSource": "Soundcore official product page",
+    "imageStatus": "official_soundcore_product_image",
     "amazonUrl": "https://www.amazon.fr/s?k=Anker%20Soundcore%20Space%20One%20%20%20casque%20Bluetooth&tag=noahstudio-21",
     "asin": null,
     "model": null,
@@ -3216,5 +3216,44 @@
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
     "specificationsSource": null
+  },
+  {
+    "title": "JBL Charge 6 — enceinte Bluetooth portable noire",
+    "category": "technology",
+    "department": "Technology",
+    "subcategory": "audio",
+    "subcategoryLabel": "Audio",
+    "description": "Enceinte Bluetooth portable JBL Charge 6 noire avec JBL Pro Sound, jusqu’à 28 heures d’autonomie annoncées, Auracast et batterie externe intégrée. Vérifiez le prix, le stock et la disponibilité de la version noire sur Amazon.fr.",
+    "image": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw49d7fd18/LS_JBL_CHARGE_6_BLACK_HERO_071_x1.png?sh=1200&sw=1200",
+    "imageSource": "JBL official product page — Charge 6 Black Hero",
+    "imageStatus": "official_jbl_product_image",
+    "amazonUrl": "https://www.amazon.fr/s?k=JBL+Charge+6+noire&tag=noahstudio-21",
+    "asin": null,
+    "model": "JBLCHARGE6BLK",
+    "addedAt": "2026-12-27",
+    "badge": "SÉLECTION ARLYX",
+    "price": null,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": null,
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "specifications": [
+      [
+        "Autonomie annoncée",
+        "Jusqu’à 28 h"
+      ],
+      [
+        "Connexion",
+        "Bluetooth 5.4"
+      ],
+      [
+        "Protection",
+        "IP68"
+      ],
+      [
+        "Fonction supplémentaire",
+        "Batterie externe intégrée"
+      ]
+    ],
+    "specificationsSource": "JBL official product page"
   }
 ]
