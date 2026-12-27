@@ -708,13 +708,14 @@
     "subcategory": "kitchen",
     "subcategoryLabel": "Cuisine",
     "department": "Maison & quotidien",
-    "price": null,
+    "price": 24.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Ledenicheur — BRITA Marella blanche 2,4 L avec 1 cartouche, offre Amazon.fr Marketplace relevée le 27/12/2026.",
     "imageStatus": "product_image_matched",
     "imageSource": "https://shop.paginegialle.it/arredamento-casa-e-giardino/accessori-e-utensili-da-cucina/caraffe-filtranti",
-    "image": "https://italiaonline.vtexassets.com/arquivos/ids/13066461/https---images.jpg?v=638773985090370000"
+    "image": "https://italiaonline.vtexassets.com/arquivos/ids/13066461/https---images.jpg?v=638773985090370000",
+    "priceSourceUrl": "https://ledenicheur.fr/s/carafe-brita-et-cartouche/"
   },
   {
     "title": "Stanley Quencher H2.0 — gobelet isotherme 1,18 L",
@@ -905,13 +906,14 @@
     "subcategory": "skincare",
     "subcategoryLabel": "Soins du visage",
     "department": "Beauté & soins",
-    "price": null,
+    "price": 14.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Listy — fiche The Ordinary Niacinamide 10% + Zinc 1%, 30 ml, offre Amazon.fr relevée le 27/12/2026.",
     "imageStatus": "product_image_matched",
     "imageSource": "https://theordinary.com/en-es/niacinamide-10-zinc-1-serum-100436.html",
-    "image": "https://down-my.img.susercontent.com/file/sg-11134207-7reoh-m2h0w083p9t6c5"
+    "image": "https://down-my.img.susercontent.com/file/sg-11134207-7reoh-m2h0w083p9t6c5",
+    "priceSourceUrl": "https://www.listy.fr/produits/the-new-ordinary-serum-visage-niacinamide-10-avec-zinc-1-30-ml"
   },
   {
     "title": "CeraVe — crème hydratante 454 g",
@@ -4596,5 +4598,45 @@
       ]
     ],
     "specificationsSource": "Official LEGO product information"
+  },
+  {
+    "title": "LEGO Speed Champions — Voiture F1 Visa Cash App RB VCARB 01",
+    "category": "toys",
+    "description": "Set LEGO Speed Champions 77246 représentant la monoplace Visa Cash App RB VCARB 01 de Formule 1. Le coffret comprend 248 pièces et une minifigurine de pilote. Photo officielle LEGO correspondant au modèle 77246.",
+    "image": "https://www.lego.com/cdn/cs/set/assets/blt0a45cbfbac56a36b/77246_Prod_en-gb.png?dpr=1&fit=bounds&format=jpg&height=1500&quality=80&width=1500",
+    "amazonUrl": "https://www.amazon.fr/s?k=LEGO+77246+Visa+Cash+App+RB+VCARB+01&tag=noahstudio-21",
+    "addedAt": "2026-12-27",
+    "badge": "NOUVEAUTÉ",
+    "model": "LEGO 77246",
+    "asin": "",
+    "imageStatus": "official_lego_product_image",
+    "imageSource": "LEGO officiel",
+    "subcategory": "building-toys",
+    "subcategoryLabel": "Jeux de construction",
+    "department": "Toys",
+    "price": 16.09,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "VraisDeals — offre Amazon.fr vérifiée le 27/12/2026 pour LEGO Speed Champions 77246.",
+    "priceSourceUrl": "https://vraisdeals.fr/d/lego-speed-champions-voiture-f1-xo7y1ymrm",
+    "specifications": [
+      [
+        "Référence LEGO",
+        "77246"
+      ],
+      [
+        "Pièces",
+        "248"
+      ],
+      [
+        "Âge recommandé",
+        "18 ans et plus"
+      ],
+      [
+        "Personnage",
+        "1 minifigurine de pilote"
+      ]
+    ],
+    "specificationsSource": "https://www.lego.com/fr-fr/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246"
   }
 ]
