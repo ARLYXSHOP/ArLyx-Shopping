@@ -1026,17 +1026,22 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&browsePanel.classLi
 document.addEventListener('click',e=>{if(browsePanel.classList.contains('open')&&!browsePanel.contains(e.target)&&!browseToggle.contains(e.target))setBrowsePanel(false)});
 const countrySelect=document.getElementById('countrySelect');
 const savedCountry=localStorage.getItem('arlyx-country');
-countrySelect.value=(savedCountry&&AMAZON_MARKETPLACES[savedCountry])?savedCountry:detectInitialCountry();
-if(!savedCountry){try{localStorage.setItem('arlyx-country',countrySelect.value)}catch{}}
+// France is currently the only supported affiliate market. Older browser sessions
+// may still contain AE/US/GB and would otherwise filter every French product out.
+countrySelect.value='FR';
+try{localStorage.setItem('arlyx-country','FR')}catch{}
+countrySelect.disabled=true;
 countrySelect.addEventListener('change',e=>{
- try{localStorage.setItem('arlyx-country',e.target.value)}catch{}
+ e.target.value='FR';
+ try{localStorage.setItem('arlyx-country','FR')}catch{}
  selectedCategory='all';selectedSubcategory='all';
  updateCatalogue();
 });
-fetch('./products.json?v=20261226-prices2',{cache:'no-store'}).then(response=>{if(!response.ok)throw new Error('Catalogue file unavailable');return response.json()}).then(data=>{
+fetch('./products.json?v=20261227-catalogue-fix1',{cache:'no-store'}).then(response=>{if(!response.ok)throw new Error('Catalogue file unavailable');return response.json()}).then(data=>{
  catalogueProducts=Array.isArray(data)?data.filter(p=>p&&p.title&&p.category&&isAmazonUrl(p.amazonUrl)):[];
+ if(!catalogueProducts.length)throw new Error('Catalogue JSON loaded but no valid Amazon products were found');
  shoppingList=shoppingList.map(getLatestProduct);saveShoppingList();
  updateCatalogue();updateCompareTray();if(document.getElementById('cartHubView')&&!document.getElementById('cartHubView').hidden)renderShoppingList();
-}).catch(()=>{catalogueProducts=[];updateCatalogue()});
+}).catch(error=>{console.error('ARLYX catalogue loading error:',error);catalogueProducts=[];updateCatalogue();const status=document.getElementById('catalogueResultsStatus');if(status)status.textContent='Catalogue temporairement indisponible. Rechargez la page.'});
 </script>
 </body></html>
