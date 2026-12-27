@@ -704,7 +704,7 @@ function isAmazonUrl(value){
  try{return /(^|\.)amazon\.[a-z.]+$/i.test(new URL(value).hostname)}catch{return false}
 }
 function amazonDestinationKind(value){
- try{const url=new URL(value);if(!/(^|\\.)amazon\\.[a-z.]+$/i.test(url.hostname))return 'invalid';return /\\/(?:dp|gp\\/product|gp\\/aw\\/d)\\//i.test(url.pathname)?'product':'search'}catch{return 'invalid'}
+ try{const url=new URL(value);if(!/(^|\.)amazon\.[a-z.]+$/i.test(url.hostname))return 'invalid';return /\/(?:dp|gp\/product|gp\/aw\/d)\//i.test(url.pathname)?'product':'search'}catch{return 'invalid'}
 }
 function productPriceStatus(product){
  if(!product?.priceCheckedAt)return 'unknown';
