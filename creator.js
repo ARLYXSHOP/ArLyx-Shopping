@@ -81,17 +81,21 @@
  const title=$("title").value.trim(),category=$("category").value.trim(),description=$("description").value.trim(),inventory=$("inventory").value.trim(),third=$("thirdParty").value.trim(),price=Number($("price").value);
  if(!title||!category||!description||!inventory||!third||!Number.isFinite(price)||price<0){say("productStatus","Vérifie les champs obligatoires et le prix.","error");return}
  $("submitProduct").disabled=true;say("productStatus","Envoi sécurisé des fichiers…");
- const uploaded=[];
+ const uploaded=[];let createdProduct=null;
  try{
    const upload=async(bucket,file)=>{const objectPath=path(file);const {error}=await db.storage.from(bucket).upload(objectPath,file,{contentType:file.type||"application/zip",upsert:false});if(error)throw error;uploaded.push({bucket,path:objectPath});return objectPath};
    const zipPath=await upload("marketplace-private",zip);
    const iconPath=await upload("marketplace-assets",icon);
    const previewPaths=[];for(const f of previews)previewPaths.push(await upload("marketplace-assets",f));
    const row={creator_id:user.id,title,category,subtitle:$("subtitle").value.trim(),price_usd:price,description,features:$("features").value.trim(),demo_url:$("demo").value.trim(),icon_path:iconPath,preview_paths:previewPaths,zip_path:zipPath,assets_inventory:inventory,license_type:$("license").value,third_party_resources:third,moderation_status:"pending"};
-   const {error}=await db.from("marketplace_products").insert(row);if(error)throw error;
-   $("productForm").reset();await loadProducts();say("productStatus","Produit envoyé en modération. Les fichiers sont stockés dans les espaces sécurisés.","ok");
+   const {data:insertedProduct,error}=await db.from("marketplace_products").insert(row).select("id").single();if(error)throw error;createdProduct=insertedProduct;
+   const {data:screening,error:screenError}=await db.functions.invoke("screen-product-archive",{body:{product_id:createdProduct.id}});
+   if(screenError)throw new Error("Produit enregistré, mais le contrôle ZIP n'a pas pu se terminer. Il reste en attente de modération. "+fail(screenError));
+   $("productForm").reset();await loadProducts();
+   if(screening?.archive_check_status==="passed")say("productStatus","Produit envoyé. Contrôle structurel ZIP réussi ; contrôle antivirus non effectué. En attente de modération.","ok");
+   else say("productStatus","Produit enregistré, mais l'archive a échoué au contrôle structurel. Il reste bloqué en attente de vérification.","error");
  }catch(e){
-   await Promise.all(uploaded.map(f=>db.storage.from(f.bucket).remove([f.path])));
+   if(!createdProduct)await Promise.all(uploaded.map(f=>db.storage.from(f.bucket).remove([f.path])));
    say("productStatus",fail(e),"error");
  }finally{$("submitProduct").disabled=false}
  });
