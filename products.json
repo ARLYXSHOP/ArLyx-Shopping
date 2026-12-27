@@ -562,13 +562,13 @@
     "image": "https://assistive.co.nz/wp-content/uploads/2021/08/k380-black.jpg"
   },
   {
-    "title": "Amazon Fire TV Stick HD",
+    "title": "Amazon Fire TV Stick HD 2026 — lecteur streaming",
     "category": "technology",
     "description": "Lecteur multimédia Amazon Fire TV Stick HD pour accéder aux applications de streaming compatibles. Vérifiez la génération et les services disponibles sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=Fire%2BTV%2BStick%2BHD&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "Fire TV Stick HD",
+    "model": "Fire TV Stick HD 2026 Wi-Fi 6",
     "subcategory": "smart-home",
     "subcategoryLabel": "Maison connectée",
     "department": "Technologie",
@@ -576,8 +576,9 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://developer.amazon.com/docs/fire-tv/device-specifications-fire-tv-streaming-media-player?v=ftvstickhd_2026",
+    "image": "https://deals.smartcanucks.ca/images/offers/814004/amazon-fire-tv-stick-hd-newest-model-free-live-tv-alexa-voice-remote-powered-by-the-tv-effortless-setup-1-max.jpg"
   },
   {
     "title": "Philips Hue White — ampoule connectée E27",
@@ -1150,13 +1151,13 @@
     "image": "https://www.maxizoo.dk/cdn/shop/files/142748_1_base_thumbnail_small_ea98dc8c-2ae3-4d3c-96eb-086a3e151005.jpg?v=1772449977&width=460"
   },
   {
-    "title": "Moleskine carnet classique",
+    "title": "Moleskine Classic — carnet noir couverture rigide",
     "category": "office",
     "description": "Carnet Moleskine Classic pour notes et organisation. Vérifiez le format, le papier et la couverture sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=Moleskine%2BClassic%2Bcarnet&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "Moleskine Classic carnet",
+    "model": "Moleskine Classic Hardcover black",
     "subcategory": "stationery",
     "subcategoryLabel": "Papeterie",
     "department": "Bureau",
@@ -1164,8 +1165,9 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://www.dickblick.com/items/moleskine-classic-hardcover-notebook-black-blank-9-34-x-7-12/",
+    "image": "https://cld-assets.dick-blick.com/image/upload/f_auto/q_auto/v1748374693/11800-2022-M-4ww.jpg"
   },
   {
     "title": "Pilot FriXion Ball — lot de 12 stylos effaçables",
@@ -1244,13 +1246,13 @@
     "image": "https://gzhls.at/pix/84/eb/84eb579ea817389a-l.webp"
   },
   {
-    "title": "Xiaomi Mi Smart Band",
+    "title": "Xiaomi Smart Band 10 — bracelet connecté",
     "category": "sports",
     "description": "Bracelet connecté Xiaomi Smart Band pour le suivi d'activité. Vérifiez la génération et la compatibilité du téléphone sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=Xiaomi%2BSmart%2BBand&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "Xiaomi Smart Band",
+    "model": "Xiaomi Smart Band 10",
     "subcategory": "fitness",
     "subcategoryLabel": "Fitness",
     "department": "Sport",
@@ -1258,17 +1260,18 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://mobilestore.ec/producto/xiaomi-smart-band-10/",
+    "image": "https://mobilestore.ec/wp-content/uploads/2025/07/Xiaomi-Smart-Band-10-Negro-Mobile-Store-Ecuador.jpg"
   },
   {
-    "title": "Kindle Paperwhite",
+    "title": "Amazon Kindle Paperwhite 2024 — liseuse 16 Go",
     "category": "entertainment",
     "description": "Liseuse Kindle Paperwhite avec écran à encre électronique. Vérifiez la génération, le stockage et la version avec ou sans publicité sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=Kindle%2BPaperwhite&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "Kindle Paperwhite",
+    "model": "Kindle Paperwhite 2024 16 Go",
     "subcategory": "reading",
     "subcategoryLabel": "Livres & liseuses",
     "department": "Divertissement",
@@ -1276,17 +1279,18 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://www.bigw.com.au/product/kindle-paperwhite-2024-16gb-black/p/6023679",
+    "image": "https://www.bigw.com.au/medias/sys_master/images/images/h54/h94/85360867672094.jpg"
   },
   {
-    "title": "Ravensburger puzzle 1000 pièces",
+    "title": "Ravensburger Premium — puzzle paysage 1000 pièces",
     "category": "entertainment",
     "description": "Puzzle Ravensburger de 1000 pièces pour les loisirs et la détente. Vérifiez le visuel et la difficulté sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=Ravensburger%2Bpuzzle%2B1000&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "Ravensburger puzzle 1000",
+    "model": "Ravensburger Premium Sielski krajobraz 1000 pièces",
     "subcategory": "puzzles",
     "subcategoryLabel": "Puzzles",
     "department": "Divertissement",
@@ -1294,17 +1298,18 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://www.mediaexpert.pl/zabawki/gry-planszowe-i-puzzle/puzzle/puzzle-1000-elementow-sielski-krajobraz",
+    "image": "https://prod-api.mediaexpert.pl/api/images/gallery/thumbnails/images/28/2886593/RAVENSBURGER-Premium-Sielski-krajobraz-1000-elementow-pudelko-skos.jpg"
   },
   {
-    "title": "Oral-B iO brosse à dents électrique",
+    "title": "Oral-B iO Series 5 — brosse à dents électrique",
     "category": "beauty",
     "description": "Brosse à dents électrique Oral-B iO. Vérifiez la série, les brossettes compatibles et les accessoires inclus sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=Oral-B%2BiO&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "Oral-B iO",
+    "model": "Oral-B iO Series 5",
     "subcategory": "oral-care",
     "subcategoryLabel": "Hygiène bucco-dentaire",
     "department": "Beauté & soins",
@@ -1312,17 +1317,18 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://www.walmart.com/ip/1429207301",
+    "image": "https://i5.walmartimages.com/seo/Oral-B-iO-Series-5-Electric-Toothbrush-with-1-Brush-Head-Rechargeable-White-for-Adults-and-Children-3_df88d029-2ff1-4385-bd4b-feae400c02a1.f535ccce3f76aa3692ca95818d0f5ea1.jpeg"
   },
   {
-    "title": "Tefal Ingenio batterie de cuisine",
+    "title": "Tefal Ingenio — batterie de cuisine 11 pièces",
     "category": "home-living",
     "description": "Batterie de cuisine Tefal Ingenio avec poignée amovible selon le coffret. Vérifiez les pièces incluses et la compatibilité induction sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=Tefal%2BIngenio&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "Tefal Ingenio",
+    "model": "Tefal Ingenio L897SB74 11 pièces",
     "subcategory": "kitchen",
     "subcategoryLabel": "Cuisine",
     "department": "Maison & quotidien",
@@ -1330,8 +1336,9 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://www.elipso.hr/posude/tave/TEFAL-L897SB74/",
+    "image": "https://cdn5.elipso.hr/elipsowebmedia/images/xbig/164940.jpg"
   },
   {
     "addedAt": "2026-12-27",
