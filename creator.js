@@ -47,13 +47,13 @@
    }
    const root=$("myProducts");root.replaceChildren();
    if(!data?.length){root.textContent="Aucun produit soumis pour le moment.";return}
-   const toolbar=document.createElement("div");toolbar.className="row";toolbar.style.cssText="gap:10px;margin:12px 0;align-items:center";
+   const toolbar=document.createElement("div");toolbar.className="row my-products-toolbar";
    const search=document.createElement("input");search.type="search";search.placeholder="Rechercher un produit ou une catégorie";search.setAttribute("aria-label","Rechercher dans mes produits");search.style.cssText="flex:1;min-width:180px";
    const filter=document.createElement("select");filter.setAttribute("aria-label","Filtrer mes produits par statut");filter.style.cssText="min-width:165px";
    [["all","Tous les produits"],["pending","En attente"],["approved","Publiés"],["changes_requested","Modifications demandées"],["rejected","Refusés"],["hidden","Masqués"],["withdrawn","Retirés définitivement"]].forEach(([value,label])=>{const option=document.createElement("option");option.value=value;option.textContent=label;filter.append(option)});
-   const count=document.createElement("span");count.className="muted";count.style.fontSize="13px";
+   const count=document.createElement("span");count.className="muted my-products-count";
    toolbar.append(search,filter,count);root.append(toolbar);
-   const list=document.createElement("div");root.append(list);
+   const list=document.createElement("div");list.className="my-products-list";root.append(list);
    const render=()=>{
      const q=search.value.trim().toLocaleLowerCase();
      const selected=filter.value;
@@ -69,14 +69,14 @@
      list.replaceChildren();
      if(!visible.length){const empty=document.createElement("p");empty.className="muted";empty.textContent="Aucun produit ne correspond à cette recherche.";list.append(empty);return}
      visible.forEach(p=>{
-     const card=document.createElement("div");card.style.cssText="border-top:1px solid #e5ebf3;padding:14px 0";
+     const card=document.createElement("article");card.className="my-product-card";
      const title=document.createElement("strong");title.textContent=p.title;
      const meta=document.createElement("div");meta.className="muted";
      meta.textContent=p.category+" · "+Number(p.price_usd).toFixed(2)+" USD · "+p.moderation_status+" · "+(p.creator_visible?"Visible":"Masqué")+(p.withdrawn_at?" · Retiré définitivement":"");
      card.append(title,meta);
      const archive=document.createElement("div");archive.className="muted";archive.textContent="Contrôle ZIP : "+(p.archive_check_status||"en attente");card.append(archive);
      if(p.moderation_note){const note=document.createElement("div");note.className="muted";note.textContent="Note : "+p.moderation_note;card.append(note)}
-     const actions=document.createElement("div");actions.className="row";actions.style.marginTop="10px";
+     const actions=document.createElement("div");actions.className="row my-product-actions";
      if(!p.withdrawn_at){
        const edit=document.createElement("button");edit.type="button";edit.className="soft";edit.textContent="Modifier";edit.onclick=()=>showProductEditor(p,card);actions.append(edit);
        const visibility=document.createElement("button");visibility.type="button";visibility.className="soft";visibility.textContent=p.creator_visible?"Masquer":"Rendre visible";
