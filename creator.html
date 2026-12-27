@@ -39,6 +39,27 @@ button:hover{filter:brightness(.97);transform:translateY(-1px)}
 #myProducts button{font-size:12px;padding:9px 12px}
 #authPanel{max-width:760px;margin:8vh auto}
 @media(max-width:680px){main{margin:14px auto 36px}.panel,.card{padding:17px}.creator-nav{top:67px;overflow-x:auto;flex-wrap:nowrap}.creator-nav a{white-space:nowrap}.card{scroll-margin-top:125px}#app>.panel:first-child{padding:22px}}
+
+/* Product list: clear cards and thumb-friendly mobile controls */
+.my-products-toolbar{display:grid;grid-template-columns:minmax(0,1fr) minmax(165px,220px) auto;gap:10px;align-items:center;margin:14px 0}
+.my-products-toolbar input,.my-products-toolbar select{min-width:0}
+.my-products-count{white-space:nowrap;text-align:right}
+.my-products-list{display:grid;gap:10px}
+.my-product-card{background:#fbfcff;border:1px solid var(--line);border-radius:14px;padding:15px}
+.my-product-card>strong{display:block;font-size:15px;line-height:1.35;margin-bottom:5px}
+.my-product-card>.muted{line-height:1.55;overflow-wrap:anywhere}
+.my-product-actions{margin-top:12px;gap:8px}
+.my-product-actions button{min-height:42px}
+@media(max-width:680px){
+ .my-products-toolbar{grid-template-columns:1fr 1fr}
+ .my-products-toolbar input{grid-column:1/-1}
+ .my-products-count{grid-column:1/-1;text-align:left}
+ .my-product-card{padding:14px}
+ .my-product-actions{display:grid;grid-template-columns:1fr 1fr}
+ .my-product-actions button{width:100%;min-height:44px}
+}
+@media(max-width:380px){.my-products-toolbar{grid-template-columns:1fr}.my-products-toolbar input,.my-products-count{grid-column:auto}.my-product-actions{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
