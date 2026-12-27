@@ -47,7 +47,8 @@
         "20 Hz – 20 kHz"
       ]
     ],
-    "specificationsSource": "https://www.jbl.com/TUNE530BT.html"
+    "specificationsSource": "https://www.jbl.com/TUNE530BT.html",
+    "imageSource": "JBL official product page"
   },
   {
     "title": "Anker 511 Nano 3 — chargeur USB-C 30 W",
@@ -64,10 +65,10 @@
     "subcategory": "charging",
     "subcategoryLabel": "Chargeurs & alimentation",
     "department": "Technology",
-    "price": 10.99,
+    "price": null,
     "priceCurrency": "EUR",
     "priceCheckedAt": "2026-11-26",
-    "priceSource": "Amazon.fr price comparison listing; verify at checkout",
+    "priceSource": "Amazon.fr price comparison listing; verify at checkout; historical only — current price not verified",
     "specifications": [
       [
         "Puissance maximale",
@@ -90,7 +91,9 @@
         "Jusqu’à 20 V / 1,5 A"
       ]
     ],
-    "specificationsSource": "https://service.anker.com/product-description/a085g000004zRHdAAM/anker-511-charger-nano-3-30w"
+    "specificationsSource": "https://service.anker.com/product-description/a085g000004zRHdAAM/anker-511-charger-nano-3-30w",
+    "lastKnownPrice": 10.99,
+    "lastKnownPriceCurrency": "EUR"
   },
   {
     "title": "Anker Power Bank 20 000 mAh",
@@ -106,10 +109,10 @@
     "subcategory": "power",
     "subcategoryLabel": "Batteries externes",
     "department": "Technology",
-    "price": 39.99,
+    "price": null,
     "priceCurrency": "EUR",
     "priceCheckedAt": "2026-10-01",
-    "priceSource": "Anker France product listing; currently marked sold out",
+    "priceSource": "Anker France product listing; currently marked sold out; historical only — current price not verified",
     "specifications": [
       [
         "Capacité de cellule",
@@ -140,7 +143,9 @@
         "460 g"
       ]
     ],
-    "specificationsSource": "https://service.anker.com/product-description/a085g00000GiyKAAAZ"
+    "specificationsSource": "https://service.anker.com/product-description/a085g00000GiyKAAAZ",
+    "lastKnownPrice": 39.99,
+    "lastKnownPriceCurrency": "EUR"
   },
   {
     "title": "Ninja Air Fryer MAX PRO 6,2 L",
@@ -208,10 +213,10 @@
     "subcategory": "cleaning",
     "subcategoryLabel": "Nettoyage",
     "department": "Maison & quotidien",
-    "price": 279.19,
+    "price": null,
     "priceCurrency": "EUR",
     "priceCheckedAt": "2026-10-26",
-    "priceSource": "French Amazon Marketplace comparison listing; verify at checkout",
+    "priceSource": "French Amazon Marketplace comparison listing; verify at checkout; historical only — current price not verified",
     "specifications": [
       [
         "Puissance d’aspiration",
@@ -238,7 +243,9 @@
         "Navigation intelligente avec LiDAR"
       ]
     ],
-    "specificationsSource": "https://ae.roborock.com/pages/roborock-q5-pro"
+    "specificationsSource": "https://ae.roborock.com/pages/roborock-q5-pro",
+    "lastKnownPrice": 279.19,
+    "lastKnownPriceCurrency": "EUR"
   },
   {
     "title": "Amazon Kindle 2024 — 16 Go",
@@ -254,10 +261,10 @@
     "subcategory": "reading",
     "subcategoryLabel": "Livres & liseuses",
     "department": "Divertissement",
-    "price": 109.99,
+    "price": null,
     "priceCurrency": "EUR",
     "priceCheckedAt": "2024-10-16",
-    "priceSource": "Amazon France launch price; current offer may differ",
+    "priceSource": "Amazon France launch price; current offer may differ; historical only — current price not verified",
     "specifications": [
       [
         "Génération",
@@ -284,6 +291,8 @@
         "Mode sombre, VoiceView via Bluetooth"
       ]
     ],
-    "specificationsSource": "https://digprjsurvey.amazon.com/csad/help/node/GK33S847NN4V6Y83"
+    "specificationsSource": "https://digprjsurvey.amazon.com/csad/help/node/GK33S847NN4V6Y83",
+    "lastKnownPrice": 109.99,
+    "lastKnownPriceCurrency": "EUR"
   }
 ]
