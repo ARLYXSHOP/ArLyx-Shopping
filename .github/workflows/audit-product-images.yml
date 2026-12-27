@@ -33,5 +33,6 @@ jobs:
             echo "Image audit report unchanged."
           else
             git commit -m "Add automated product image availability report"
+            git pull --rebase origin main
             git push
           fi
