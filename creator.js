@@ -23,9 +23,45 @@
      const title=document.createElement("strong");title.textContent=p.title;const meta=document.createElement("div");meta.className="muted";meta.textContent=p.category+" · "+Number(p.price_usd).toFixed(2)+" USD · "+p.moderation_status;
      card.append(title,meta);if(p.moderation_note){const note=document.createElement("div");note.className="muted";note.textContent="Note : "+p.moderation_note;card.append(note)}root.append(card)});
  }
- async function open(session){
+
+ async function loadFinances(){
+   const root=$("creatorFinanceHistory"), withdrawals=$("creatorWithdrawals");
+   root.textContent="Chargement des mouvements…";withdrawals.textContent="Chargement des retraits…";
+   try{
+     const [settings,ledger,requests]=await Promise.all([
+       db.from("marketplace_financial_settings").select("commission_rate,currency").eq("id",1).maybeSingle(),
+       db.from("marketplace_creator_ledger").select("entry_type,amount_usd,commission_rate,description,created_at").eq("creator_id",user.id).order("created_at",{ascending:false}).limit(100),
+       db.from("marketplace_withdrawal_requests").select("amount_usd,payout_method,status,creator_note,admin_note,requested_at,reviewed_at,paid_at,payment_reference").eq("creator_id",user.id).order("requested_at",{ascending:false}).limit(50)
+     ]);
+     if(settings.error)throw settings.error;if(ledger.error)throw ledger.error;if(requests.error)throw requests.error;
+     const rate=Number(settings.data?.commission_rate??8),currency=settings.data?.currency||"USD";
+     $("creatorCommission").textContent=rate.toFixed(2)+" %";
+     $("creatorShare").textContent=(100-rate).toFixed(2)+" %";
+     root.replaceChildren();
+     if(!ledger.data?.length){root.textContent="Aucun mouvement financier enregistré pour le moment."; }
+     else ledger.data.forEach(item=>{
+       const row=document.createElement("div");row.style.cssText="border-top:1px solid #e5ebf3;padding:11px 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap";
+       const info=document.createElement("div"),title=document.createElement("strong"),desc=document.createElement("div"),date=document.createElement("div");
+       title.textContent=item.description||item.entry_type||"Mouvement";desc.className="muted";desc.textContent="Type : "+(item.entry_type||"—")+(item.commission_rate!=null?" · Commission appliquée : "+Number(item.commission_rate).toFixed(2)+" %":"");date.className="muted";date.textContent=item.created_at?new Date(item.created_at).toLocaleString("fr-FR"):"";
+       const amount=document.createElement("strong");amount.textContent=Number(item.amount_usd).toFixed(2)+" "+currency;info.append(title,desc,date);row.append(info,amount);root.append(row);
+     });
+     withdrawals.replaceChildren();
+     if(!requests.data?.length){withdrawals.textContent="Aucune demande de retrait enregistrée."; }
+     else requests.data.forEach(item=>{
+       const row=document.createElement("div");row.style.cssText="border-top:1px solid #e5ebf3;padding:11px 0";
+       const title=document.createElement("strong"),meta=document.createElement("div"),note=document.createElement("div");
+       title.textContent=Number(item.amount_usd).toFixed(2)+" "+currency+" · "+(item.status||"Statut inconnu");
+       meta.className="muted";meta.textContent=(item.payout_method||"Méthode non précisée")+" · Demande : "+(item.requested_at?new Date(item.requested_at).toLocaleDateString("fr-FR"):"—");
+       row.append(title,meta);
+       if(item.admin_note){note.className="muted";note.textContent="Note de l'administration : "+item.admin_note;row.append(note)}
+       if(item.payment_reference){const ref=document.createElement("div");ref.className="muted";ref.textContent="Référence de paiement : "+item.payment_reference;row.append(ref)}
+       withdrawals.append(row);
+     });
+   }catch(e){root.textContent="Impossible de charger les finances : "+fail(e);withdrawals.textContent="Historique des retraits indisponible."}
+ }
+\n async function open(session){
    user=session.user;$("authPanel").classList.add("hidden");$("app").classList.remove("hidden");$("signedEmail").textContent=user.email||"";
-   try{await loadProfile();await loadProducts()}catch(e){say("profileStatus",fail(e),"error")}
+   try{await loadProfile();await loadProducts();await loadFinances()}catch(e){say("profileStatus",fail(e),"error")}
  }
  $("authForm").addEventListener("submit",async e=>{e.preventDefault();$("loginBtn").disabled=true;say("authStatus","Connexion…");try{const {data,error}=await db.auth.signInWithPassword({email:$("email").value.trim(),password:$("password").value});if(error)throw error;await open(data.session)}catch(e){say("authStatus",fail(e),"error")}finally{$("loginBtn").disabled=false}});
  $("signupBtn").onclick=async()=>{say("authStatus","Création du compte…");$("signupBtn").disabled=true;try{const {data,error}=await db.auth.signUp({email:$("email").value.trim(),password:$("password").value});if(error)throw error;if(data.session)await open(data.session);else say("authStatus","Compte créé. Vérifie ton e-mail pour confirmer l'inscription, puis connecte-toi.")}catch(e){say("authStatus",fail(e),"error")}finally{$("signupBtn").disabled=false}};
