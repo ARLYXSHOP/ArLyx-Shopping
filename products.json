@@ -441,8 +441,9 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "official_soundcore_product_image",
+    "imageSource": "Anker soundcore official product page",
+    "image": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/20251230-142814_3840x.png?v=1767076187"
   },
   {
     "title": "INIU Batterie externe 20 000 mAh",
@@ -765,8 +766,9 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "official_lego_product_image",
+    "imageSource": "LEGO licensed official UAE store product page",
+    "image": "https://api.lego.me/medias/-original-77244-1.jpg-convert-360x240?context=bWFzdGVyfGF6dXJlaW1hZ2VzfDE1MzA5fGltYWdlL2pwZWd8YURVekwyZ3pNQzh4TWpVek9UQXdPVGc1TWpNNE1pOHZiM0pwWjJsdVlXd3ZOemN5TkRSZk1TNXFjR2RmWTI5dWRtVnlkQzB6TmpCNE1qUXd8MGU0MWE1NzYyMjIxNDM4ZTQzNjcyZmY3NmViNmIwYzhmYTZkMDQ1N2Q0YzgwMDMxZDFkZjE1ZDAwNzI5NzU2ZA"
   },
   {
     "title": "UNO jeu de cartes",
