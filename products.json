@@ -349,10 +349,11 @@
     "subcategory": "decor",
     "subcategoryLabel": "Décoration",
     "department": "Maison & quotidien",
-    "price": null,
+    "price": 34.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et disponibilité à vérifier sur Amazon.fr"
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "BricklyDeals price comparison, Amazon.fr offer listed at 34.99 EUR; price can change",
+    "priceSourceUrl": "https://bricklydeals.com/lorchidee-10311.html"
   },
   {
     "title": "LEGO Speed Champions — Ferrari SF-24 F1 (77242)",
