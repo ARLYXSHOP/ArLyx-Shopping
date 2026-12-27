@@ -1,69 +1,23 @@
 {
-  "checkedAt": "2026-12-27T18:17:39.530Z",
+  "checkedAt": "2026-12-27T18:18:59.916Z",
   "total": 254,
   "counts": {
-    "ok": 247,
-    "blocked": 5,
+    "ok": 252,
     "http-error": 1,
-    "not-image": 1
+    "blocked": 1
   },
   "unavailable": [
     {
-      "index": 114,
-      "title": "Vileda Turbo — système de nettoyage à pédale",
+      "index": 112,
+      "title": "Ninja Foodi MAX — multicuiseur",
       "status": "http-error",
       "httpStatus": 404,
-      "contentType": "text/plain",
-      "finalUrl": "https://a.allegroimg.com/original/114be5/c4e3b38e492ab3bae2f076e2f0d6/Wiadro-i-mop-obrotowy-sznurkowy-Vileda-TURBO-2w1",
-      "image": "https://a.allegroimg.com/original/114be5/c4e3b38e492ab3bae2f076e2f0d6/Wiadro-i-mop-obrotowy-sznurkowy-Vileda-TURBO-2w1"
-    },
-    {
-      "index": 134,
-      "title": "La Roche-Posay Effaclar — gel moussant",
-      "status": "not-image",
-      "httpStatus": 206,
-      "contentType": "binary/octet-stream",
-      "finalUrl": "https://lspassets.s3.amazonaws.com/products/e7ea0ed9580e8aab939673e4fa191d9e_thumbnail.jpg",
-      "image": "https://lspassets.s3.amazonaws.com/products/e7ea0ed9580e8aab939673e4fa191d9e_thumbnail.jpg"
+      "contentType": "text/html",
+      "finalUrl": "https://teknikproffset.fi/img/bilder/artiklar/zoom/D10311_1.jpg?m=1738647215",
+      "image": "https://www.teknikproffset.fi/img/bilder/artiklar/zoom/D10311_1.jpg?m=1738647215"
     }
   ],
   "blocked": [
-    {
-      "index": 64,
-      "title": "Speedbac — jeu de société",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://lilleauxjouets.com/11452-large_default/speedbac-jeu-de-societe-rapide-et-delirant-2-a-7-joueurs-famille-et-amis-fabrique-en-france.jpg",
-      "image": "https://lilleauxjouets.com/11452-large_default/speedbac-jeu-de-societe-rapide-et-delirant-2-a-7-joueurs-famille-et-amis-fabrique-en-france.jpg"
-    },
-    {
-      "index": 81,
-      "title": "Kärcher WD 2 Plus — aspirateur eau et poussières",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "application/xml",
-      "finalUrl": "https://s1.kaercher-media.com/mam/16691300/mainproduct/279225/d0.jpg",
-      "image": "https://s1.kaercher-media.com/mam/16691300/mainproduct/279225/d0.jpg"
-    },
-    {
-      "index": 82,
-      "title": "Nespresso Inissia EN 80.B — machine à café",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://www.delonghi.com/medias/EN80-B-0132201200-0000-2000x2000.png?context=bWFzdGVyfGltYWdlc3wzNjA4ODF8aW1hZ2UvcG5nfGFEZzBMMmhoWkM4eE5qYzFOakl5T1RZMk1qQXlOQzh4TkRneVh6QXhNekl5TWpBeE1qQXdYekF3TURBdWNHNW58YzBkYjVhZjE2OTc3YjU0YzM5N2JkMTI4YjI1ZGE1YjVjOTk4NTQwMDI0ZTI2N2Q4M2M2NjY1MmY4MjI4YQ",
-      "image": "https://www.delonghi.com/medias/EN80-B-0132201200-0000-2000x2000.png?context=bWFzdGVyfGltYWdlc3wzNjA4ODF8aW1hZ2UvcG5nfGFEZzBMMmhoWkM4eE5qYzFOakl5T1RZMk1qQXlOQzh4TkRneVh6QXhNekl5TWpBeE1qQXdYekF3TURBdWNHNW58YzBkYjVhZjE2OTc3YjU0YzM5N2JkMTI4YjI1ZGE1YjVjOTk4NTQwMDI0ZTI2N2Q4M2M2NjY1MmY4MjI4YQ"
-    },
-    {
-      "index": 112,
-      "title": "Ninja Foodi MAX — multicuiseur",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://www.sharkninja.it/",
-      "image": "https://ninjakitchen.it/INTERSHOP/static/WFS/SharkNinja-IT-Site/ninjait/SharkNinja/de_DE/L/L-OP500EU-506x506/OP500EU_Front-506x506.jpg"
-    },
     {
       "index": 126,
       "title": "Maped Creativ — coffret loisirs créatifs enfant",
@@ -232,7 +186,7 @@
       "index": 18,
       "title": "Samsung T7 SSD externe 1 To",
       "status": "ok",
-      "httpStatus": 206,
+      "httpStatus": 200,
       "contentType": "image/jpeg",
       "finalUrl": "https://productimages.hepsiburada.net/s/51/1500/11073771733042.jpg",
       "image": "https://productimages.hepsiburada.net/s/51/1500/11073771733042.jpg"
@@ -440,7 +394,7 @@
       "title": "L’Oréal Paris Elseve Total Repair 5 — shampooing",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/jpeg",
+      "contentType": "image/webp",
       "finalUrl": "https://gomagcdn.ro/domains/greenonline.ro/files/product/large/Sampon-L%27Oreal-Paris-Elseve-Total-Repair-400ml-261-9257.jpg",
       "image": "https://gomagcdn.ro/domains/greenonline.ro/files/product/large/Sampon-L%27Oreal-Paris-Elseve-Total-Repair-400ml-261-9257.jpg"
     },
@@ -611,7 +565,7 @@
       "title": "Oral-B iO Series 5 — brosse à dents électrique",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/avif",
+      "contentType": "image/jpeg",
       "finalUrl": "https://i5.walmartimages.com/seo/Oral-B-iO-Series-5-Electric-Toothbrush-with-1-Brush-Head-Rechargeable-White-for-Adults-and-Children-3_df88d029-2ff1-4385-bd4b-feae400c02a1.f535ccce3f76aa3692ca95818d0f5ea1.jpeg",
       "image": "https://i5.walmartimages.com/seo/Oral-B-iO-Series-5-Electric-Toothbrush-with-1-Brush-Head-Rechargeable-White-for-Adults-and-Children-3_df88d029-2ff1-4385-bd4b-feae400c02a1.f535ccce3f76aa3692ca95818d0f5ea1.jpeg"
     },
@@ -645,11 +599,11 @@
     {
       "index": 64,
       "title": "Speedbac — jeu de société",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://lilleauxjouets.com/11452-large_default/speedbac-jeu-de-societe-rapide-et-delirant-2-a-7-joueurs-famille-et-amis-fabrique-en-france.jpg",
-      "image": "https://lilleauxjouets.com/11452-large_default/speedbac-jeu-de-societe-rapide-et-delirant-2-a-7-joueurs-famille-et-amis-fabrique-en-france.jpg"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/jpeg",
+      "finalUrl": "https://www.variantes.com/43589-large_default/speed-bac.jpg",
+      "image": "https://www.variantes.com/43589-large_default/speed-bac.jpg"
     },
     {
       "index": 65,
@@ -798,20 +752,20 @@
     {
       "index": 81,
       "title": "Kärcher WD 2 Plus — aspirateur eau et poussières",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "application/xml",
-      "finalUrl": "https://s1.kaercher-media.com/mam/16691300/mainproduct/279225/d0.jpg",
-      "image": "https://s1.kaercher-media.com/mam/16691300/mainproduct/279225/d0.jpg"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/jpeg",
+      "finalUrl": "https://dietrich-baustoffe.com/media/mdb_gallery/1628000_hero_02_300_dpi_jpg.jpg",
+      "image": "https://dietrich-baustoffe.com/media/mdb_gallery/1628000_hero_02_300_dpi_jpg.jpg"
     },
     {
       "index": 82,
       "title": "Nespresso Inissia EN 80.B — machine à café",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://www.delonghi.com/medias/EN80-B-0132201200-0000-2000x2000.png?context=bWFzdGVyfGltYWdlc3wzNjA4ODF8aW1hZ2UvcG5nfGFEZzBMMmhoWkM4eE5qYzFOakl5T1RZMk1qQXlOQzh4TkRneVh6QXhNekl5TWpBeE1qQXdYekF3TURBdWNHNW58YzBkYjVhZjE2OTc3YjU0YzM5N2JkMTI4YjI1ZGE1YjVjOTk4NTQwMDI0ZTI2N2Q4M2M2NjY1MmY4MjI4YQ",
-      "image": "https://www.delonghi.com/medias/EN80-B-0132201200-0000-2000x2000.png?context=bWFzdGVyfGltYWdlc3wzNjA4ODF8aW1hZ2UvcG5nfGFEZzBMMmhoWkM4eE5qYzFOakl5T1RZMk1qQXlOQzh4TkRneVh6QXhNekl5TWpBeE1qQXdYekF3TURBdWNHNW58YzBkYjVhZjE2OTc3YjU0YzM5N2JkMTI4YjI1ZGE1YjVjOTk4NTQwMDI0ZTI2N2Q4M2M2NjY1MmY4MjI4YQ"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/jpeg",
+      "finalUrl": "https://kaffek.pt/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/n/e/nespresso-inissia-en-80b-0002.jpg",
+      "image": "https://kaffek.pt/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/n/e/nespresso-inissia-en-80b-0002.jpg"
     },
     {
       "index": 83,
@@ -1077,17 +1031,17 @@
     {
       "index": 112,
       "title": "Ninja Foodi MAX — multicuiseur",
-      "status": "blocked",
-      "httpStatus": 403,
+      "status": "http-error",
+      "httpStatus": 404,
       "contentType": "text/html",
-      "finalUrl": "https://www.sharkninja.it/",
-      "image": "https://ninjakitchen.it/INTERSHOP/static/WFS/SharkNinja-IT-Site/ninjait/SharkNinja/de_DE/L/L-OP500EU-506x506/OP500EU_Front-506x506.jpg"
+      "finalUrl": "https://teknikproffset.fi/img/bilder/artiklar/zoom/D10311_1.jpg?m=1738647215",
+      "image": "https://www.teknikproffset.fi/img/bilder/artiklar/zoom/D10311_1.jpg?m=1738647215"
     },
     {
       "index": 113,
       "title": "Rowenta X-Force Flex 9.60 — aspirateur balai",
       "status": "ok",
-      "httpStatus": 206,
+      "httpStatus": 200,
       "contentType": "image/webp",
       "finalUrl": "https://images4.joy-sourcing.com/product/jfsintlpro-000-product/t1/4294967296/7012352/620737110580/234162/69f894f7E752fde40/42b10752b5083d5e.png.webp",
       "image": "https://images4.joy-sourcing.com/product/jfsintlpro-000-product/t1/4294967296/7012352/620737110580/234162/69f894f7E752fde40/42b10752b5083d5e.png.webp"
@@ -1095,11 +1049,11 @@
     {
       "index": 114,
       "title": "Vileda Turbo — système de nettoyage à pédale",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/plain",
-      "finalUrl": "https://a.allegroimg.com/original/114be5/c4e3b38e492ab3bae2f076e2f0d6/Wiadro-i-mop-obrotowy-sznurkowy-Vileda-TURBO-2w1",
-      "image": "https://a.allegroimg.com/original/114be5/c4e3b38e492ab3bae2f076e2f0d6/Wiadro-i-mop-obrotowy-sznurkowy-Vileda-TURBO-2w1"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/jpeg",
+      "finalUrl": "https://www.vileda.sk/medias/AMZ-ATF-TURBO-TS-FFP-main.jpg?context=bWFzdGVyfHJvb3R8NjczNDc2fGltYWdlL2pwZWd8YURkaEwyaGtNeTh4TURJd09ESTBOamd5TkRrNU1DOUJUVm90UVZSR1gxUlZVa0pQWDFSVFgwWkdVRjl0WVdsdUxtcHdad3w5Mzk4MzY0ZDI4ZmQ3YWMwNjkzOGI5Nzg5NzlmMjllNGY5YWEwOGE5ZTc4Njg1YjJkZGQyNjRjOGE3MmE2ZTc5",
+      "image": "https://www.vileda.sk/medias/AMZ-ATF-TURBO-TS-FFP-main.jpg?context=bWFzdGVyfHJvb3R8NjczNDc2fGltYWdlL2pwZWd8YURkaEwyaGtNeTh4TURJd09ESTBOamd5TkRrNU1DOUJUVm90UVZSR1gxUlZVa0pQWDFSVFgwWkdVRjl0WVdsdUxtcHdad3w5Mzk4MzY0ZDI4ZmQ3YWMwNjkzOGI5Nzg5NzlmMjllNGY5YWEwOGE5ZTc4Njg1YjJkZGQyNjRjOGE3MmE2ZTc5"
     },
     {
       "index": 115,
@@ -1275,11 +1229,11 @@
     {
       "index": 134,
       "title": "La Roche-Posay Effaclar — gel moussant",
-      "status": "not-image",
+      "status": "ok",
       "httpStatus": 206,
-      "contentType": "binary/octet-stream",
-      "finalUrl": "https://lspassets.s3.amazonaws.com/products/e7ea0ed9580e8aab939673e4fa191d9e_thumbnail.jpg",
-      "image": "https://lspassets.s3.amazonaws.com/products/e7ea0ed9580e8aab939673e4fa191d9e_thumbnail.jpg"
+      "contentType": "image/jpeg",
+      "finalUrl": "https://cgn-mig.farmaline.be/images/F00/000/809/F00000809-p1.jpg",
+      "image": "https://cgn-mig.farmaline.be/images/F00/000/809/F00000809-p1.jpg"
     },
     {
       "index": 135,
@@ -1357,7 +1311,7 @@
       "index": 143,
       "title": "Anker Soundcore Space One — casque Bluetooth",
       "status": "ok",
-      "httpStatus": 206,
+      "httpStatus": 200,
       "contentType": "image/avif",
       "finalUrl": "https://cdn.shopify.com/s/files/1/0743/7769/1325/files/63fa1776-8ad3-4ad3-a54f-f4c3484cfbe7_A3035Z11_Rich_image_TD01_US_V1.png?v=1778665765&width=1600",
       "image": "https://cdn.shopify.com/s/files/1/0743/7769/1325/files/63fa1776-8ad3-4ad3-a54f-f4c3484cfbe7_A3035Z11_Rich_image_TD01_US_V1.png?v=1778665765&width=1600"
@@ -1519,7 +1473,7 @@
       "index": 161,
       "title": "LEGO Creator 3-en-1 — La console de jeu rétro (31380)",
       "status": "ok",
-      "httpStatus": 206,
+      "httpStatus": 200,
       "contentType": "image/webp",
       "finalUrl": "https://images4.joy-sourcing.com/product/jfsintlpro-000-product/t1/4294967296/6881280/61098360176445/284350/69a59dc7E04f7bc3f/42b10752b5083d5e.jpg%21q70.webp",
       "image": "https://images4.joy-sourcing.com/product/jfsintlpro-000-product/t1/4294967296/6881280/61098360176445/284350/69a59dc7E04f7bc3f/42b10752b5083d5e.jpg%21q70.webp"
@@ -1736,7 +1690,7 @@
       "title": "LEGO Creator 3-en-1 — L’adorable hamster et la fleur (31376)",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/webp",
+      "contentType": "image/png",
       "finalUrl": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw8b9609ec/images/col/865/8654067-esquerdo.png?sh=2000&sw=2000",
       "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw8b9609ec/images/col/865/8654067-esquerdo.png?sh=2000&sw=2000"
     },
