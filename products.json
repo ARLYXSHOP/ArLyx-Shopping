@@ -1908,12 +1908,13 @@
     "amazonUrl": "https://www.amazon.fr/s?k=LEGO+Botanicals+Fleurs+de+prunier+10369&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "price": null,
+    "price": 21.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Planet Brick — comparaison du set LEGO Botanicals 10369 Les fleurs de prunier; offre Auchan affichée à 21,99 €, relevée le 26/12/2026.",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "priceSourceUrl": "https://planet-brick.com/recherche-par-distributeur/?distributeur=lego-fr&marque=lego"
   },
   {
     "title": "LEGO Classic — Boîte de briques créatives deluxe (10698)",
