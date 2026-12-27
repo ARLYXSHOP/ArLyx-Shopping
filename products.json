@@ -333,10 +333,11 @@
     "subcategory": "smart-accessories",
     "subcategoryLabel": "Accessoires connectés",
     "department": "Technologie",
-    "price": null,
+    "price": 33.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et disponibilité à vérifier sur Amazon.fr"
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Le Bon Plan — Apple AirTag pack de 1, offre Amazon.fr relevée le 26/12/2026; prix susceptible d'évoluer.",
+    "priceSourceUrl": "https://le-bon-plan.com/g/apple-airtag-pack-de-1-097c9413"
   },
   {
     "title": "LEGO Botanicals — Orchidée (10311)",
@@ -509,13 +510,14 @@
     "subcategory": "storage",
     "subcategoryLabel": "Stockage",
     "department": "Technologie",
-    "price": null,
+    "price": 23.25,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "AlerteDeals — Amazon.fr, prix et stock vérifiés le 27/12/2026 à 09:00.",
     "imageStatus": "matching_product_image_verified",
     "imageSource": "SanDisk product image syndication",
-    "image": "https://cdn.cs.1worldsync.com/syndication/feeds/sandisk/inline-content/99/B222EA70775988964E69DC5B20D6BA360681B801_SANDISKULTRALITEUHSIMICROSD256GB_gallery.png"
+    "image": "https://cdn.cs.1worldsync.com/syndication/feeds/sandisk/inline-content/99/B222EA70775988964E69DC5B20D6BA360681B801_SANDISKULTRALITEUHSIMICROSD256GB_gallery.png",
+    "priceSourceUrl": "https://www.alertedeals.com/item/b0b7nv73pj"
   },
   {
     "title": "Samsung T7 SSD externe 1 To",
@@ -646,13 +648,14 @@
     "subcategory": "kitchen",
     "subcategoryLabel": "Cuisine",
     "department": "Maison & quotidien",
-    "price": null,
+    "price": 138.9,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Les Numériques — Ninja CREAMi NC302EU noir et argent, vendue et expédiée par Amazon, offre publiée le 02/12/2026.",
     "imageStatus": "verified_match",
     "imageSource": "https://www.sharkninja.fr/machine-a-glace-ninja-creami-7-en-1---gris/NC302EU.html",
-    "image": "https://assets.sharkninja.com/image/upload/dpr_1.0%2Cf_auto%2Cq_60/v1/Spain/PDP/Ninja/Ice%20Cream%20NC302EU/01.%20Parent%20NC302EU/Highlights/Ninja-NC300EU-ES-Creami-3-tarrinas-incluidas2?_i=AH"
+    "image": "https://assets.sharkninja.com/image/upload/dpr_1.0%2Cf_auto%2Cq_60/v1/Spain/PDP/Ninja/Ice%20Cream%20NC302EU/01.%20Parent%20NC302EU/Highlights/Ninja-NC300EU-ES-Creami-3-tarrinas-incluidas2?_i=AH",
+    "priceSourceUrl": "https://www.lesnumeriques.com/machine-a-glace/la-machine-a-glace-ninja-creami-nc302eu-est-a-138-90-23-n269108.html"
   },
   {
     "title": "Moulinex Easy Fry Max 5 L",
@@ -764,13 +767,14 @@
     "subcategory": "storage",
     "subcategoryLabel": "Rangement",
     "department": "Maison & quotidien",
-    "price": null,
+    "price": 50.49,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Boutique officielle SONGMICS France — modèle exact RYG094G02, relevé le 27/12/2026.",
     "imageStatus": "product_image_matched",
     "imageSource": "https://songmicshome.co.uk/products/songmics-clothes-wardrobe-portable-closet-garment-organiser-rack-with",
-    "image": "https://static.songmics.co.uk/fit-in/1000x1000/image/Product/UKRYG094G02/RYG094G02-2.jpg"
+    "image": "https://static.songmics.co.uk/fit-in/1000x1000/image/Product/UKRYG094G02/RYG094G02-2.jpg",
+    "priceSourceUrl": "https://singmics.com/products/songmics-armoire-en-tissu-noir-ryg094?variant=46719426527564"
   },
   {
     "title": "LEGO Botanicals Bambou de la chance 10344",
@@ -842,13 +846,14 @@
     "subcategory": "board-games",
     "subcategoryLabel": "Jeux de société",
     "department": "Divertissement",
-    "price": null,
+    "price": 11.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Ouest-France Shopping — offre Amazon.fr Flip 7, relevée dans l'article publié le 21/12/2026; prix promotionnel susceptible d'évoluer.",
     "imageStatus": "product_image_matched",
     "imageSource": "https://www.theactivityhive.com/product-page/flip-7",
-    "image": "https://static.wixstatic.com/media/ff795b_3836abb041ba4677a4ef64ee22665521~mv2.jpg/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/ff795b_3836abb041ba4677a4ef64ee22665521~mv2.jpg"
+    "image": "https://static.wixstatic.com/media/ff795b_3836abb041ba4677a4ef64ee22665521~mv2.jpg/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/ff795b_3836abb041ba4677a4ef64ee22665521~mv2.jpg",
+    "priceSourceUrl": "https://www.ouest-france.fr/shopping/enfants/jouets/les-soirees-jeux-de-societe-changent-de-visage-depuis-que-le-flip-7-saffiche-a-petit-prix-les-joueurs-vident-les-stocks-sur-amazon-246eb16e-fac8-11f1-ac39-07ca3283b1bc"
   },
   {
     "title": "Crayola Creative Art Box — kit créatif 125 pièces",
