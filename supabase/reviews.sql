@@ -14,17 +14,24 @@ create table if not exists public.product_reviews (
   unique (product_id, reviewer_id)
 );
 
-alter table public.product_reviews
-  add column if not exists status text not null default 'pending';
+-- Existing reviews from the pre-moderation schema stay approved exactly once.
+-- Newly created tables default to pending; rerunning this script never approves pending submissions.
+do $
+begin
+  if not exists (
+    select 1 from information_schema.columns
+    where table_schema='public' and table_name='product_reviews' and column_name='status'
+  ) then
+    alter table public.product_reviews
+      add column status text not null default 'approved';
+  end if;
+end $;
 
 alter table public.product_reviews
   drop constraint if exists product_reviews_status_check;
 alter table public.product_reviews
   add constraint product_reviews_status_check
   check (status in ('pending','approved','rejected'));
-
--- Preserve previously submitted reviews as visible; all new submissions remain pending.
-update public.product_reviews set status='approved' where status='pending' and created_at < now() - interval '1 minute';
 
 create index if not exists product_reviews_product_status_created_idx
   on public.product_reviews (product_id, status, created_at desc);
