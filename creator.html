@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ARLYX · Espace créateur</title>
+<style>
+:root{--ink:#17243b;--muted:#65758c;--line:#e5ebf3;--blue:#245bd5;--bg:#f4f7fc;--green:#137447;--red:#b42318}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,Arial,sans-serif}header{background:#101b31;color:#fff;padding:18px max(20px,calc((100% - 1050px)/2));display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-weight:900;letter-spacing:.12em}header a{color:#dce7ff;text-decoration:none;font-size:13px}main{max-width:1050px;margin:28px auto;padding:0 18px}.panel,.card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:22px;box-shadow:0 8px 26px #1b31500a;margin-bottom:16px}.hidden{display:none!important}h1{margin:0 0 8px;font-size:28px}h2{margin:0 0 12px;font-size:19px}.muted,.help{color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{margin:12px 0}label{display:block;font-weight:700;font-size:13px;margin-bottom:6px}input,textarea,select{width:100%;padding:11px 12px;border:1px solid #d7dfeb;border-radius:9px;font:inherit;color:var(--ink)}textarea{min-height:110px;resize:vertical}button{border:0;border-radius:9px;padding:11px 16px;font:inherit;font-weight:750;cursor:pointer}.primary{background:var(--blue);color:#fff}.soft{background:#edf2fa;color:#304968}.danger{background:#fff0ef;color:var(--red)}button:disabled{opacity:.5;cursor:wait}.status{min-height:22px;margin-top:12px;font-size:13px;color:var(--muted)}.status.error{color:var(--red)}.status.ok{color:var(--green)}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.badge{display:inline-block;padding:4px 10px;border-radius:30px;background:#fff4d8;color:#8a5b00;font-size:12px;font-weight:800}.badge.approved{background:#e5f7ed;color:var(--green)}.badge.rejected,.badge.suspended{background:#ffeded;color:var(--red)}.note{background:#eef5ff;color:#35547d;border-radius:10px;padding:12px;font-size:13px;margin:12px 0}.filehint{font-size:12px;color:var(--muted);margin-top:5px}@media(max-width:680px){.grid{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}.panel,.card{padding:17px}}
+</style>
+</head>
+<body>
+<header><div class="brand">ARLYX · ESPACE CRÉATEUR</div><a href="./shop.html">← Retour à la boutique</a></header>
+<main>
+<section id="authPanel" class="panel">
+<h1>Espace créateur</h1><p class="muted">Connecte-toi ou crée ton compte pour demander l'accès vendeur et gérer tes produits.</p>
+<form id="authForm">
+<div class="grid"><div class="field"><label for="email">Adresse e-mail</label><input id="email" type="email" autocomplete="username" required></div><div class="field"><label for="password">Mot de passe</label><input id="password" type="password" autocomplete="current-password" minlength="8" required></div></div>
+<div class="row"><button class="primary" id="loginBtn">Se connecter</button><button class="soft" id="signupBtn" type="button">Créer un compte</button></div>
+</form><div id="authStatus" class="status" role="status"></div>
+</section>
+<section id="app" class="hidden">
+<div class="panel"><div class="row" style="justify-content:space-between"><div><h1>Mon espace</h1><div class="muted" id="signedEmail"></div></div><button id="logout" class="soft">Déconnexion</button></div><div class="note">Les archives ZIP restent privées. Les images de présentation sont publiques. Chaque fichier est rangé dans ton dossier personnel.</div></div>
+<section class="card"><h2>Profil créateur</h2><div id="sellerStatus" class="badge">Chargement…</div>
+<form id="profileForm"><div class="grid"><div class="field"><label for="displayName">Nom public</label><input id="displayName" maxlength="80" required></div><div class="field"><label for="contactEmail">E-mail de contact public (facultatif)</label><input id="contactEmail" type="email" maxlength="254"></div></div>
+<div class="field"><label for="bio">Présentation</label><textarea id="bio" maxlength="1500"></textarea></div>
+<div class="field"><label><input id="contactPublic" type="checkbox" style="width:auto"> Afficher mon e-mail de contact sur mon profil public</label></div>
+<button class="soft" id="saveProfile">Enregistrer le profil</button></form><div id="profileStatus" class="status"></div></section>
+<section id="productSection" class="card hidden"><h2>Soumettre un produit</h2><p class="muted">Les nouveaux produits sont envoyés en modération avant leur publication.</p>
+<form id="productForm">
+<div class="grid"><div class="field"><label for="title">Titre du produit</label><input id="title" maxlength="120" required></div><div class="field"><label for="category">Catégorie</label><input id="category" maxlength="80" required></div></div>
+<div class="field"><label for="subtitle">Sous-titre</label><input id="subtitle" maxlength="180"></div>
+<div class="field"><label for="description">Description complète</label><textarea id="description" maxlength="10000" required></textarea></div>
+<div class="field"><label for="features">Fonctionnalités (une par ligne)</label><textarea id="features" maxlength="5000"></textarea></div>
+<div class="grid"><div class="field"><label for="price">Prix en USD</label><input id="price" type="number" min="0" max="1000000" step="0.01" required></div><div class="field"><label for="license">Licence</label><select id="license" required><option value="">Choisir…</option><option value="personal">Usage personnel</option><option value="commercial">Usage commercial</option><option value="extended">Licence étendue</option></select></div></div>
+<div class="field"><label for="demo">Lien de démonstration (facultatif)</label><input id="demo" type="url" maxlength="500"></div>
+<div class="field"><label for="inventory">Contenu inclus dans le ZIP</label><textarea id="inventory" maxlength="5000" required></textarea></div>
+<div class="field"><label for="thirdParty">Ressources tierces / crédits (indiquer « Aucune » si aucune)</label><textarea id="thirdParty" maxlength="3000" required></textarea></div>
+<div class="field"><label for="zip">Archive ZIP du produit (max. 100 Mo)</label><input id="zip" type="file" accept=".zip,application/zip,application/x-zip-compressed" required><div class="filehint">Le fichier sera stocké dans marketplace-private.</div></div>
+<div class="grid"><div class="field"><label for="icon">Icône du produit (PNG, JPEG ou WebP, max. 5 Mo)</label><input id="icon" type="file" accept="image/png,image/jpeg,image/webp" required></div><div class="field"><label for="previews">Images de présentation (1 à 3 images)</label><input id="previews" type="file" accept="image/png,image/jpeg,image/webp" multiple required><div class="filehint">Chaque image : 5 Mo maximum.</div></div></div>
+<button class="primary" id="submitProduct">Envoyer en modération</button>
+</form><div id="productStatus" class="status" role="status"></div></section>
+<section class="card"><h2>Mes produits</h2><div id="myProducts" class="muted">Chargement…</div></section>
+</section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="./reviews-config.js"></script><script src="./creator.js"></script>
+</body></html>
