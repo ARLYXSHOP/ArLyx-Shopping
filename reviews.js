@@ -132,7 +132,7 @@
     if(Date.now()-reviewOpenedAt<4000){setStatus(t().wait,true);return;}
     const lastSubmit=Number(localStorage.getItem(reviewCooldownKey)||0);
     if(lastSubmit&&Date.now()-lastSubmit<30000){setStatus(t().cooldown,true);return;}
-    if(/https?:\\/\\/|www\\./i.test(title+" "+body)){setStatus(t().links,true);return;}
+    if(/https?:\/\/|www\./i.test(title+" "+body)){setStatus(t().links,true);return;}
     const submit=$("reviewSubmit");submit.disabled=true;setStatus(t().sending);
     const payload={
       product_id:productId,reviewer_id:reviewerId(),
