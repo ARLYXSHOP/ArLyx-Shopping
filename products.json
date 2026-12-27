@@ -1074,13 +1074,13 @@
     "image": "https://prod-spinneys-cdn-new.azureedge.net/media/images/products/2025/05/5000394132559.jpg"
   },
   {
-    "title": "Litière agglomérante pour chat",
+    "title": "Catsan — litière agglomérante pour chat 10 L",
     "category": "pets",
     "description": "Litière agglomérante pour chat. Comparez la composition, le poids du sac et les avis sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=liti%C3%A8re%2Bagglom%C3%A9rante%2Bchat&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "litière agglomérante chat",
+    "model": "Catsan Clumping 10 L",
     "subcategory": "cat",
     "subcategoryLabel": "Chat",
     "department": "Animalerie",
@@ -1088,17 +1088,18 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://www.petloverscentre.com.my/products/clumping-10-litre",
+    "image": "https://www.petloverscentre.com.my/Files/Images/Ecom/Products/Large/73190.jpg"
   },
   {
-    "title": "FELIX friandises pour chat",
+    "title": "Felix Party Mix Original — friandises pour chat",
     "category": "pets",
     "description": "Friandises FELIX pour chat. Vérifiez la composition, le format et les recommandations d'alimentation sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=Felix%2Bfriandises%2Bchat&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "Felix friandises chat",
+    "model": "Felix Party Mix Original 60 g",
     "subcategory": "cat",
     "subcategoryLabel": "Chat",
     "department": "Animalerie",
@@ -1106,17 +1107,18 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://www.moyo.ua/ua/sukhoy_korm_dlya_koshek_felix_party_mix_original_mix_dlya_koshek_miks_so_vkusom_kuritsy_pecheni_i_indeyki_60_g/536184.html",
+    "image": "https://i.moyo.ua/img/products/5361/84_1500.jpg"
   },
   {
-    "title": "KONG Classic jouet pour chien",
+    "title": "KONG Classic — jouet en caoutchouc pour chien",
     "category": "pets",
     "description": "Jouet KONG Classic pour chien, conçu pour les activités de mastication et de jeu. Choisissez la taille adaptée sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=KONG%2BClassic%2Bchien&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "KONG Classic chien",
+    "model": "KONG Classic red rubber",
     "subcategory": "dog",
     "subcategoryLabel": "Chien",
     "department": "Animalerie",
@@ -1124,17 +1126,18 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://www.kongcompany.com/kong-classic/",
+    "image": "https://cdn11.bigcommerce.com/s-k3kxaf4rop/images/stencil/1280x1280/products/2003/17372/d6942459-9ca0-4890-a0e2-d3e723874e63_medium__82339.1772461258.jpg?c=1"
   },
   {
-    "title": "FURminator brosse anti-mue",
+    "title": "FURminator — brosse anti-mue pour chien",
     "category": "pets",
     "description": "Brosse FURminator pour l'entretien du pelage et la réduction des poils morts. Choisissez le modèle adapté à l'animal sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=FURminator%2Bbrosse&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "FURminator brosse",
+    "model": "FURminator deShedding tool",
     "subcategory": "grooming",
     "subcategoryLabel": "Toilettage",
     "department": "Animalerie",
@@ -1142,8 +1145,9 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://www.maxizoo.dk/collections/furminator",
+    "image": "https://www.maxizoo.dk/cdn/shop/files/142748_1_base_thumbnail_small_ea98dc8c-2ae3-4d3c-96eb-086a3e151005.jpg?v=1772449977&width=460"
   },
   {
     "title": "Moleskine carnet classique",
@@ -1164,13 +1168,13 @@
     "imageSource": null
   },
   {
-    "title": "Pilot FriXion stylos effaçables",
+    "title": "Pilot FriXion Ball — lot de 12 stylos effaçables",
     "category": "office",
     "description": "Stylos Pilot FriXion effaçables pour l'écriture quotidienne. Vérifiez la couleur et les recharges compatibles sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=Pilot%2BFriXion%2Bstylos&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "Pilot FriXion stylos",
+    "model": "Pilot FriXion Ball 12 colors",
     "subcategory": "stationery",
     "subcategoryLabel": "Papeterie",
     "department": "Bureau",
@@ -1178,17 +1182,18 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://www.kaufland.de/product/376835669/",
+    "image": "https://media.cdn.kaufland.de/product-images/1024x1024/ab2502078e58d07d2222377fc77d81a9.jpg"
   },
   {
-    "title": "Samsonite sac cabine",
+    "title": "Samsonite Upscape — valise cabine",
     "category": "travel",
     "description": "Sac ou valise cabine Samsonite pour les déplacements. Vérifiez les dimensions autorisées par votre compagnie aérienne sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=Samsonite%2Bbagage%2Bcabine&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "Samsonite bagage cabine",
+    "model": "Samsonite Upscape cabin",
     "subcategory": "luggage",
     "subcategoryLabel": "Bagages",
     "department": "Voyage",
@@ -1196,17 +1201,18 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://www.pult.rs/kupi/samsonite-upscape-kofer-kabinski-72928",
+    "image": "https://c.cdnmp.net/722917884/p/m/6/samsonite-upscape-kofer-kabinski~148026.jpg"
   },
   {
-    "title": "Anker adaptateur voyage",
+    "title": "Anker PowerExtend — adaptateur de voyage 30 W",
     "category": "travel",
     "description": "Adaptateur de voyage Anker pour appareils compatibles. Vérifiez les pays pris en charge et la puissance maximale sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=Anker%2Badaptateur%2Bvoyage&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "Anker adaptateur voyage",
+    "model": "Anker PowerExtend 30W travel adapter",
     "subcategory": "travel-accessories",
     "subcategoryLabel": "Accessoires de voyage",
     "department": "Voyage",
@@ -1214,17 +1220,18 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://discountstore.pk/products/anker-power-extend-travel-adapter-30w-1-port-usb-c-2-ports-usb-a-wall-charger-black",
+    "image": "https://discountstore.pk/cdn/shop/files/sg-11134201-7qvea-lgkgo43ceg3y28.webp?v=1726825507"
   },
   {
-    "title": "Revlon One-Step brosse soufflante",
+    "title": "Revlon One-Step Volumiser — brosse soufflante",
     "category": "beauty",
     "description": "Brosse soufflante Revlon One-Step pour le coiffage. Vérifiez la version, la tension et les accessoires sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=Revlon%2BOne%2BStep&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "Revlon One Step",
+    "model": "Revlon RVDR5222TE One-Step Volumiser",
     "subcategory": "haircare",
     "subcategoryLabel": "Coiffure",
     "department": "Beauté & soins",
@@ -1232,8 +1239,9 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://geizhals.de/revlon-rvdr5222te-salon-one-step-v120800.html",
+    "image": "https://gzhls.at/pix/84/eb/84eb579ea817389a-l.webp"
   },
   {
     "title": "Xiaomi Mi Smart Band",
