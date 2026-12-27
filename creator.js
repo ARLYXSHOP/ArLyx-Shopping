@@ -17,7 +17,26 @@
  }
  async function loadProducts(){
    const {data,error}=await db.from("marketplace_products").select("id,title,category,subtitle,price_usd,description,features,demo_url,icon_path,preview_paths,zip_path,assets_inventory,license_type,third_party_resources,moderation_status,moderation_note,creator_visible,withdrawn_at,archive_check_status,created_at").eq("creator_id",user.id).order("created_at",{ascending:false}).limit(100);
-   if(error)throw error;const root=$("myProducts");root.replaceChildren();
+   if(error)throw error;
+   const perfIds=["perfProducts","perfPublished","perfPending","perfSales","perfRevenue"];
+   try{
+     const {data:ledger,error:ledgerError}=await db.from("marketplace_creator_ledger").select("entry_type,amount_usd").eq("creator_id",user.id);
+     if(ledgerError)throw ledgerError;
+     const entries=ledger||[],sales=entries.filter(x=>x.entry_type==="sale_credit");
+     const revenue=sales.reduce((sum,x)=>sum+Number(x.amount_usd||0),0);
+     const approved=(data||[]).filter(x=>x.moderation_status==="approved"&&x.creator_visible&&!x.withdrawn_at).length;
+     const pending=(data||[]).filter(x=>["pending","changes_requested"].includes(x.moderation_status)).length;
+     $( "perfProducts").textContent=String(data?.length||0);
+     $("perfPublished").textContent=String(approved);
+     $("perfPending").textContent=String(pending);
+     $("perfSales").textContent=String(sales.length);
+     $("perfRevenue").textContent=revenue.toFixed(2)+" USD";
+     $("performanceNote").textContent=sales.length?"Revenus calculés depuis le registre financier sécurisé. Les visites et clics ne sont pas encore suivis.":"Aucune vente confirmée enregistrée. Les paiements de la boutique ne sont pas encore activés.";
+   }catch(statsError){
+     perfIds.forEach(id=>$(id).textContent=id==="perfProducts"?String(data?.length||0):"—");
+     $("performanceNote").textContent="Les statistiques de ventes sont indisponibles pour le moment. Les données non accessibles ne sont pas estimées.";
+   }
+   const root=$("myProducts");root.replaceChildren();
    if(!data?.length){root.textContent="Aucun produit soumis pour le moment.";return}
    data.forEach(p=>{
      const card=document.createElement("div");card.style.cssText="border-top:1px solid #e5ebf3;padding:14px 0";
