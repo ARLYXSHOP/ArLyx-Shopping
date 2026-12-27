@@ -1,39 +1,11 @@
 {
-  "checkedAt": "2026-12-27T18:15:59.395Z",
+  "checkedAt": "2026-12-27T18:17:04.653Z",
   "total": 254,
   "counts": {
-    "ok": 238,
-    "blocked": 13,
-    "http-error": 2,
-    "timeout": 1
+    "ok": 241,
+    "blocked": 13
   },
-  "unavailable": [
-    {
-      "index": 56,
-      "title": "Revlon One-Step Volumiser — brosse soufflante",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/plain",
-      "finalUrl": "https://m.media-amazon.com/images/I/91PLHXmCZgL.jpg",
-      "image": "https://m.media-amazon.com/images/I/91PLHXmCZgL.jpg"
-    },
-    {
-      "index": 85,
-      "title": "Fisher-Price Ma Loutre Câlins Bonne Nuit",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/plain",
-      "finalUrl": "https://m.media-amazon.com/images/I/81Q8x3qPqUL._AC_SL1500_.jpg",
-      "image": "https://m.media-amazon.com/images/I/81Q8x3qPqUL._AC_SL1500_.jpg"
-    },
-    {
-      "index": 170,
-      "title": "Mattel KPop Demon Hunters — poupée Rumi HUNTR/X",
-      "status": "timeout",
-      "error": "This operation was aborted",
-      "image": "https://www.bigw.com.au/medias/sys_master/images/images/hf2/h4f/151919608954910.jpg"
-    }
-  ],
+  "unavailable": [],
   "blocked": [
     {
       "index": 41,
@@ -652,11 +624,11 @@
     {
       "index": 56,
       "title": "Revlon One-Step Volumiser — brosse soufflante",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/plain",
-      "finalUrl": "https://m.media-amazon.com/images/I/91PLHXmCZgL.jpg",
-      "image": "https://m.media-amazon.com/images/I/91PLHXmCZgL.jpg"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/jpeg",
+      "finalUrl": "https://cdn.shop-apotheke.com/images/mp/prod/aad2a788d7184152ad07cfd646d5561c",
+      "image": "https://cdn.shop-apotheke.com/images/mp/prod/aad2a788d7184152ad07cfd646d5561c"
     },
     {
       "index": 57,
@@ -913,11 +885,11 @@
     {
       "index": 85,
       "title": "Fisher-Price Ma Loutre Câlins Bonne Nuit",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/plain",
-      "finalUrl": "https://m.media-amazon.com/images/I/81Q8x3qPqUL._AC_SL1500_.jpg",
-      "image": "https://m.media-amazon.com/images/I/81Q8x3qPqUL._AC_SL1500_.jpg"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/jpeg",
+      "finalUrl": "https://static.alipson.fr/m162/p381162/p2_FULL.jpg",
+      "image": "https://static.alipson.fr/m162/p381162/p2_FULL.jpg"
     },
     {
       "index": 86,
@@ -995,8 +967,8 @@
       "index": 94,
       "title": "Legrand — Multiprise parafoudre 5 prises avec USB",
       "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
       "finalUrl": "https://media.adeo.com/media/1592414/media.jpg?fit=bounds&format=jpg&height=3000&quality=80&width=3000",
       "image": "https://media.adeo.com/media/1592414/media.jpg?fit=bounds&format=jpg&height=3000&quality=80&width=3000"
     },
@@ -1041,7 +1013,7 @@
       "title": "UGREEN Nexode — chargeur USB-C 65 W",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/jpeg",
+      "contentType": "image/avif",
       "finalUrl": "https://m.magazineluiza.com.br/a-static/420x420/carregador-ugreen-nexode-65w-gan-usb-c-power-delivery-pd-3-0-quick-charge-4-0-fast-charging/deandreonline/4d5011daf6da11ee8d9d4201ac185034/d63adac4c5a916c22c016c0f540db4fc.jpeg",
       "image": "https://m.magazineluiza.com.br/a-static/420x420/carregador-ugreen-nexode-65w-gan-usb-c-power-delivery-pd-3-0-quick-charge-4-0-fast-charging/deandreonline/4d5011daf6da11ee8d9d4201ac185034/d63adac4c5a916c22c016c0f540db4fc.jpeg"
     },
@@ -1166,7 +1138,7 @@
       "index": 113,
       "title": "Rowenta X-Force Flex 9.60 — aspirateur balai",
       "status": "ok",
-      "httpStatus": 200,
+      "httpStatus": 206,
       "contentType": "image/webp",
       "finalUrl": "https://images4.joy-sourcing.com/product/jfsintlpro-000-product/t1/4294967296/7012352/620737110580/234162/69f894f7E752fde40/42b10752b5083d5e.png.webp",
       "image": "https://images4.joy-sourcing.com/product/jfsintlpro-000-product/t1/4294967296/7012352/620737110580/234162/69f894f7E752fde40/42b10752b5083d5e.png.webp"
@@ -1580,7 +1552,7 @@
       "index": 159,
       "title": "VTech Pat’ Patrouille — Stella interactive Mission sauvetage",
       "status": "ok",
-      "httpStatus": 200,
+      "httpStatus": 206,
       "contentType": "image/jpeg",
       "finalUrl": "https://www.rossy.ca/media/A2W/products/vtech-pat-patrouille-stella-interactive-mission-securite-edition-francaise-83244-1.jpg",
       "image": "https://www.rossy.ca/media/A2W/products/vtech-pat-patrouille-stella-interactive-mission-securite-edition-francaise-83244-1.jpg"
@@ -1598,7 +1570,7 @@
       "index": 161,
       "title": "LEGO Creator 3-en-1 — La console de jeu rétro (31380)",
       "status": "ok",
-      "httpStatus": 200,
+      "httpStatus": 206,
       "contentType": "image/webp",
       "finalUrl": "https://images4.joy-sourcing.com/product/jfsintlpro-000-product/t1/4294967296/6881280/61098360176445/284350/69a59dc7E04f7bc3f/42b10752b5083d5e.jpg%21q70.webp",
       "image": "https://images4.joy-sourcing.com/product/jfsintlpro-000-product/t1/4294967296/6881280/61098360176445/284350/69a59dc7E04f7bc3f/42b10752b5083d5e.jpg%21q70.webp"
@@ -1678,9 +1650,11 @@
     {
       "index": 170,
       "title": "Mattel KPop Demon Hunters — poupée Rumi HUNTR/X",
-      "status": "timeout",
-      "error": "This operation was aborted",
-      "image": "https://www.bigw.com.au/medias/sys_master/images/images/hf2/h4f/151919608954910.jpg"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/avif",
+      "finalUrl": "https://shop.mattel.com/cdn/shop/files/9d1b0e30eff8746f09d3c47fd1ceb10174afbb86_a21e4833-56af-44cf-97fc-8d22f53b6958.jpg?v=1782942454",
+      "image": "https://shop.mattel.com/cdn/shop/files/9d1b0e30eff8746f09d3c47fd1ceb10174afbb86_a21e4833-56af-44cf-97fc-8d22f53b6958.jpg?v=1782942454"
     },
     {
       "index": 171,
