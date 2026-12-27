@@ -10,6 +10,12 @@ let cursor = 0;
 async function checkImage(product, index) {
   const value = product.image;
   if (!value) return { index: index + 1, title: product.title, status: 'missing-url', image: null };
+  if (/^(?:\.\/)?assets\/product-images\//.test(String(value))) {
+    const localPath = String(value).replace(/^\.\//, '');
+    if (!fs.existsSync(localPath)) return { index: index + 1, title: product.title, status: 'missing-local-file', image: value };
+    const stat = fs.statSync(localPath);
+    return { index: index + 1, title: product.title, status: stat.size > 0 ? 'ok-local' : 'empty-local-file', bytes: stat.size, image: value };
+  }
   let url;
   try { url = new URL(value); } catch {
     return { index: index + 1, title: product.title, status: 'invalid-url', image: value };
