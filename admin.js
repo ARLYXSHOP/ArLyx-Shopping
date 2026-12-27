@@ -39,6 +39,33 @@
    if(error||!data){msg("status",err(error)||"Action non autorisée.",true);return}
    await loadProducts();msg("status","Produit mis à jour.");
  }
+ function renderSellerApplications(){
+   reset();$("sectionTitle").textContent="Demandes créateurs";
+   const pending=profiles.filter(p=>p.seller_status==="pending");
+   if(!pending.length){$("content").append(el("div","empty","Aucune demande créateur en attente."));return}
+   pending.forEach(p=>{
+     const card=el("article","card"),head=el("div","card-head"),left=el("div");
+     left.append(el("h3","",p.display_name||"Créateur sans nom"),el("div","meta","Compte : "+p.id),el("div","meta","Demande créée : "+date(p.created_at)));
+     if(p.bio)left.append(el("p","desc",p.bio));
+     if(p.contact_email)left.append(el("div","meta","Contact : "+p.contact_email));
+     head.append(left,badge(p.seller_status));card.append(head);
+     const actions=el("div","actions");
+     const yes=el("button","approve","✓ Approuver le créateur");
+     yes.onclick=()=>reviewSeller(p,"approved",yes);
+     const no=el("button","reject","Refuser la demande");
+     no.onclick=()=>reviewSeller(p,"rejected",no);
+     actions.append(yes,no);card.append(actions);$("content").append(card);
+   });
+ }
+ async function reviewSeller(p,status,b){
+   const label=status==="approved"?"approuver":"refuser";
+   if(!confirm("Confirmer : "+label+" la demande de "+(p.display_name||"ce créateur")+" ?"))return;
+   b.disabled=true;msg("status","Mise à jour du statut vendeur…");
+   const {data,error}=await db.rpc("admin_review_seller_application",{p_user_id:p.id,p_status:status});
+   b.disabled=false;
+   if(error||data!==true){msg("status",err(error)||"Action non autorisée.",true);return}
+   await loadCustomers();await refreshStats();renderSellerApplications();msg("status","Demande créateur mise à jour.");
+ }
  function renderCustomers(){
    reset();$("sectionTitle").textContent="Utilisateurs";
    const rows=[
@@ -67,7 +94,7 @@
  }
  async function loadCustomers(){
    const [a,b]=await Promise.all([
-     db.from("profiles").select("id,display_name,seller_status,created_at").order("created_at",{ascending:false}).limit(500),
+     db.from("profiles").select("id,display_name,seller_status,bio,contact_email,created_at").order("created_at",{ascending:false}).limit(500),
      db.from("buyer_profiles").select("user_id,display_name,country,created_at").order("created_at",{ascending:false}).limit(500)
    ]);
    if(a.error)throw a.error;if(b.error)throw b.error;profiles=a.data||[];buyers=b.data||[];
@@ -90,7 +117,7 @@
    msg("status","Chargement des données…");
    await Promise.all([loadProducts(),loadCustomers(),loadOrders()]);
    await refreshStats();
-   ({products:renderProducts,customers:renderCustomers,orders:renderOrders}[view])();
+   ({products:renderProducts,customers:renderCustomers,sellers:renderSellerApplications,orders:renderOrders}[view])();
    msg("status","Données actualisées · "+date(new Date().toISOString()));
  }
  async function openDashboard(session){
@@ -106,7 +133,7 @@
  });
  $("logout").onclick=async()=>{await db.auth.signOut();sessionUser=null;$("dashboard").classList.add("hidden");$("loginPanel").classList.remove("hidden");msg("loginStatus","Déconnecté.")};
  $("refresh").onclick=()=>load().catch(e=>msg("status",err(e),true));
- $("tabs").addEventListener("click",e=>{const b=e.target.closest("[data-view]");if(!b)return;view=b.dataset.view;document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t===b));({products:renderProducts,customers:renderCustomers,orders:renderOrders}[view])();$("sectionTitle").textContent=({products:"Modération des produits",customers:"Utilisateurs",orders:"Ventes & commandes"})[view]});
+ $("tabs").addEventListener("click",e=>{const b=e.target.closest("[data-view]");if(!b)return;view=b.dataset.view;document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t===b));({products:renderProducts,customers:renderCustomers,sellers:renderSellerApplications,orders:renderOrders}[view])();$("sectionTitle").textContent=({products:"Modération des produits",customers:"Utilisateurs",sellers:"Demandes créateurs",orders:"Ventes & commandes"})[view]});
  db.auth.getSession().then(({data})=>{if(data.session)openDashboard(data.session)});
  db.auth.onAuthStateChange((_event,session)=>{if(!session){sessionUser=null;$("dashboard").classList.add("hidden");$("loginPanel").classList.remove("hidden")}});
 })();
