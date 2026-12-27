@@ -290,17 +290,21 @@ header nav,header .header-actions{display:none!important}
  visibility:visible!important;opacity:1!important;pointer-events:auto!important;
 }
 #browseToolsToggle[aria-expanded="true"]{background:#102544!important}
-/* Categories stays independently accessible at the upper-right corner. */
+/* Match the blue filter control while keeping Categories on the upper-right. */
 #openDrawer{
- position:fixed!important;top:0!important;right:0!important;left:auto!important;
+ position:fixed!important;top:0!important;right:0!important;left:auto!important;bottom:auto!important;
  z-index:2147483647!important;margin:0!important;
- min-height:44px;padding:11px 16px!important;
- border-radius:0 0 0 13px!important;
- box-shadow:0 5px 20px rgba(23,105,224,.25)!important;
+ min-height:44px!important;height:44px!important;padding:0 15px!important;
+ border:0!important;border-radius:0 0 0 13px!important;
+ background:#1769e0!important;color:#fff!important;
+ font-size:13px!important;font-weight:800!important;line-height:1!important;
+ box-shadow:0 5px 22px rgba(23,105,224,.35)!important;
  display:inline-flex!important;align-items:center;justify-content:center;
+ cursor:pointer!important;
 }
+#openDrawer:hover{background:#145fc9!important}
 @media(max-width:560px){
- #openDrawer{top:0!important;right:0!important;padding:10px 12px!important;font-size:12px!important;min-height:44px}
+ #openDrawer{top:0!important;right:0!important;height:44px!important;min-height:44px!important;padding:0 12px!important;font-size:12px!important}
 }
 #browseToolsPanel{
  position:fixed!important;left:12px!important;right:auto!important;top:66px!important;bottom:auto!important;
