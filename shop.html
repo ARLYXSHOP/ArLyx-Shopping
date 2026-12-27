@@ -364,7 +364,15 @@ header nav,header .header-actions{display:none!important}
 .detail-price-meta{font-size:11px;line-height:1.55;color:#7a8aa0;margin:0 0 14px;overflow-wrap:anywhere}
 .detail-actions #detailBuy{min-width:155px;text-align:center}
 .detail-actions #detailBuy[aria-disabled="true"]{cursor:not-allowed;filter:grayscale(1)}
-.compare-product-heading{display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-width:125px}.compare-product-heading img{width:100px;height:76px;object-fit:contain;background:#f6f8fc;border-radius:8px}.compare-product-heading strong{line-height:1.4}.compare-product-heading small{font-size:13px;font-weight:800;color:#1769e0}.compare-remove{display:block;margin-top:9px;border:0;background:transparent;color:#b04444;font-size:11px;font-weight:700;cursor:pointer;padding:4px 0}.compare-table td{min-width:145px}.compare-table th{position:sticky;left:0;background:#fff;z-index:1}.compare-table td.compare-different{background:#fff8e8}.compare-table td.compare-same{background:#f5f9ff}.compare-table td.compare-best-price{background:#e5f8ed!important;color:#116b3b;font-weight:850;box-shadow:inset 0 0 0 1px #9bd9b5}.compare-table td.compare-missing{color:#8793a5;font-style:italic}.compare-legend{margin:10px 2px 0;color:#718096;font-size:11px;line-height:1.5}</style>
+.compare-product-heading{display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-width:125px}.compare-product-heading img{width:100px;height:76px;object-fit:contain;background:#f6f8fc;border-radius:8px}.compare-product-heading strong{line-height:1.4}.compare-product-heading small{font-size:13px;font-weight:800;color:#1769e0}.compare-remove{display:block;margin-top:9px;border:0;background:transparent;color:#b04444;font-size:11px;font-weight:700;cursor:pointer;padding:4px 0}.compare-table td{min-width:145px}.compare-table th{position:sticky;left:0;background:#fff;z-index:1}.compare-table td.compare-different{background:#fff8e8}.compare-table td.compare-same{background:#f5f9ff}.compare-table td.compare-best-price{background:#e5f8ed!important;color:#116b3b;font-weight:850;box-shadow:inset 0 0 0 1px #9bd9b5}.compare-table td.compare-missing{color:#8793a5;font-style:italic}.compare-legend{margin:10px 2px 0;color:#718096;font-size:11px;line-height:1.5}
+.compare-recommendation{margin:0 0 14px;padding:15px 16px;border:1px solid #dce8f8;border-radius:13px;background:linear-gradient(120deg,#f1f7ff,#fff);display:flex;flex-direction:column;gap:9px}
+.compare-recommendation>div{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.compare-recommendation strong{font-size:14px;color:#17345c}
+.compare-recommendation label{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:700;color:#53657e}
+.compare-recommendation select{padding:8px 10px;border:1px solid #d7e2f0;border-radius:8px;background:#fff;color:#20334e;font-size:12px;max-width:100%}
+.compare-recommendation p{margin:0;color:#40536d;font-size:13px;line-height:1.55;overflow-wrap:anywhere}
+@media(max-width:560px){.compare-recommendation{padding:12px}.compare-recommendation>div{align-items:flex-start;flex-direction:column}.compare-recommendation label{width:100%;flex-wrap:wrap}.compare-recommendation select{flex:1;min-width:0}}
+</style>
 </head>
 <body>
 <header><a class="logo" href="./index.html">ARLYX<span>SHOPPING</span></a><nav><a href="./index.html">Home</a><a href="#discover">Products</a><a href="#about">About</a></nav><div class="header-actions"><select class="locale-select" id="languageSelect" aria-label="Choose language"><option value="en">🌐 English</option><option value="fr">🇫🇷 Français</option><option value="es">🇪🇸 Español</option><option value="de">🇩🇪 Deutsch</option><option value="ar">🇸🇦 العربية</option></select><button class="button" id="openDrawer" aria-controls="categoryDrawer" aria-expanded="false">☷ Categories</button></div></header>
@@ -576,6 +584,33 @@ function renderCompareTable(){
   td.append(box,remove);header.appendChild(td)
  });body.appendChild(header);
  const specsFor=p=>Array.isArray(p.specifications)?p.specifications.map(s=>Array.isArray(s)?s:[s.label,s.value]):(p.specifications&&typeof p.specifications==='object'?Object.entries(p.specifications):[]);
+ const guide=document.createElement('section');guide.className='compare-recommendation';guide.setAttribute('aria-live','polite');
+ const guideHead=document.createElement('div'),guideTitle=document.createElement('strong'),guideText=document.createElement('p'),guideControls=document.createElement('label'),guideSelect=document.createElement('select');
+ guideTitle.textContent=languageSelect.value==='fr'?'Guide de choix': 'Quick choice guide';
+ guideText.className='compare-recommendation-result';
+ guideControls.textContent=languageSelect.value==='fr'?'Priorité : ':'Priority: ';
+ guideSelect.setAttribute('aria-label',languageSelect.value==='fr'?'Priorité de recommandation':'Recommendation priority');
+ const priorities=languageSelect.value==='fr'?[['price','Prix le plus bas'],['detail','Fiche la plus détaillée']]:[['price','Lowest listed price'],['detail','Most listed specifications']];
+ priorities.forEach(([value,label])=>{const option=document.createElement('option');option.value=value;option.textContent=label;guideSelect.appendChild(option)});
+ guideControls.appendChild(guideSelect);guideHead.append(guideTitle,guideControls);guide.append(guideHead,guideText);
+ const renderGuide=()=>{
+  const fr=languageSelect.value==='fr',priority=guideSelect.value;
+  let winners=[],detail='';
+  if(priority==='price'){
+   const currency=p=>p.priceCurrency||p.currency||'EUR';
+   const valid=ps.every(p=>Number.isFinite(Number(p.price))&&Number(p.price)>0&&currency(p)===currency(ps[0]));
+   if(!valid){detail=fr?'Prix comparables indisponibles : vérifie les prix et les devises.':'Comparable prices are unavailable; check the listed prices and currencies.'}
+   else{const min=Math.min(...ps.map(p=>Number(p.price)));winners=ps.filter(p=>Number(p.price)===min);detail=(fr?'Prix affiché le plus bas : ':'Lowest listed price: ')+winners.map(p=>p.title).join(', ')+' · '+formatProductPrice(winners[0]);}
+  }else{
+   const counts=ps.map(p=>specsFor(p).filter(pair=>pair&&pair.length>1&&String(pair[0]||'').trim()&&String(pair[1]??'').trim()).length);
+   const max=Math.max(...counts);winners=ps.filter((p,i)=>counts[i]===max);
+   detail=(fr?'Fiche la plus détaillée : ':'Most detailed listing: ')+winners.map(p=>p.title).join(', ')+' · '+max+' '+(fr?'caractéristiques renseignées':'specifications listed')+'. '+(fr?'Cela mesure les informations disponibles, pas la qualité du produit.':'This counts available information, not product quality.');
+  }
+  guideText.textContent=detail;
+  guide.classList.toggle('has-winner',winners.length>0);
+  guide.dataset.winners=winners.map(p=>productKey(p)).join('|');
+ };
+ guideSelect.addEventListener('change',renderGuide);renderGuide();wrap.appendChild(guide);
  const rows=[
   {label:'Price',get:p=>Number.isFinite(Number(p.price))&&Number(p.price)>0?formatProductPrice(p):'Not available',raw:p=>Number(p.price),kind:'price'},
   {label:'Category',get:p=>p.subcategoryLabel||categoryName(p.category)},
