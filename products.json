@@ -397,7 +397,8 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": "2026-12-27",
     "priceSource": "Amazon.fr exact model QP2824/31 price captured by Safqio at 03:05 CET; official Philips France also lists 59.99 EUR; price may change",
-    "priceSourceUrl": "https://www.philips.fr/c-p/QP2824_31/oneblade-360-visage-et-corps"
+    "priceSourceUrl": "https://www.philips.fr/c-p/QP2824_31/oneblade-360-visage-et-corps",
+    "asin": "B0DXLBZF4Q"
   },
   {
     "title": "Apple AirPods 4",
