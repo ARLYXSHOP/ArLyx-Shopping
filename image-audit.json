@@ -1,33 +1,11 @@
 {
-  "checkedAt": "2026-12-27T18:22:09.330Z",
+  "checkedAt": "2026-12-27T18:23:05.463Z",
   "total": 254,
   "counts": {
-    "ok": 252,
-    "blocked": 1,
-    "http-error": 1
+    "ok": 254
   },
-  "unavailable": [
-    {
-      "index": 143,
-      "title": "Anker Soundcore Space One — casque Bluetooth",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://media.icdn.hu/product/2023-11/943897/3101729_anker-soundcore-space-one-fekete.webp",
-      "image": "https://media.icdn.hu/product/2023-11/943897/3101729_anker-soundcore-space-one-fekete.webp"
-    }
-  ],
-  "blocked": [
-    {
-      "index": 14,
-      "title": "Soundcore Q20i",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://www.bhphotovideo.com/images/largeimages/anker_soundcore_a3004z11_q20i_headphones_black_1765490298000_1794062.jpg",
-      "image": "https://www.bhphotovideo.com/images/largeimages/anker_soundcore_a3004z11_q20i_headphones_black_1765490298000_1794062.jpg"
-    }
-  ],
+  "unavailable": [],
+  "blocked": [],
   "results": [
     {
       "index": 1,
@@ -149,11 +127,11 @@
     {
       "index": 14,
       "title": "Soundcore Q20i",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://www.bhphotovideo.com/images/largeimages/anker_soundcore_a3004z11_q20i_headphones_black_1765490298000_1794062.jpg",
-      "image": "https://www.bhphotovideo.com/images/largeimages/anker_soundcore_a3004z11_q20i_headphones_black_1765490298000_1794062.jpg"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/avif",
+      "finalUrl": "https://i5.walmartimages.com/asr/21e5298e-fe33-4680-8c21-31eaba12c910.69a005ad978c9ea32a7b8db13b45db4a.jpeg?odnBg=FFFFFF&odnHeight=612&odnWidth=612",
+      "image": "https://i5.walmartimages.com/asr/21e5298e-fe33-4680-8c21-31eaba12c910.69a005ad978c9ea32a7b8db13b45db4a.jpeg?odnBg=FFFFFF&odnHeight=612&odnWidth=612"
     },
     {
       "index": 15,
@@ -565,7 +543,7 @@
       "title": "Oral-B iO Series 5 — brosse à dents électrique",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/avif",
+      "contentType": "image/jpeg",
       "finalUrl": "https://i5.walmartimages.com/seo/Oral-B-iO-Series-5-Electric-Toothbrush-with-1-Brush-Head-Rechargeable-White-for-Adults-and-Children-3_df88d029-2ff1-4385-bd4b-feae400c02a1.f535ccce3f76aa3692ca95818d0f5ea1.jpeg",
       "image": "https://i5.walmartimages.com/seo/Oral-B-iO-Series-5-Electric-Toothbrush-with-1-Brush-Head-Rechargeable-White-for-Adults-and-Children-3_df88d029-2ff1-4385-bd4b-feae400c02a1.f535ccce3f76aa3692ca95818d0f5ea1.jpeg"
     },
@@ -843,7 +821,7 @@
       "index": 91,
       "title": "Aquabeads — Atelier d’initiation",
       "status": "ok",
-      "httpStatus": 200,
+      "httpStatus": 206,
       "contentType": "image/jpeg",
       "finalUrl": "https://cdn.auchan.fr/media/9aab277c-d7db-4836-b47d-4ef389fdfcc5_2048x2048/B2CD/?height=1200&width=1200",
       "image": "https://cdn.auchan.fr/media/9aab277c-d7db-4836-b47d-4ef389fdfcc5_2048x2048/B2CD/?height=1200&width=1200"
@@ -1310,11 +1288,11 @@
     {
       "index": 143,
       "title": "Anker Soundcore Space One — casque Bluetooth",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://media.icdn.hu/product/2023-11/943897/3101729_anker-soundcore-space-one-fekete.webp",
-      "image": "https://media.icdn.hu/product/2023-11/943897/3101729_anker-soundcore-space-one-fekete.webp"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/avif",
+      "finalUrl": "https://cdn.mafrservices.com/sys-master-root/h47/h12/52319994773534/2140610_main.jpg",
+      "image": "https://cdn.mafrservices.com/sys-master-root/h47/h12/52319994773534/2140610_main.jpg"
     },
     {
       "index": 144,
