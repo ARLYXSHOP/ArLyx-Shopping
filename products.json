@@ -1957,7 +1957,7 @@
     "image": "https://cdn.auchan.fr/media/9aab277c-d7db-4836-b47d-4ef389fdfcc5_2048x2048/B2CD/?height=1200&width=1200",
     "imageSource": "Auchan product listing",
     "imageStatus": "source_image_found",
-    "model": null,
+    "model": "Aquabeads — Atelier d’initiation",
     "asin": null,
     "amazonUrl": "https://www.amazon.fr/s?k=Aquabeads+atelier+initiation+coffret&tag=noahstudio-21",
     "addedAt": "2026-12-27",
@@ -1967,7 +1967,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Hasbro — Docteur Maboul",
@@ -1979,7 +1980,7 @@
     "image": "https://lagranderecre-lagranderecre-fr-storage.omn.proximis.com/Imagestorage/images/0/0/607efd169cac0_B21764470_5010994964542_pkg_15.jpg",
     "imageSource": "La Grande Récré product listing",
     "imageStatus": "source_image_found",
-    "model": null,
+    "model": "Hasbro — Docteur Maboul",
     "asin": null,
     "amazonUrl": "https://www.amazon.fr/s?k=Hasbro+Docteur+Maboul+jeu&tag=noahstudio-21",
     "addedAt": "2026-12-27",
@@ -1989,7 +1990,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Anycubic Kobra S1 Max Combo — imprimante 3D grand format",
@@ -2023,7 +2025,7 @@
     "image": "https://media.adeo.com/media/1592414/media.jpg?fit=bounds&format=jpg&height=3000&quality=80&width=3000",
     "imageSource": "Leroy Merlin product listing",
     "imageStatus": "source_image_found",
-    "model": null,
+    "model": "Legrand — Multiprise parafoudre 5 prises avec USB",
     "asin": null,
     "amazonUrl": "https://www.amazon.fr/s?k=Legrand+multiprise+parafoudre+5+prises+USB&tag=noahstudio-21",
     "addedAt": "2026-12-27",
@@ -2033,7 +2035,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "X-Sense XS01-WX — détecteur de fumée connecté Wi-Fi",
@@ -2069,7 +2072,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Bambu%20Lab%20A1%20Combo%20%20%20imprimante%203D%20multicolore&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Bambu Lab A1 Combo — imprimante 3D multicolore",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2077,7 +2080,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Bambu Lab P1S Combo — imprimante 3D fermée",
@@ -2091,7 +2095,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Bambu%20Lab%20P1S%20Combo%20%20%20imprimante%203D%20ferm%C3%A9e&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Bambu Lab P1S Combo — imprimante 3D fermée",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2099,7 +2103,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "ELEGOO PLA 1,75 mm — filament blanc 1 kg",
@@ -2113,7 +2118,7 @@
     "imageStatus": "replacement_image_added",
     "amazonUrl": "https://www.amazon.fr/s?k=ELEGOO%20PLA%201%2C75%20mm%20%20%20filament%20blanc%201%20kg&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "ELEGOO PLA 1,75 mm — filament blanc 1 kg",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2121,7 +2126,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "UGREEN Nexode — chargeur USB-C 65 W",
@@ -2135,7 +2141,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=UGREEN%20Nexode%20%20%20chargeur%20USB-C%2065%20W&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "UGREEN Nexode — chargeur USB-C 65 W",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2143,7 +2149,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "UGREEN — câble USB-C vers USB-C 100 W",
@@ -2157,7 +2164,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=UGREEN%20%20%20c%C3%A2ble%20USB-C%20vers%20USB-C%20100%20W&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "UGREEN — câble USB-C vers USB-C 100 W",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2165,7 +2172,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Samsung EVO Select microSD 512 Go",
@@ -2201,7 +2209,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Crucial%20X9%20%20%20SSD%20externe%20portable%201%20To&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Crucial X9 — SSD externe portable 1 To",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2209,7 +2217,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Logitech G305 LIGHTSPEED — souris gaming",
@@ -2223,7 +2232,7 @@
     "imageStatus": "official_logitech_product_image",
     "amazonUrl": "https://www.amazon.fr/s?k=Logitech%20G305%20LIGHTSPEED%20%20%20souris%20gaming&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Logitech G305 LIGHTSPEED — souris gaming",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2231,7 +2240,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Sony DualSense — manette sans fil PS5",
@@ -2245,7 +2255,7 @@
     "imageStatus": "official_playstation_product_image",
     "amazonUrl": "https://www.amazon.fr/s?k=Sony%20DualSense%20%20%20manette%20sans%20fil%20PS5&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Sony DualSense — manette sans fil PS5",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": 69.26,
@@ -2254,7 +2264,8 @@
     "priceSource": "DeaLynx — Sony DualSense officielle sans fil PS5, Amazon.fr, relevé le 27/12/2026.",
     "specifications": [],
     "specificationsSource": null,
-    "priceSourceUrl": "https://dealynx.fr/en/retailers/amazon"
+    "priceSourceUrl": "https://dealynx.fr/en/retailers/amazon",
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "SteelSeries Arctis Nova 1 — casque gaming",
@@ -2268,7 +2279,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=SteelSeries%20Arctis%20Nova%201%20%20%20casque%20gaming&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "SteelSeries Arctis Nova 1 — casque gaming",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2276,7 +2287,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "TP-Link Tapo P100 — mini prise connectée Wi-Fi",
@@ -2290,7 +2302,7 @@
     "imageStatus": "official_tp_link_product_image",
     "amazonUrl": "https://www.amazon.fr/s?k=TP-Link%20Tapo%20P100%20%20%20mini%20prise%20connect%C3%A9e%20Wi-Fi&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "TP-Link Tapo P100 — mini prise connectée Wi-Fi",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2298,7 +2310,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Philips Hue White and Color Ambiance — ampoule E27",
@@ -2312,7 +2325,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Philips%20Hue%20White%20and%20Color%20Ambiance%20%20%20ampoule%20E27&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Philips Hue White and Color Ambiance — ampoule E27",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2320,7 +2333,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Xiaomi Robot Vacuum S20 — aspirateur robot",
@@ -2334,7 +2348,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Xiaomi%20Robot%20Vacuum%20S20%20%20%20aspirateur%20robot&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Xiaomi Robot Vacuum S20 — aspirateur robot",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2342,7 +2356,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Dyson V8 — aspirateur sans fil",
@@ -2356,7 +2371,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Dyson%20V8%20%20%20aspirateur%20sans%20fil&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Dyson V8 — aspirateur sans fil",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2364,7 +2379,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Tefal KO2508 — bouilloire électrique",
@@ -2378,7 +2394,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Tefal%20KO2508%20%20%20bouilloire%20%C3%A9lectrique&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Tefal KO2508 — bouilloire électrique",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2386,7 +2402,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Moulinex Blendforce — blender",
@@ -2400,7 +2417,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Moulinex%20Blendforce%20%20%20blender&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Moulinex Blendforce — blender",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2408,7 +2425,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Ninja Foodi MAX — multicuiseur",
@@ -2422,7 +2440,7 @@
     "imageStatus": "replacement_image_added",
     "amazonUrl": "https://www.amazon.fr/s?k=Ninja%20Foodi%20MAX%20%20%20multicuiseur&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Ninja Foodi MAX — multicuiseur",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2430,7 +2448,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Rowenta X-Force Flex 9.60 — aspirateur balai",
@@ -2444,7 +2463,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Rowenta%20X-Force%20Flex%209.60%20%20%20aspirateur%20balai&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Rowenta X-Force Flex 9.60 — aspirateur balai",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2452,7 +2471,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Vileda Turbo — système de nettoyage à pédale",
@@ -2466,7 +2486,7 @@
     "imageStatus": "replacement_image_added",
     "amazonUrl": "https://www.amazon.fr/s?k=Vileda%20Turbo%20%20%20syst%C3%A8me%20de%20nettoyage%20%C3%A0%20p%C3%A9dale&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Vileda Turbo — système de nettoyage à pédale",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2474,7 +2494,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "SONGMICS — arbre à chat avec griffoirs",
@@ -2488,7 +2509,7 @@
     "imageStatus": "replacement_image_added",
     "amazonUrl": "https://www.amazon.fr/s?k=SONGMICS%20%20%20arbre%20%C3%A0%20chat%20avec%20griffoirs&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "SONGMICS — arbre à chat avec griffoirs",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2496,7 +2517,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Trixie — sac de transport avion Plane 28904",
@@ -2517,8 +2539,7 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "specifications": [],
-    "specificationsSource": "Fiche officielle TRIXIE France, référence 28904"
+    "specifications": []
   },
   {
     "title": "FURminator — outil de toilettage pour chat",
@@ -2532,7 +2553,7 @@
     "imageStatus": "replacement_image_added",
     "amazonUrl": "https://www.amazon.fr/s?k=FURminator%20%20%20outil%20de%20toilettage%20pour%20chat&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "FURminator — outil de toilettage pour chat",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2540,7 +2561,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "PawHut — parc pliable pour chiot",
@@ -2554,7 +2576,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=PawHut%20%20%20parc%20pliable%20pour%20chiot&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "PawHut — parc pliable pour chiot",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2562,7 +2584,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Pampers Premium Protection — couches bébé",
@@ -2576,7 +2599,7 @@
     "imageStatus": "exact_variant_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Pampers%20Premium%20Protection%20%20%20couches%20b%C3%A9b%C3%A9&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Pampers Premium Protection — couches bébé",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2584,7 +2607,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Philips Avent Natural Response — biberon",
@@ -2620,7 +2644,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=LEGO%20Super%20Mario%20%20%20Game%20Boy%20(72046)&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "LEGO Super Mario — Game Boy (72046)",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": 59.99,
@@ -2629,7 +2653,8 @@
     "priceSource": "Prix officiel LEGO France, vérifié le 27/12/2026",
     "specifications": [],
     "specificationsSource": null,
-    "priceSourceUrl": "https://www.lego.com/fr-fr/product/game-boy-72046"
+    "priceSourceUrl": "https://www.lego.com/fr-fr/product/game-boy-72046",
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Asmodee — Trio jeu de cartes",
@@ -2643,7 +2668,7 @@
     "imageStatus": "official_product_image",
     "amazonUrl": "https://www.amazon.fr/s?k=Asmodee%20%20%20Trio%20jeu%20de%20cartes&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Asmodee — Trio jeu de cartes",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2651,7 +2676,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Murdoku — jeu de logique et de réflexion",
@@ -2665,7 +2691,7 @@
     "imageStatus": "exact_game_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Murdoku%20%20%20jeu%20de%20logique%20et%20de%20r%C3%A9flexion&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Murdoku — jeu de logique et de réflexion",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2673,7 +2699,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "EA Sports FC 27 — jeu Nintendo Switch",
@@ -2687,7 +2714,7 @@
     "imageStatus": "exact_platform_cover_found",
     "amazonUrl": "https://www.amazon.fr/s?k=EA%20Sports%20FC%2027%20%20%20jeu%20Nintendo%20Switch&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "EA Sports FC 27 — jeu Nintendo Switch",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2695,7 +2722,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Legami — stylos gel effaçables",
@@ -2709,7 +2737,7 @@
     "imageStatus": "exact_product_range_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Legami%20%20%20stylos%20gel%20effa%C3%A7ables&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Legami — stylos gel effaçables",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2717,7 +2745,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Maped Creativ — coffret loisirs créatifs enfant",
@@ -2731,7 +2760,7 @@
     "imageStatus": "replacement_image_added",
     "amazonUrl": "https://www.amazon.fr/s?k=Maped%20Creativ%20%20%20coffret%20loisirs%20cr%C3%A9atifs%20enfant&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Maped Creativ — coffret loisirs créatifs enfant",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2739,7 +2768,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Stanley Quencher H2.0 — gobelet isotherme 0,89 L",
@@ -2753,7 +2783,7 @@
     "imageStatus": "exact_capacity_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Stanley%20Quencher%20H2.0%20%20%20gobelet%20isotherme%200%2C89%20L&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Stanley Quencher H2.0 — gobelet isotherme 0,89 L",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2761,7 +2791,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "ThermoFlask — lot de bouteilles isothermes",
@@ -2775,7 +2806,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=ThermoFlask%20%20%20lot%20de%20bouteilles%20isothermes&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "ThermoFlask — lot de bouteilles isothermes",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2783,7 +2814,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Decathlon — tapis de yoga 8 mm",
@@ -2797,7 +2829,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Decathlon%20%20%20tapis%20de%20yoga%208%20mm&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Decathlon — tapis de yoga 8 mm",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2805,7 +2837,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "adidas Essentials — sac à dos",
@@ -2819,7 +2852,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=adidas%20Essentials%20%20%20sac%20%C3%A0%20dos&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "adidas Essentials — sac à dos",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2827,7 +2860,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Eastpak Springer — sac banane",
@@ -2841,7 +2875,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Eastpak%20Springer%20%20%20sac%20banane&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Eastpak Springer — sac banane",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2849,7 +2883,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Oral-B Pro 3 — brosse à dents électrique",
@@ -2863,7 +2898,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Oral-B%20Pro%203%20%20%20brosse%20%C3%A0%20dents%20%C3%A9lectrique&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Oral-B Pro 3 — brosse à dents électrique",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2871,7 +2906,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "CeraVe — nettoyant moussant visage",
@@ -2885,7 +2921,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=CeraVe%20%20%20nettoyant%20moussant%20visage&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "CeraVe — nettoyant moussant visage",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2893,7 +2929,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "La Roche-Posay Effaclar — gel moussant",
@@ -2907,7 +2944,7 @@
     "imageStatus": "replacement_image_added",
     "amazonUrl": "https://www.amazon.fr/s?k=La%20Roche-Posay%20Effaclar%20%20%20gel%20moussant&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "La Roche-Posay Effaclar — gel moussant",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2915,7 +2952,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Garnier Fructis — shampooing Hair Food",
@@ -2929,7 +2967,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Garnier%20Fructis%20%20%20shampooing%20Hair%20Food&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Garnier Fructis — shampooing Hair Food",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2937,7 +2975,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Philips Sonicare 3100 — brosse à dents électrique",
@@ -2951,7 +2990,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Philips%20Sonicare%203100%20%20%20brosse%20%C3%A0%20dents%20%C3%A9lectrique&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Philips Sonicare 3100 — brosse à dents électrique",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2959,7 +2998,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Bosch UniversalImpact 18V — perceuse-visseuse",
@@ -2973,7 +3013,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Bosch%20UniversalImpact%2018V%20%20%20perceuse-visseuse&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Bosch UniversalImpact 18V — perceuse-visseuse",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -2981,7 +3021,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Kärcher K2 — nettoyeur haute pression",
@@ -2995,7 +3036,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=K%C3%A4rcher%20K2%20%20%20nettoyeur%20haute%20pression&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Kärcher K2 — nettoyeur haute pression",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -3003,7 +3044,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "BLACK+DECKER — taille-haies électrique",
@@ -3017,7 +3059,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=BLACK%2BDECKER%20%20%20taille-haies%20%C3%A9lectrique&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "BLACK+DECKER — taille-haies électrique",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -3025,7 +3067,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Michelin — compresseur portable 12 V",
@@ -3039,7 +3082,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Michelin%20%20%20compresseur%20portable%2012%20V&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Michelin — compresseur portable 12 V",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -3047,7 +3090,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "OSRAM Night Breaker — ampoules automobiles",
@@ -3105,7 +3149,7 @@
     "imageStatus": "replacement_image_added",
     "amazonUrl": "https://www.amazon.fr/s?k=Anker%20Soundcore%20Space%20One%20%20%20casque%20Bluetooth&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Anker Soundcore Space One — casque Bluetooth",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -3113,7 +3157,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Razer DeathAdder Essential — souris gaming",
@@ -3149,7 +3194,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Amazon%20Basics%20%20%20support%20r%C3%A9glable%20pour%20ordinateur%20portable&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Amazon Basics — support réglable pour ordinateur portable",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -3157,7 +3202,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Tombow Mono — correcteur ruban",
@@ -3193,7 +3239,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Samsonite%20Guardit%202.0%20%20%20sac%20ordinateur%20portable&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Samsonite Guardit 2.0 — sac ordinateur portable",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -3201,7 +3247,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Cabin Max — sac de voyage cabine",
@@ -3215,7 +3262,7 @@
     "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Cabin%20Max%20%20%20sac%20de%20voyage%20cabine&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Cabin Max — sac de voyage cabine",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -3223,7 +3270,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "Philips OneBlade — lames de rechange",
@@ -3237,7 +3285,7 @@
     "imageStatus": "replacement_image_added",
     "amazonUrl": "https://www.amazon.fr/s?k=Philips%20OneBlade%20%20%20lames%20de%20rechange&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "Philips OneBlade — lames de rechange",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -3245,7 +3293,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "NIVEA Sun Protect & Moisture — protection solaire SPF 50+",
@@ -3259,7 +3308,7 @@
     "imageStatus": "exact_variant_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=NIVEA%20Sun%20Protect%20%26%20Moisture%20%20%20protection%20solaire%20SPF%2050%2B&tag=noahstudio-21",
     "asin": null,
-    "model": null,
+    "model": "NIVEA Sun Protect & Moisture — protection solaire SPF 50+",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "price": null,
@@ -3267,7 +3316,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "modelNote": "Nom descriptif utilisé ; référence fabricant non renseignée."
   },
   {
     "title": "JBL Charge 6 — enceinte Bluetooth portable noire",
@@ -3305,8 +3355,7 @@
         "Fonction supplémentaire",
         "Batterie externe intégrée"
       ]
-    ],
-    "specificationsSource": "JBL official product page"
+    ]
   },
   {
     "title": "Sony DualSense — station de recharge officielle PS5",
@@ -3336,8 +3385,7 @@
         "Compatibilité",
         "Manettes sans fil DualSense"
       ]
-    ],
-    "specificationsSource": "PlayStation official product page"
+    ]
   },
   {
     "title": "LEGO Creator 3-en-1 — Animaux sauvages : le toucan tropical (31173)",
@@ -3372,7 +3420,6 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": "2026-12-27",
     "priceSource": "Relevé Amazon.fr du 27/12/2026 pour LEGO Creator 31173, prix constaté 11,99 €",
-    "specificationsSource": "Retail product image — LEGO Creator 31173 exact set",
     "priceSourceUrl": "https://juliensauvageot.fr/comparateur-jouet-educatif/f/construction/"
   },
   {
@@ -3407,8 +3454,7 @@
     "price": null,
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "specificationsSource": "Best Buy exact LEGO Creator 31377 product image"
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
   },
   {
     "title": "LEGO Botanicals — Le bonsaï (10281)",
@@ -3442,8 +3488,7 @@
     "price": null,
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "specificationsSource": "Retail product image — LEGO Botanicals 10281 exact set"
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
   },
   {
     "title": "Perplexus Epic — labyrinthe 3D",
@@ -3473,8 +3518,7 @@
     "price": null,
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "specificationsSource": "Gamesweb exact Perplexus Epic product image"
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
   },
   {
     "title": "Crack List — jeu de cartes français",
@@ -3504,8 +3548,7 @@
     "price": null,
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "specificationsSource": "La Boîte Ludik exact Crack List product image"
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
   },
   {
     "title": "MOOOV 477407 — lecteur CD/MP3 enfant licorne",
@@ -3539,8 +3582,7 @@
     "price": null,
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "specificationsSource": "LDLC exact MOOOV 477407 product image"
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
   },
   {
     "title": "VTech Pat’ Patrouille — Stella interactive Mission sauvetage",
@@ -3570,8 +3612,7 @@
     "price": null,
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "specificationsSource": "Retail exact VTech Stella interactive product image"
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
   },
   {
     "title": "LEGO Creator 3-en-1 — Le magnifique cheval (31166)",
@@ -3606,7 +3647,6 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": "2026-12-27",
     "priceSource": "Brickfact — meilleure offre Amazon.fr relevée le 20/12/2026 pour LEGO Creator 31166; prix à reconfirmer au panier",
-    "specificationsSource": "Sports Direct exact LEGO Creator 31166 product image",
     "priceSourceUrl": "https://brickfact.com/fr-fr/sets/lego-creator-le-beau-cheval-31166"
   },
   {
@@ -3642,7 +3682,6 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": "2026-12-27",
     "priceSource": "BricksValue France, Amazon.fr offer captured 27/12/2026; price may change",
-    "specificationsSource": "Joybuy exact LEGO Creator 31380 product image",
     "priceSourceUrl": "https://bricksvalue.com/fr/promos-lego/amazon"
   },
   {
@@ -3673,8 +3712,7 @@
     "price": null,
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "specificationsSource": "Mastermind Toys exact LEGO 43012 product image"
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
   },
   {
     "title": "Speed Bac Kids — jeu de cartes pour enfants",
@@ -3708,8 +3746,7 @@
     "price": null,
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "specificationsSource": "Kiplé exact Speed Bac Kids product image"
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
   },
   {
     "title": "LEGO Botanicals — Le joli bouquet de fleurs roses (10342)",
@@ -3743,8 +3780,7 @@
     "price": null,
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "specificationsSource": "Toys-shop exact LEGO Botanicals 10342 product image"
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
   },
   {
     "title": "3Doodler Start+ — stylo d’impression 3D créatif",
@@ -3774,8 +3810,7 @@
     "price": null,
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "specificationsSource": "MYplay exact 3Doodler Start+ kit product image"
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
   },
   {
     "title": "Goliath — Cuisto Dingo",
@@ -3805,8 +3840,7 @@
     "price": null,
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "specificationsSource": "Leclerc Jouet exact Goliath Cuisto Dingo product image"
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
   },
   {
     "title": "HEX BOTS — Gecko interactif télécommandé",
@@ -3836,8 +3870,7 @@
     "price": null,
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "specificationsSource": "Iperbimbo exact HEX gecko interactive toy product image"
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
   },
   {
     "title": "LEGO Editions 43014 — casque Scuderia Ferrari HP Charles Leclerc",
@@ -3875,8 +3908,7 @@
     "price": null,
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "specificationsSource": "Fiche officielle LEGO 43014"
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
   },
   {
     "title": "LEGO Creator 3-en-1 31137 — adorables chiens",
@@ -3914,8 +3946,7 @@
     "price": null,
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "specificationsSource": "Fiche officielle LEGO 31137"
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
   },
   {
     "title": "Mattel KPop Demon Hunters — poupée Rumi HUNTR/X",
@@ -3953,8 +3984,7 @@
     "price": null,
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "specificationsSource": "Fiche produit Mattel / distributeur"
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
   },
   {
     "title": "Trio — jeu de cartes de déduction Asmodee",
@@ -3992,8 +4022,7 @@
     "price": null,
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "specificationsSource": "Fiche produit Trio / Asmodee"
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
   },
   {
     "title": "Asmodee — Dobble KPop Demon Hunters",
@@ -4138,7 +4167,6 @@
         "3701380500049"
       ]
     ],
-    "specificationsSource": "Fiche Asmodee France Speedbac FR",
     "amazonUrl": "https://www.amazon.fr/s?k=Speed+Bac+jeu+de+soci%C3%A9t%C3%A9&tag=noahstudio-21",
     "asin": null,
     "addedAt": "2026-12-27",
@@ -4177,7 +4205,6 @@
         "20 min"
       ]
     ],
-    "specificationsSource": "Fiche détaillant du jeu Mouton Mouton",
     "amazonUrl": "https://www.amazon.fr/s?k=Mouton+Mouton+jeu&tag=noahstudio-21",
     "asin": null,
     "addedAt": "2026-12-27",
@@ -4217,7 +4244,6 @@
         "LEGO Botanicals"
       ]
     ],
-    "specificationsSource": "Fiche LEGO Botanicals 10311",
     "amazonUrl": "https://www.amazon.fr/s?k=LEGO+Botanicals+10311+orchid%C3%A9e&tag=noahstudio-21",
     "asin": null,
     "addedAt": "2026-12-27",
@@ -4256,7 +4282,6 @@
         "Ferrari SF-24"
       ]
     ],
-    "specificationsSource": "Fiche LEGO Speed Champions 77242",
     "amazonUrl": "https://www.amazon.fr/s?k=LEGO+77242+Ferrari+SF-24&tag=noahstudio-21",
     "asin": null,
     "addedAt": "2026-12-27",
@@ -4292,7 +4317,6 @@
         "CR2032 remplaçable"
       ]
     ],
-    "specificationsSource": "Fiche Apple AirTag",
     "amazonUrl": "https://www.amazon.fr/s?k=Apple+AirTag+pack+4&tag=noahstudio-21",
     "asin": null,
     "addedAt": "2026-12-27",
@@ -4342,8 +4366,7 @@
         "Couleur",
         "Noir"
       ]
-    ],
-    "specificationsSource": "Anker official product documentation and Lidl France listing"
+    ]
   },
   {
     "title": "LEGO Creator 3-en-1 — Le dinosaure féroce (31379)",
@@ -4381,8 +4404,7 @@
         "Modèles",
         "Vélociraptor, stégosaure ou ptérosaure"
       ]
-    ],
-    "specificationsSource": "LEGO official product information"
+    ]
   },
   {
     "title": "LEGO Creator 3-en-1 — Tableau floral (31390)",
@@ -4420,8 +4442,7 @@
         "Options de construction",
         "Tableau floral, cadre photo, dessin de flamant rose"
       ]
-    ],
-    "specificationsSource": "Official LEGO product page"
+    ]
   },
   {
     "title": "LEGO Creator 3-en-1 — Flacon de parfum au décor floral (31383)",
@@ -4455,8 +4476,7 @@
         "Âge recommandé",
         "8+"
       ]
-    ],
-    "specificationsSource": "Official LEGO product catalogue"
+    ]
   },
   {
     "title": "LEGO Creator 3-en-1 — Sac fashion avec rangement (31391)",
@@ -4490,8 +4510,7 @@
         "Âge recommandé",
         "8+"
       ]
-    ],
-    "specificationsSource": "Official LEGO product page"
+    ]
   },
   {
     "title": "LEGO Creator 3-en-1 — L’adorable hamster et la fleur (31376)",
@@ -4529,8 +4548,7 @@
         "Modèles",
         "Hamster, hérisson ou aigle"
       ]
-    ],
-    "specificationsSource": "Official LEGO product information"
+    ]
   },
   {
     "title": "LEGO Creator 3-en-1 — Les adorables animaux : le chiot joueur (31382)",
@@ -4568,8 +4586,7 @@
         "Modèles",
         "Chiot, écureuil ou canard"
       ]
-    ],
-    "specificationsSource": "Official LEGO product information"
+    ]
   },
   {
     "title": "LEGO Creator 3-en-1 — Animaux sauvages : le colibri coloré (31384)",
@@ -4603,8 +4620,7 @@
         "Âge recommandé",
         "8+"
       ]
-    ],
-    "specificationsSource": "Official LEGO product information"
+    ]
   },
   {
     "title": "LEGO Speed Champions — Voiture F1 Visa Cash App RB VCARB 01",
@@ -4683,8 +4699,7 @@
         "Modèles",
         "Flamant rose, axolotl ou cacatoès"
       ]
-    ],
-    "specificationsSource": "Fiche Amazon.fr du produit LEGO 31170"
+    ]
   },
   {
     "title": "Ludi — Cube de manipulation bébé",
@@ -4715,8 +4730,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Bright Starts — Oball Classic",
@@ -4747,8 +4761,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Nuby — Pieuvre flottante jouet de bain",
@@ -4779,8 +4792,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "VTech LumiZen — peluche musicale phoque beige",
@@ -4811,8 +4823,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Yitical — jeu Montessori pêche à la ligne",
@@ -4843,8 +4854,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "VTech — Mon imagier bilingue 100 premiers mots",
@@ -4875,8 +4885,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "VTech — Mon premier ordinateur éducatif",
@@ -4907,8 +4916,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Jouet Montessori — empilage et tri de formes",
@@ -4939,8 +4947,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Joyreal — Busy Board Montessori lumineux",
@@ -4971,8 +4978,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "LUDI — Baby Hand Spinners à ventouses",
@@ -5003,8 +5009,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "VTech — Croc’ Croc Axolotl hochet de dentition",
@@ -5035,8 +5040,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "URMYWO — livre bébé pliable avec miroir",
@@ -5067,8 +5071,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "VTech Tut Tut Bolides — coffret trio secours",
@@ -5099,8 +5102,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "VTech Music’Kid — baladeur musical",
@@ -5131,8 +5133,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Star Wars — peluche Grogu 28 cm",
@@ -5163,8 +5164,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "VTech — Allô Bébé Messages Magiques bleu",
@@ -5195,8 +5195,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Joyreal — Arche de Noé Montessori",
@@ -5227,8 +5226,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Uping — jeu Montessori à empiler en bois",
@@ -5259,8 +5257,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "hahaland — crabe musical interactif",
@@ -5291,8 +5288,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "VTech — maxi coffret de bain multi-activité",
@@ -5323,8 +5319,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Sheba Mini Filets — volaille, lot de 40 × 85 g",
@@ -5355,8 +5350,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Amazon Basics — tapis éducateurs absorbants pour chien, lot de 50",
@@ -5387,8 +5381,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Vitakraft Liquid Snack — friandises liquides pour chat, 48 × 15 g",
@@ -5419,8 +5412,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Amazon Basics — sacs à déjections canines avec distributeur",
@@ -5451,8 +5443,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Nettoyant enzymatique — spray anti-odeurs 750 ml",
@@ -5483,8 +5474,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Felix Tendres Effilés — pâtée pour chat, lot de 44 × 85 g",
@@ -5515,8 +5505,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "by Amazon — croquettes complètes pour chats adultes, poulet et dinde 3 kg",
@@ -5547,8 +5536,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Purina ONE Bifensis — croquettes chat adulte stérilisé 7,5 kg",
@@ -5579,8 +5567,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Felix Délicieux Duos — pâtée pour chat, lot de 44 × 85 g",
@@ -5611,8 +5598,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Riga Rigalit Crystal — litière absorbante au gel de silice",
@@ -5643,8 +5629,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Trixie Wild Cat — griffoir en carton pour chat",
@@ -5675,8 +5660,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "by Amazon — croquettes pour chats adultes stérilisés sans céréales",
@@ -5707,8 +5691,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Migipaws — souris électrique interactive pour chat",
@@ -5739,8 +5722,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Calvin Klein — boxers homme, lot de 3",
@@ -5771,8 +5753,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Crocs Classic — sabot enfant blanc",
@@ -5803,8 +5784,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Levi’s — T-shirt homme Original Housemark",
@@ -5835,8 +5815,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "FM London — lot de 3 T-shirts homme coton",
@@ -5867,8 +5846,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Skechers Summits — baskets homme bleu marine",
@@ -5899,8 +5877,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Baranne — imperméabilisant cuir et chaussures",
@@ -5931,8 +5908,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Misolin — chaussons chauds doublés homme/femme",
@@ -5963,8 +5939,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "DIM — chaussettes homme Ecodim",
@@ -5995,8 +5970,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "QINCAO — boxers homme coton, lot de 6",
@@ -6027,8 +6001,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Blukar — lampe frontale LED rechargeable 2000 lm",
@@ -6059,8 +6032,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Fitgriff — sangles de tirage musculation",
@@ -6091,8 +6063,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "SWEETFULL — lot de 2 chauffe-mains rechargeables",
@@ -6123,8 +6094,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Amazon Basics — paire d’haltères néoprène",
@@ -6155,8 +6125,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "WalkingPad — tapis de marche pliable électrique",
@@ -6187,8 +6156,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "TempPro TP16 — thermomètre numérique à sonde",
@@ -6219,8 +6187,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "LOLBOX — machine de boxe musicale LED Bluetooth",
@@ -6251,8 +6218,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Fitgriff — sangles de cheville musculation V3",
@@ -6283,8 +6249,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "CyeeLife — lot de 18 fléchettes à pointe plastique",
@@ -6315,8 +6280,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "DDKJ — chauffe-mains rechargeable USB 7000 mAh",
@@ -6347,8 +6311,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Levi’s 501 Original — jean homme coupe droite",
@@ -6379,8 +6342,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Levi’s 511 — jean slim homme",
@@ -6411,8 +6373,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Calvin Klein — trunks homme lot de 3",
@@ -6443,8 +6404,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Levi’s New Duncan — ceinture mixte",
@@ -6475,8 +6435,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Pull en maille — coupe classique unisexe",
@@ -6507,8 +6466,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "SINOPHANT — legging femme taille haute",
@@ -6539,8 +6497,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "ROCKBROS — cagoule moto polaire",
@@ -6571,8 +6528,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "VSUDO — lacets plats pour baskets",
@@ -6603,8 +6559,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "Misolin — chaussons hiver à mémoire de forme",
@@ -6635,8 +6590,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "PROIRON — tapis de sport antidérapant 10 mm",
@@ -6667,8 +6621,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "air up — gourde Twist Pro Lavender 600 ml",
@@ -6699,8 +6652,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "WINMAU Blade — cible de fléchettes professionnelle",
@@ -6731,8 +6683,7 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   },
   {
     "title": "GRIFEMA — bandes élastiques musculation 5 niveaux",
@@ -6763,7 +6714,6 @@
         "Prix relevé",
         "27/12/2026"
       ]
-    ],
-    "specificationsSource": "Classement Amazon.fr des meilleures ventes VraisDeals"
+    ]
   }
 ]
