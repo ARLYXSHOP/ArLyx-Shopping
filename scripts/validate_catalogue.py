@@ -46,7 +46,7 @@ for index, product in enumerate(products, start=1):
     image_url = product.get("image", "")
     image = urlparse(image_url)
     repo_root = CATALOGUE.parent
-    local_image = re.fullmatch(r"\\.?/?assets/product-images/[A-Za-z0-9._-]+\\.(?:jpe?g|png|webp|gif|avif|svg)", image_url or "", re.I)
+    local_image = re.fullmatch(r"\.?/?assets/product-images/[A-Za-z0-9._-]+\.(?:jpe?g|png|webp|gif|avif|svg)", image_url or "", re.I)
     local_image_path = repo_root / (image_url[2:] if image_url.startswith("./") else image_url)
     image_is_local = bool(local_image and local_image_path.is_file() and local_image_path.stat().st_size > 0)
     if not image_is_local and not valid_https_url(image_url):
