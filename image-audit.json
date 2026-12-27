@@ -1,20 +1,20 @@
 {
-  "checkedAt": "2026-12-27T18:21:09.999Z",
+  "checkedAt": "2026-12-27T18:22:09.330Z",
   "total": 254,
   "counts": {
-    "ok": 251,
-    "blocked": 2,
+    "ok": 252,
+    "blocked": 1,
     "http-error": 1
   },
   "unavailable": [
     {
-      "index": 112,
-      "title": "Ninja Foodi MAX — multicuiseur",
+      "index": 143,
+      "title": "Anker Soundcore Space One — casque Bluetooth",
       "status": "http-error",
       "httpStatus": 404,
       "contentType": "text/html",
-      "finalUrl": "https://teknikproffset.fi/img/bilder/artiklar/zoom/D10311_1.jpg?m=1738647215",
-      "image": "https://www.teknikproffset.fi/img/bilder/artiklar/zoom/D10311_1.jpg?m=1738647215"
+      "finalUrl": "https://media.icdn.hu/product/2023-11/943897/3101729_anker-soundcore-space-one-fekete.webp",
+      "image": "https://media.icdn.hu/product/2023-11/943897/3101729_anker-soundcore-space-one-fekete.webp"
     }
   ],
   "blocked": [
@@ -24,17 +24,8 @@
       "status": "blocked",
       "httpStatus": 403,
       "contentType": "text/html",
-      "finalUrl": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/20251230-142814_3840x.png?v=1767076187",
-      "image": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/20251230-142814_3840x.png?v=1767076187"
-    },
-    {
-      "index": 143,
-      "title": "Anker Soundcore Space One — casque Bluetooth",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://cdn.shopify.com/s/files/1/0609/8154/3047/files/20230907-202756.jpg?v=1721704879",
-      "image": "https://cdn.shopify.com/s/files/1/0609/8154/3047/files/20230907-202756.jpg?v=1721704879"
+      "finalUrl": "https://www.bhphotovideo.com/images/largeimages/anker_soundcore_a3004z11_q20i_headphones_black_1765490298000_1794062.jpg",
+      "image": "https://www.bhphotovideo.com/images/largeimages/anker_soundcore_a3004z11_q20i_headphones_black_1765490298000_1794062.jpg"
     }
   ],
   "results": [
@@ -161,8 +152,8 @@
       "status": "blocked",
       "httpStatus": 403,
       "contentType": "text/html",
-      "finalUrl": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/20251230-142814_3840x.png?v=1767076187",
-      "image": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/20251230-142814_3840x.png?v=1767076187"
+      "finalUrl": "https://www.bhphotovideo.com/images/largeimages/anker_soundcore_a3004z11_q20i_headphones_black_1765490298000_1794062.jpg",
+      "image": "https://www.bhphotovideo.com/images/largeimages/anker_soundcore_a3004z11_q20i_headphones_black_1765490298000_1794062.jpg"
     },
     {
       "index": 15,
@@ -286,7 +277,7 @@
       "title": "Stanley Quencher H2.0 — gobelet isotherme 1,18 L",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/jpeg",
+      "contentType": "image/webp",
       "finalUrl": "https://static.ftshp.digital/img/p/1/2/1/4/5/0/9/1214509-full_product.jpg",
       "image": "https://static.ftshp.digital/img/p/1/2/1/4/5/0/9/1214509-full_product.jpg"
     },
@@ -574,7 +565,7 @@
       "title": "Oral-B iO Series 5 — brosse à dents électrique",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/jpeg",
+      "contentType": "image/avif",
       "finalUrl": "https://i5.walmartimages.com/seo/Oral-B-iO-Series-5-Electric-Toothbrush-with-1-Brush-Head-Rechargeable-White-for-Adults-and-Children-3_df88d029-2ff1-4385-bd4b-feae400c02a1.f535ccce3f76aa3692ca95818d0f5ea1.jpeg",
       "image": "https://i5.walmartimages.com/seo/Oral-B-iO-Series-5-Electric-Toothbrush-with-1-Brush-Head-Rechargeable-White-for-Adults-and-Children-3_df88d029-2ff1-4385-bd4b-feae400c02a1.f535ccce3f76aa3692ca95818d0f5ea1.jpeg"
     },
@@ -852,7 +843,7 @@
       "index": 91,
       "title": "Aquabeads — Atelier d’initiation",
       "status": "ok",
-      "httpStatus": 206,
+      "httpStatus": 200,
       "contentType": "image/jpeg",
       "finalUrl": "https://cdn.auchan.fr/media/9aab277c-d7db-4836-b47d-4ef389fdfcc5_2048x2048/B2CD/?height=1200&width=1200",
       "image": "https://cdn.auchan.fr/media/9aab277c-d7db-4836-b47d-4ef389fdfcc5_2048x2048/B2CD/?height=1200&width=1200"
@@ -925,7 +916,7 @@
       "title": "UGREEN Nexode — chargeur USB-C 65 W",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/jpeg",
+      "contentType": "image/avif",
       "finalUrl": "https://m.magazineluiza.com.br/a-static/420x420/carregador-ugreen-nexode-65w-gan-usb-c-power-delivery-pd-3-0-quick-charge-4-0-fast-charging/deandreonline/4d5011daf6da11ee8d9d4201ac185034/d63adac4c5a916c22c016c0f540db4fc.jpeg",
       "image": "https://m.magazineluiza.com.br/a-static/420x420/carregador-ugreen-nexode-65w-gan-usb-c-power-delivery-pd-3-0-quick-charge-4-0-fast-charging/deandreonline/4d5011daf6da11ee8d9d4201ac185034/d63adac4c5a916c22c016c0f540db4fc.jpeg"
     },
@@ -1040,11 +1031,11 @@
     {
       "index": 112,
       "title": "Ninja Foodi MAX — multicuiseur",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://teknikproffset.fi/img/bilder/artiklar/zoom/D10311_1.jpg?m=1738647215",
-      "image": "https://www.teknikproffset.fi/img/bilder/artiklar/zoom/D10311_1.jpg?m=1738647215"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/jpeg",
+      "finalUrl": "https://media.power-cdn.net/images/h-d4be88836ad9fad6c43ca0a68af96648/products/1472918/1472918_25_1200x1200_w_g.jpg",
+      "image": "https://media.power-cdn.net/images/h-d4be88836ad9fad6c43ca0a68af96648/products/1472918/1472918_25_1200x1200_w_g.jpg"
     },
     {
       "index": 113,
@@ -1319,11 +1310,11 @@
     {
       "index": 143,
       "title": "Anker Soundcore Space One — casque Bluetooth",
-      "status": "blocked",
-      "httpStatus": 403,
+      "status": "http-error",
+      "httpStatus": 404,
       "contentType": "text/html",
-      "finalUrl": "https://cdn.shopify.com/s/files/1/0609/8154/3047/files/20230907-202756.jpg?v=1721704879",
-      "image": "https://cdn.shopify.com/s/files/1/0609/8154/3047/files/20230907-202756.jpg?v=1721704879"
+      "finalUrl": "https://media.icdn.hu/product/2023-11/943897/3101729_anker-soundcore-space-one-fekete.webp",
+      "image": "https://media.icdn.hu/product/2023-11/943897/3101729_anker-soundcore-space-one-fekete.webp"
     },
     {
       "index": 144,
@@ -1464,7 +1455,7 @@
       "index": 159,
       "title": "VTech Pat’ Patrouille — Stella interactive Mission sauvetage",
       "status": "ok",
-      "httpStatus": 200,
+      "httpStatus": 206,
       "contentType": "image/jpeg",
       "finalUrl": "https://www.rossy.ca/media/A2W/products/vtech-pat-patrouille-stella-interactive-mission-securite-edition-francaise-83244-1.jpg",
       "image": "https://www.rossy.ca/media/A2W/products/vtech-pat-patrouille-stella-interactive-mission-securite-edition-francaise-83244-1.jpg"
