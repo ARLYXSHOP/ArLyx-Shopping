@@ -59,7 +59,8 @@
      });
    }catch(e){root.textContent="Impossible de charger les finances : "+fail(e);withdrawals.textContent="Historique des retraits indisponible."}
  }
-\n async function open(session){
+
+ async function open(session){
    user=session.user;$("authPanel").classList.add("hidden");$("app").classList.remove("hidden");$("signedEmail").textContent=user.email||"";
    try{await loadProfile();await loadProducts();await loadFinances()}catch(e){say("profileStatus",fail(e),"error")}
  }
