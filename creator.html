@@ -121,4 +121,85 @@ button:hover{filter:brightness(.97);transform:translateY(-1px)}
  zip?.addEventListener("change",()=>{const file=zip.files[0];if(zipHint)zipHint.textContent=file?file.name+" · "+(file.size/1048576).toFixed(2)+" Mo · Stockage privé":"Le fichier sera stocké dans marketplace-private."});
  refresh();
 })();
+</script>\n
+<script>
+(()=> {
+ const form=document.getElementById("productForm");
+ if(!form)return;
+ const groups=[
+  {title:"1. Identité",hint:"Commence par présenter clairement ton produit.",ids:["title","category","subtitle"]},
+  {title:"2. Description",hint:"Explique ce que l'acheteur reçoit et pourquoi c'est utile.",ids:["description","features","inventory","thirdParty"]},
+  {title:"3. Prix et licence",hint:"Définis le prix et les droits d'utilisation.",ids:["price","license","demo"]},
+  {title:"4. Fichiers et visuels",hint:"Ajoute l'archive à livrer et les images visibles dans la boutique.",ids:["zip","icon","previews"]}
+ ];
+ const wizard=document.createElement("div");wizard.id="productWizard";
+ wizard.innerHTML='<div class="wizard-head"><div><strong id="wizardStepTitle"></strong><p id="wizardStepHint" class="muted"></p></div><span id="wizardCounter" class="badge"></span></div><div class="wizard-track"><span id="wizardProgress"></span></div><div id="wizardFields"></div><div class="row wizard-actions"><button type="button" id="wizardBack" class="soft">← Précédent</button><button type="button" id="wizardNext" class="primary">Continuer →</button></div><p class="muted" id="wizardTip">Tu peux revenir aux étapes précédentes avant l'envoi.</p>';
+ const style=document.createElement("style");style.textContent=`
+ #productWizard{border:1px solid #dce6f7;background:#fbfcff;border-radius:15px;padding:17px;margin:16px 0}
+ .wizard-head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+ .wizard-head strong{font-size:18px;color:#17243b}.wizard-head p{margin:4px 0 12px}
+ .wizard-track{height:7px;background:#e8edf6;border-radius:20px;overflow:hidden;margin:8px 0 18px}
+ .wizard-track span{display:block;height:100%;width:25%;background:linear-gradient(90deg,#315ee8,#6e8df5);border-radius:20px;transition:width .2s}
+ .wizard-step{display:none}.wizard-step.active{display:block}
+ .wizard-step>.field{margin:14px 0}.wizard-actions{justify-content:space-between;margin-top:16px}
+ #wizardBack:disabled{visibility:hidden}
+ @media(max-width:600px){#productWizard{padding:13px}.wizard-actions button{flex:1}}
+ `;
+ form.prepend(style);
+ const holder=wizard.querySelector("#wizardFields");
+ groups.forEach((g,i)=>{
+  const section=document.createElement("section");section.className="wizard-step";section.dataset.step=i;
+  g.ids.forEach(id=>{
+   const el=document.getElementById(id);if(!el)return;
+   const field=el.closest(".field");if(field)section.append(field);
+  });
+  holder.append(section);
+ });
+ form.insertBefore(wizard,form.querySelector("#submitProduct"));
+ const steps=[...holder.querySelectorAll(".wizard-step")];let current=0;
+ const title=wizard.querySelector("#wizardStepTitle"),hint=wizard.querySelector("#wizardStepHint"),counter=wizard.querySelector("#wizardCounter"),progress=wizard.querySelector("#wizardProgress"),back=wizard.querySelector("#wizardBack"),next=wizard.querySelector("#wizardNext"),tip=wizard.querySelector("#wizardTip");
+ const requiredByStep=[["title","category"],["description","inventory","thirdParty"],["price","license"],["zip","icon","previews"]];
+ // Validation is handled here step-by-step; the existing secure submit handler performs final file and data checks.
+ form.querySelectorAll("[required]").forEach(el=>el.removeAttribute("required"));
+ function validate(){
+  for(const id of requiredByStep[current]){
+   const el=document.getElementById(id);
+   if(!el)continue;
+   if(el.type==="file"&&!el.files.length){el.focus();tip.textContent="Ajoute le fichier demandé pour continuer.";return false}
+   if(el.type!=="file"&&!String(el.value||"").trim()){el.focus();tip.textContent="Ce champ est nécessaire pour continuer.";return false}
+  }
+  if(current===2){const price=Number(document.getElementById("price").value);if(!Number.isFinite(price)||price<0){document.getElementById("price").focus();tip.textContent="Entre un prix valide supérieur ou égal à zéro.";return false}}
+  if(current===3){
+   const z=document.getElementById("zip").files[0],ic=document.getElementById("icon").files[0],pr=[...document.getElementById("previews").files];
+   if(!z||!z.name.toLowerCase().endsWith(".zip")||z.size>100*1024*1024){tip.textContent="Choisis un fichier ZIP valide de 100 Mo maximum.";return false}
+   if(!ic||ic.size>5*1024*1024){tip.textContent="Ajoute une icône de 5 Mo maximum.";return false}
+   if(pr.length<1||pr.length>3||pr.some(x=>x.size>5*1024*1024)){tip.textContent="Ajoute de 1 à 3 images de 5 Mo maximum chacune.";return false}
+  }
+  tip.textContent="Étape validée. Tu peux continuer.";return true;
+ }
+ function render(){
+  steps.forEach((s,i)=>s.classList.toggle("active",i===current));
+  title.textContent=groups[current].title;hint.textContent=groups[current].hint;
+  counter.textContent=(current+1)+" / "+steps.length;
+  progress.style.width=((current+1)/steps.length*100)+"%";
+  back.disabled=current===0;next.textContent=current===steps.length-1?"Vérifier les informations ✓":"Continuer →";
+ }
+ back.addEventListener("click",()=>{if(current>0){current--;render();wizard.scrollIntoView({behavior:"smooth",block:"start"})}});
+ next.addEventListener("click",()=>{
+  if(!validate())return;
+  if(current<steps.length-1){current++;render();wizard.scrollIntoView({behavior:"smooth",block:"start"})}
+  else{
+   const license=document.getElementById("license").value;
+   if(!license){document.getElementById("license").focus();tip.textContent="Choisis une licence avant l'envoi.";return}
+   tip.textContent="Tout est prêt. Vérifie l'aperçu puis clique sur « Envoyer en modération ».";
+   document.getElementById("submitProduct").scrollIntoView({behavior:"smooth",block:"center"});
+  }
+ });
+ form.addEventListener("submit",e=>{
+  if(current!==steps.length-1){e.preventDefault();tip.textContent="Termine les étapes avant d'envoyer le produit.";return}
+  if(!validate()){e.preventDefault();return}
+  if(!document.getElementById("license").value){e.preventDefault();document.getElementById("license").focus();tip.textContent="Choisis une licence avant l'envoi."}
+ });
+ render();
+})();
 </script>\n</body></html>
