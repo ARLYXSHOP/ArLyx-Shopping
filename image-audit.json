@@ -1,50 +1,14 @@
 {
-  "checkedAt": "2026-12-27T18:12:06.931Z",
+  "checkedAt": "2026-12-27T18:14:35.697Z",
   "total": 254,
   "counts": {
-    "ok": 216,
-    "http-error": 22,
-    "network-error": 4,
-    "not-image": 2,
-    "blocked": 10
+    "ok": 229,
+    "http-error": 10,
+    "network-error": 2,
+    "blocked": 12,
+    "not-image": 1
   },
   "unavailable": [
-    {
-      "index": 22,
-      "title": "Philips Hue White — ampoule connectée E27",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://www.purelifestyle.be/media/producttemplate/philips-hue-white-lamp.1512363610.1512460802.jpg",
-      "image": "https://www.purelifestyle.be/media/producttemplate/philips-hue-white-lamp.1512363610.1512460802.jpg"
-    },
-    {
-      "index": 23,
-      "title": "TP-Link Tapo C200 — caméra Wi-Fi",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://cdn.shopify.com/s/files/1/0673/2244/6134/files/c200dtc_1.jpg?v=1722266448",
-      "image": "https://cdn.shopify.com/s/files/1/0673/2244/6134/files/c200dtc_1.jpg?v=1722266448"
-    },
-    {
-      "index": 27,
-      "title": "BRITA Marella — carafe filtrante",
-      "status": "http-error",
-      "httpStatus": 400,
-      "contentType": "application/json",
-      "finalUrl": "https://italiaonline.vtexassets.com/arquivos/ids/13066461/https---images.jpg?v=638773985090370000",
-      "image": "https://italiaonline.vtexassets.com/arquivos/ids/13066461/https---images.jpg?v=638773985090370000"
-    },
-    {
-      "index": 28,
-      "title": "Stanley Quencher H2.0 — gobelet isotherme 1,18 L",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/plain",
-      "finalUrl": "https://polynesiamarket.net/cdn/shop/files/tumbler-stanley-quencher-118l-gardez-vos-boissons-fraiches-toute-la-journee-110463.jpg?v=1741547312",
-      "image": "https://polynesiamarket.net/cdn/shop/files/tumbler-stanley-quencher-118l-gardez-vos-boissons-fraiches-toute-la-journee-110463.jpg?v=1741547312"
-    },
     {
       "index": 30,
       "title": "SONGMICS — penderie portable de rangement",
@@ -55,29 +19,11 @@
       "image": "https://static.songmics.co.uk/fit-in/1000x1000/image/Product/UKRYG094G02/RYG094G02-2.jpg"
     },
     {
-      "index": 35,
-      "title": "Crayola Creative Art Box — kit créatif 125 pièces",
-      "status": "network-error",
-      "error": "fetch failed",
-      "image": "https://cdn.crayolacolor.com/cdn/10191/2025/12/18/Crayola-Art-Set-for-Kids-125pcs-Art-Supplies-Kit-with-Giant-Coloring-Books-Washable-Paints-Markers-ampamp-Storage-Box-Holiday-ampamp-Christmas-Gift-fo-1143409-1042.jpg"
-    },
-    {
       "index": 36,
       "title": "VTech Peek & Turn — livre interactif d’éveil",
-      "status": "not-image",
-      "httpStatus": 200,
-      "contentType": "text/html",
-      "finalUrl": "https://hktoys.vtech.com/cdn/shop/files/80-574200-1_1024x1024.jpg?v=1742526428",
-      "image": "https://hktoys.vtech.com/cdn/shop/files/80-574200-1_1024x1024.jpg?v=1742526428"
-    },
-    {
-      "index": 41,
-      "title": "L’Oréal Paris Elseve Total Repair 5 — shampooing",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://i.letu.ru/common/img/pim/2025/01/EX_cdb00208-7396-426e-8d13-29f8d365127f.jpg",
-      "image": "https://i.letu.ru/common/img/pim/2025/01/EX_cdb00208-7396-426e-8d13-29f8d365127f.jpg"
+      "status": "network-error",
+      "error": "fetch failed",
+      "image": "https://www.vtechkids.com/assets/data/products/%7B177B35F1-9A21-8112-E063-0A7104678112%7D/images/80-574200-Main_thumb_detail_sm.jpg"
     },
     {
       "index": 46,
@@ -87,15 +33,6 @@
       "contentType": "text/html",
       "finalUrl": "https://www.jungle.deals/",
       "image": "https://jungledealsblog.com/jd-images/products/B007B9NXAC-1721798761_600.jpg"
-    },
-    {
-      "index": 50,
-      "title": "KONG Classic — jouet en caoutchouc pour chien",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/plain",
-      "finalUrl": "https://cdn11.bigcommerce.com/s-k3kxaf4rop/images/stencil/1280x1280/products/2003/17372/d6942459-9ca0-4890-a0e2-d3e723874e63_medium__82339.1772461258.jpg?c=1",
-      "image": "https://cdn11.bigcommerce.com/s-k3kxaf4rop/images/stencil/1280x1280/products/2003/17372/d6942459-9ca0-4890-a0e2-d3e723874e63_medium__82339.1772461258.jpg?c=1"
     },
     {
       "index": 56,
@@ -114,40 +51,6 @@
       "contentType": "text/html",
       "finalUrl": "https://www.asmodee.co.uk/cdn/shop/files/POK1010447101_3.jpg?v=1783338146&width=1214",
       "image": "https://www.asmodee.co.uk/cdn/shop/files/POK1010447101_3.jpg?v=1783338146&width=1214"
-    },
-    {
-      "index": 77,
-      "title": "Garmin vívoactive 5 — montre connectée",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://static.garmin.com/en/products/010-02862-10/v/cf-lg.jpg",
-      "image": "https://static.garmin.com/en/products/010-02862-10/v/cf-lg.jpg"
-    },
-    {
-      "index": 78,
-      "title": "Shokz OpenRun Pro 2 — casque à conduction osseuse",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://shokz.com/cdn/shop/files/OpenRun_Pro_2_Black_1.png?v=1723621952&width=1200",
-      "image": "https://shokz.com/cdn/shop/files/OpenRun_Pro_2_Black_1.png?v=1723621952&width=1200"
-    },
-    {
-      "index": 79,
-      "title": "TP-Link Tapo C210 — caméra intérieure 2K",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://static.tp-link.com/upload/image-line/Tapo_C210_01_large_20211014092111.jpg",
-      "image": "https://static.tp-link.com/upload/image-line/Tapo_C210_01_large_20211014092111.jpg"
-    },
-    {
-      "index": 80,
-      "title": "Bosch EasyDrill 18V-40 — perceuse-visseuse sans fil",
-      "status": "network-error",
-      "error": "fetch failed",
-      "image": "https://media.bosch-diy.com/ocsmedia/optimized/full/o390725v52_2024-03-28-10-14-10-206.jpg"
     },
     {
       "index": 84,
@@ -195,31 +98,6 @@
       "image": "https://www.playmobil.com/dw/image/v2/BBQV_PRD/on/demandware.static/-/Sites-playmobil-master-catalog/default/dw1c9e0d80/71845_product_detail.jpg?sw=1000"
     },
     {
-      "index": 98,
-      "title": "ELEGOO PLA 1,75 mm — filament blanc 1 kg",
-      "status": "network-error",
-      "error": "fetch failed",
-      "image": "https://ideacdn.net/idea/lt/04/myassets/products/238/elegoo-pla-filament-beyaz-1kg2.png?revision=1728477835"
-    },
-    {
-      "index": 115,
-      "title": "SONGMICS — arbre à chat avec griffoirs",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://www.songmics.com/cdn/shop/products/UPCT143W01.jpg",
-      "image": "https://www.songmics.com/cdn/shop/products/UPCT143W01.jpg"
-    },
-    {
-      "index": 117,
-      "title": "FURminator — outil de toilettage pour chat",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://www.furminator.net/content/dam/furminator/images/products/cat/undercoat-deshedding-tool-medium-large-cat-long-hair.png",
-      "image": "https://www.furminator.net/content/dam/furminator/images/products/cat/undercoat-deshedding-tool-medium-large-cat-long-hair.png"
-    },
-    {
       "index": 142,
       "title": "Baseus — support voiture magnétique pour smartphone",
       "status": "network-error",
@@ -243,18 +121,18 @@
       "contentType": "",
       "finalUrl": "https://www.bigw.com.au/medias/sys_master/images/images/hf2/h4f/151919608954910.jpg",
       "image": "https://www.bigw.com.au/medias/sys_master/images/images/hf2/h4f/151919608954910.jpg"
-    },
-    {
-      "index": 181,
-      "title": "LEGO Creator 3-en-1 — Le dinosaure féroce (31379)",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/plain",
-      "finalUrl": "https://lagranderecre-lagranderecre-fr-storage.omn.proximis.com/Imagestorage/imagesSynchro/5000/5000/6789e58703a63837125679560c922c0a598eb9cd_920754_1.jpg",
-      "image": "https://lagranderecre-lagranderecre-fr-storage.omn.proximis.com/Imagestorage/imagesSynchro/5000/5000/6789e58703a63837125679560c922c0a598eb9cd_920754_1.jpg"
     }
   ],
   "blocked": [
+    {
+      "index": 41,
+      "title": "L’Oréal Paris Elseve Total Repair 5 — shampooing",
+      "status": "blocked",
+      "httpStatus": 403,
+      "contentType": "text/html",
+      "finalUrl": "https://benu.rs/data/images/product-640x640-webp/6/4_38256.webp",
+      "image": "https://benu.rs/data/images/product-640x640-webp/6/4_38256.webp"
+    },
     {
       "index": 64,
       "title": "Speedbac — jeu de société",
@@ -272,6 +150,15 @@
       "contentType": "application/xml",
       "finalUrl": "https://www.sony.com/image/5d02da5df552836db894cead1ed8d6e8?fmt=pjpeg&wid=330&bgcolor=FFFFFF&bgc=FFFFFF",
       "image": "https://www.sony.com/image/5d02da5df552836db894cead1ed8d6e8?fmt=pjpeg&wid=330&bgcolor=FFFFFF&bgc=FFFFFF"
+    },
+    {
+      "index": 77,
+      "title": "Garmin vívoactive 5 — montre connectée",
+      "status": "blocked",
+      "httpStatus": 403,
+      "contentType": "text/html",
+      "finalUrl": "https://www.beattys.ie/cdn/shop/files/garmin-vivoactive-5-slate1-682026.webp?v=1730514399",
+      "image": "https://www.beattys.ie/cdn/shop/files/garmin-vivoactive-5-slate1-682026.webp?v=1730514399"
     },
     {
       "index": 81,
@@ -539,20 +426,20 @@
     {
       "index": 22,
       "title": "Philips Hue White — ampoule connectée E27",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://www.purelifestyle.be/media/producttemplate/philips-hue-white-lamp.1512363610.1512460802.jpg",
-      "image": "https://www.purelifestyle.be/media/producttemplate/philips-hue-white-lamp.1512363610.1512460802.jpg"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/webp",
+      "finalUrl": "https://www.assets.signify.com/is/image/Signify/8719514288232-929002469202-Hue_W-A60-E27-EUR-on-TRN",
+      "image": "https://www.assets.signify.com/is/image/Signify/8719514288232-929002469202-Hue_W-A60-E27-EUR-on-TRN"
     },
     {
       "index": 23,
       "title": "TP-Link Tapo C200 — caméra Wi-Fi",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://cdn.shopify.com/s/files/1/0673/2244/6134/files/c200dtc_1.jpg?v=1722266448",
-      "image": "https://cdn.shopify.com/s/files/1/0673/2244/6134/files/c200dtc_1.jpg?v=1722266448"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/png",
+      "finalUrl": "https://static.tp-link.com/Tapo-C200EU101908English01large_1625728548791X.png",
+      "image": "https://static.tp-link.com/Tapo-C200EU101908English01large_1625728548791X.png"
     },
     {
       "index": 24,
@@ -584,20 +471,20 @@
     {
       "index": 27,
       "title": "BRITA Marella — carafe filtrante",
-      "status": "http-error",
-      "httpStatus": 400,
-      "contentType": "application/json",
-      "finalUrl": "https://italiaonline.vtexassets.com/arquivos/ids/13066461/https---images.jpg?v=638773985090370000",
-      "image": "https://italiaonline.vtexassets.com/arquivos/ids/13066461/https---images.jpg?v=638773985090370000"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/webp",
+      "finalUrl": "https://media3.bsh-group.com/Product_Shots/MCSA02439943_00576666_marella_blanca021_def.webp",
+      "image": "https://media3.bsh-group.com/Product_Shots/MCSA02439943_00576666_marella_blanca021_def.webp"
     },
     {
       "index": 28,
       "title": "Stanley Quencher H2.0 — gobelet isotherme 1,18 L",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/plain",
-      "finalUrl": "https://polynesiamarket.net/cdn/shop/files/tumbler-stanley-quencher-118l-gardez-vos-boissons-fraiches-toute-la-journee-110463.jpg?v=1741547312",
-      "image": "https://polynesiamarket.net/cdn/shop/files/tumbler-stanley-quencher-118l-gardez-vos-boissons-fraiches-toute-la-journee-110463.jpg?v=1741547312"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/webp",
+      "finalUrl": "https://static.ftshp.digital/img/p/1/2/1/4/5/0/9/1214509-full_product.jpg",
+      "image": "https://static.ftshp.digital/img/p/1/2/1/4/5/0/9/1214509-full_product.jpg"
     },
     {
       "index": 29,
@@ -656,18 +543,18 @@
     {
       "index": 35,
       "title": "Crayola Creative Art Box — kit créatif 125 pièces",
-      "status": "network-error",
-      "error": "fetch failed",
-      "image": "https://cdn.crayolacolor.com/cdn/10191/2025/12/18/Crayola-Art-Set-for-Kids-125pcs-Art-Supplies-Kit-with-Giant-Coloring-Books-Washable-Paints-Markers-ampamp-Storage-Box-Holiday-ampamp-Christmas-Gift-fo-1143409-1042.jpg"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/jpeg",
+      "finalUrl": "https://www.crayola.com/images/default-source/product-images/art-kits-and-easels/04-1420-0-200_creative-art-box_f2.jpg?sfvrsn=a4d1fd2e_1",
+      "image": "https://www.crayola.com/images/default-source/product-images/art-kits-and-easels/04-1420-0-200_creative-art-box_f2.jpg?sfvrsn=a4d1fd2e_1"
     },
     {
       "index": 36,
       "title": "VTech Peek & Turn — livre interactif d’éveil",
-      "status": "not-image",
-      "httpStatus": 200,
-      "contentType": "text/html",
-      "finalUrl": "https://hktoys.vtech.com/cdn/shop/files/80-574200-1_1024x1024.jpg?v=1742526428",
-      "image": "https://hktoys.vtech.com/cdn/shop/files/80-574200-1_1024x1024.jpg?v=1742526428"
+      "status": "network-error",
+      "error": "fetch failed",
+      "image": "https://www.vtechkids.com/assets/data/products/%7B177B35F1-9A21-8112-E063-0A7104678112%7D/images/80-574200-Main_thumb_detail_sm.jpg"
     },
     {
       "index": 37,
@@ -708,11 +595,11 @@
     {
       "index": 41,
       "title": "L’Oréal Paris Elseve Total Repair 5 — shampooing",
-      "status": "http-error",
-      "httpStatus": 404,
+      "status": "blocked",
+      "httpStatus": 403,
       "contentType": "text/html",
-      "finalUrl": "https://i.letu.ru/common/img/pim/2025/01/EX_cdb00208-7396-426e-8d13-29f8d365127f.jpg",
-      "image": "https://i.letu.ru/common/img/pim/2025/01/EX_cdb00208-7396-426e-8d13-29f8d365127f.jpg"
+      "finalUrl": "https://benu.rs/data/images/product-640x640-webp/6/4_38256.webp",
+      "image": "https://benu.rs/data/images/product-640x640-webp/6/4_38256.webp"
     },
     {
       "index": 42,
@@ -789,11 +676,11 @@
     {
       "index": 50,
       "title": "KONG Classic — jouet en caoutchouc pour chien",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/plain",
-      "finalUrl": "https://cdn11.bigcommerce.com/s-k3kxaf4rop/images/stencil/1280x1280/products/2003/17372/d6942459-9ca0-4890-a0e2-d3e723874e63_medium__82339.1772461258.jpg?c=1",
-      "image": "https://cdn11.bigcommerce.com/s-k3kxaf4rop/images/stencil/1280x1280/products/2003/17372/d6942459-9ca0-4890-a0e2-d3e723874e63_medium__82339.1772461258.jpg?c=1"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/jpeg",
+      "finalUrl": "https://cdn11.bigcommerce.com/s-k3kxaf4rop/images/stencil/1280x1280/products/2003/20932/64f823df-65a6-4bd8-a484-31ef1345db3d_large__82133.1798366266.386.513.jpg?c=1",
+      "image": "https://cdn11.bigcommerce.com/s-k3kxaf4rop/images/stencil/1280x1280/products/2003/20932/64f823df-65a6-4bd8-a484-31ef1345db3d_large__82133.1798366266.386.513.jpg?c=1"
     },
     {
       "index": 51,
@@ -881,7 +768,7 @@
       "title": "Oral-B iO Series 5 — brosse à dents électrique",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/avif",
+      "contentType": "image/jpeg",
       "finalUrl": "https://i5.walmartimages.com/seo/Oral-B-iO-Series-5-Electric-Toothbrush-with-1-Brush-Head-Rechargeable-White-for-Adults-and-Children-3_df88d029-2ff1-4385-bd4b-feae400c02a1.f535ccce3f76aa3692ca95818d0f5ea1.jpeg",
       "image": "https://i5.walmartimages.com/seo/Oral-B-iO-Series-5-Electric-Toothbrush-with-1-Brush-Head-Rechargeable-White-for-Adults-and-Children-3_df88d029-2ff1-4385-bd4b-feae400c02a1.f535ccce3f76aa3692ca95818d0f5ea1.jpeg"
     },
@@ -1032,36 +919,38 @@
     {
       "index": 77,
       "title": "Garmin vívoactive 5 — montre connectée",
-      "status": "http-error",
-      "httpStatus": 404,
+      "status": "blocked",
+      "httpStatus": 403,
       "contentType": "text/html",
-      "finalUrl": "https://static.garmin.com/en/products/010-02862-10/v/cf-lg.jpg",
-      "image": "https://static.garmin.com/en/products/010-02862-10/v/cf-lg.jpg"
+      "finalUrl": "https://www.beattys.ie/cdn/shop/files/garmin-vivoactive-5-slate1-682026.webp?v=1730514399",
+      "image": "https://www.beattys.ie/cdn/shop/files/garmin-vivoactive-5-slate1-682026.webp?v=1730514399"
     },
     {
       "index": 78,
       "title": "Shokz OpenRun Pro 2 — casque à conduction osseuse",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://shokz.com/cdn/shop/files/OpenRun_Pro_2_Black_1.png?v=1723621952&width=1200",
-      "image": "https://shokz.com/cdn/shop/files/OpenRun_Pro_2_Black_1.png?v=1723621952&width=1200"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/avif",
+      "finalUrl": "https://enjoyyourbike.imgbolt.de/media/image/34/ec/e0/94235270_01.jpg",
+      "image": "https://enjoyyourbike.imgbolt.de/media/image/34/ec/e0/94235270_01.jpg"
     },
     {
       "index": 79,
       "title": "TP-Link Tapo C210 — caméra intérieure 2K",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://static.tp-link.com/upload/image-line/Tapo_C210_01_large_20211014092111.jpg",
-      "image": "https://static.tp-link.com/upload/image-line/Tapo_C210_01_large_20211014092111.jpg"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/jpeg",
+      "finalUrl": "https://static.tp-link.com/upload/image-line/01_normal_20230524004739b.jpg",
+      "image": "https://static.tp-link.com/upload/image-line/01_normal_20230524004739b.jpg"
     },
     {
       "index": 80,
       "title": "Bosch EasyDrill 18V-40 — perceuse-visseuse sans fil",
-      "status": "network-error",
-      "error": "fetch failed",
-      "image": "https://media.bosch-diy.com/ocsmedia/optimized/full/o390725v52_2024-03-28-10-14-10-206.jpg"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/webp",
+      "finalUrl": "https://www.bosch-diy.com/imagestorage/fr-fr/easydrill-18v-40-53207-hires-png-rgb-oneux-368938_w_1600_h_800.png?imgHeight=800&imgWidth=1600",
+      "image": "https://www.bosch-diy.com/imagestorage/fr-fr/easydrill-18v-40-53207-hires-png-rgb-oneux-368938_w_1600_h_800.png?imgHeight=800&imgWidth=1600"
     },
     {
       "index": 81,
@@ -1219,9 +1108,11 @@
     {
       "index": 98,
       "title": "ELEGOO PLA 1,75 mm — filament blanc 1 kg",
-      "status": "network-error",
-      "error": "fetch failed",
-      "image": "https://ideacdn.net/idea/lt/04/myassets/products/238/elegoo-pla-filament-beyaz-1kg2.png?revision=1728477835"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/avif",
+      "finalUrl": "https://fr.elegoo.com/cdn/shop/files/PLA-1KG-_-1.jpg?v=1768964647",
+      "image": "https://fr.elegoo.com/cdn/shop/files/PLA-1KG-_-1.jpg?v=1768964647"
     },
     {
       "index": 99,
@@ -1370,11 +1261,11 @@
     {
       "index": 115,
       "title": "SONGMICS — arbre à chat avec griffoirs",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://www.songmics.com/cdn/shop/products/UPCT143W01.jpg",
-      "image": "https://www.songmics.com/cdn/shop/products/UPCT143W01.jpg"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/avif",
+      "finalUrl": "https://www.songmics.com/cdn/shop/files/UPCT143W01-1.jpg?v=1781761960&width=1946",
+      "image": "https://www.songmics.com/cdn/shop/files/UPCT143W01-1.jpg?v=1781761960&width=1946"
     },
     {
       "index": 116,
@@ -1388,11 +1279,11 @@
     {
       "index": 117,
       "title": "FURminator — outil de toilettage pour chat",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://www.furminator.net/content/dam/furminator/images/products/cat/undercoat-deshedding-tool-medium-large-cat-long-hair.png",
-      "image": "https://www.furminator.net/content/dam/furminator/images/products/cat/undercoat-deshedding-tool-medium-large-cat-long-hair.png"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/png",
+      "finalUrl": "https://cobasi.vteximg.com.br/arquivos/ids/1050036/Furminator-Medio-e-Grande-para-Gatos-de-Pelo-Curto-Principal.png?v=638723716641500000",
+      "image": "https://cobasi.vteximg.com.br/arquivos/ids/1050036/Furminator-Medio-e-Grande-para-Gatos-de-Pelo-Curto-Principal.png?v=638723716641500000"
     },
     {
       "index": 118,
@@ -1622,7 +1513,7 @@
       "title": "Anker Soundcore Space One — casque Bluetooth",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/webp",
+      "contentType": "image/avif",
       "finalUrl": "https://cdn.shopify.com/s/files/1/0743/7769/1325/files/63fa1776-8ad3-4ad3-a54f-f4c3484cfbe7_A3035Z11_Rich_image_TD01_US_V1.png?v=1778665765&width=1600",
       "image": "https://cdn.shopify.com/s/files/1/0743/7769/1325/files/63fa1776-8ad3-4ad3-a54f-f4c3484cfbe7_A3035Z11_Rich_image_TD01_US_V1.png?v=1778665765&width=1600"
     },
@@ -1962,11 +1853,11 @@
     {
       "index": 181,
       "title": "LEGO Creator 3-en-1 — Le dinosaure féroce (31379)",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/plain",
-      "finalUrl": "https://lagranderecre-lagranderecre-fr-storage.omn.proximis.com/Imagestorage/imagesSynchro/5000/5000/6789e58703a63837125679560c922c0a598eb9cd_920754_1.jpg",
-      "image": "https://lagranderecre-lagranderecre-fr-storage.omn.proximis.com/Imagestorage/imagesSynchro/5000/5000/6789e58703a63837125679560c922c0a598eb9cd_920754_1.jpg"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/webp",
+      "finalUrl": "https://api.lego.me/medias/-original-31379-1.jpg-convert-360x240?context=bWFzdGVyfGF6dXJlaW1hZ2VzfDE0OTgxfGltYWdlL2pwZWd8YURFMkwyZ3dZaTh4TXpRMk9EYzBPREU0TlRZek1DOHZiM0pwWjJsdVlXd3ZNekV6TnpsZk1TNXFjR2RmWTI5dWRtVnlkQzB6TmpCNE1qUXd8MDQ1YzM2MmU4ZDJlMzliYzQwMjJmOGE0NzExYjI3NmQzN2MxODAwZDVmYjc0MjBjNTE2MmYwMmNhNWI5NzdiYg",
+      "image": "https://api.lego.me/medias/-original-31379-1.jpg-convert-360x240?context=bWFzdGVyfGF6dXJlaW1hZ2VzfDE0OTgxfGltYWdlL2pwZWd8YURFMkwyZ3dZaTh4TXpRMk9EYzBPREU0TlRZek1DOHZiM0pwWjJsdVlXd3ZNekV6TnpsZk1TNXFjR2RmWTI5dWRtVnlkQzB6TmpCNE1qUXd8MDQ1YzM2MmU4ZDJlMzliYzQwMjJmOGE0NzExYjI3NmQzN2MxODAwZDVmYjc0MjBjNTE2MmYwMmNhNWI5NzdiYg"
     },
     {
       "index": 182,
@@ -2000,7 +1891,7 @@
       "title": "LEGO Creator 3-en-1 — L’adorable hamster et la fleur (31376)",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/png",
+      "contentType": "image/webp",
       "finalUrl": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw8b9609ec/images/col/865/8654067-esquerdo.png?sh=2000&sw=2000",
       "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw8b9609ec/images/col/865/8654067-esquerdo.png?sh=2000&sw=2000"
     },
