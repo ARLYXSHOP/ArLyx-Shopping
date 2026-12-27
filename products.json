@@ -1276,8 +1276,8 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "imageStatus": "replacement_image_added",
-    "imageSource": "Revlon product image, model RVDR5222TE",
-    "image": "https://m.media-amazon.com/images/I/91PLHXmCZgL.jpg"
+    "imageSource": "Shop Apotheke product image, Revlon RVDR5222TE",
+    "image": "https://cdn.shop-apotheke.com/images/mp/prod/aad2a788d7184152ad07cfd646d5561c"
   },
   {
     "title": "Xiaomi Smart Band 10 — bracelet connecté",
@@ -1833,7 +1833,7 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "product_image_matched",
+    "imageStatus": "replacement_image_added",
     "title": "Fisher-Price Ma Loutre Câlins Bonne Nuit",
     "model": "Fisher-Price Ma Loutre Câlins Bonne Nuit",
     "category": "entertainment",
@@ -1841,8 +1841,8 @@
     "subcategoryLabel": "Jouets bébé",
     "department": "Bébé & jouets",
     "description": "Peluche musicale Fisher-Price Ma Loutre Câlins Bonne Nuit avec mouvements apaisants et sons. Vérifiez la version et l’âge recommandé.",
-    "image": "https://m.media-amazon.com/images/I/81Q8x3qPqUL._AC_SL1500_.jpg",
-    "imageSource": "https://shop.mattel.com/products/fisher-price-soothing-motions-otter",
+    "image": "https://static.alipson.fr/m162/p381162/p2_FULL.jpg",
+    "imageSource": "Fisher-Price Ma Loutre Câlins Bonne Nuit product image",
     "amazonUrl": "https://www.amazon.fr/s?k=Fisher+Price+Ma+Loutre+Calins+Bonne+Nuit&tag=noahstudio-21"
   },
   {
@@ -3924,9 +3924,9 @@
     "subcategory": "dolls-figures",
     "subcategoryLabel": "Poupées & figurines",
     "description": "Poupée Rumi HUNTR/X inspirée de KPop Demon Hunters, avec tenue de scène et accessoire. Vérifiez la référence, la langue de l’emballage et la disponibilité sur Amazon.fr.",
-    "image": "https://www.bigw.com.au/medias/sys_master/images/images/hf2/h4f/151919608954910.jpg",
-    "imageSource": "BIG W — visuel exact de la poupée Mattel Rumi HUNTR/X",
-    "imageStatus": "exact_model_image_found",
+    "image": "https://shop.mattel.com/cdn/shop/files/9d1b0e30eff8746f09d3c47fd1ceb10174afbb86_a21e4833-56af-44cf-97fc-8d22f53b6958.jpg?v=1782942454",
+    "imageSource": "Mattel official Rumi HUNTR/X doll product image",
+    "imageStatus": "replacement_image_added",
     "model": "Rumi HUNTR/X",
     "specifications": [
       [
