@@ -1307,13 +1307,14 @@
     "subcategory": "reading",
     "subcategoryLabel": "Livres & liseuses",
     "department": "Divertissement",
-    "price": null,
+    "price": 174.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "VraisDeals, offre Amazon.fr vérifiée le 27/12/2026",
     "imageStatus": "product_image_matched",
     "imageSource": "https://www.bigw.com.au/product/kindle-paperwhite-2024-16gb-black/p/6023679",
-    "image": "https://www.bigw.com.au/medias/sys_master/images/images/h54/h94/85360867672094.jpg"
+    "image": "https://www.bigw.com.au/medias/sys_master/images/images/h54/h94/85360867672094.jpg",
+    "priceSourceUrl": "https://vraisdeals.fr/d/kindle-paperwhite-nouvelle-xse2yd81g"
   },
   {
     "title": "Ravensburger Premium — puzzle paysage lavande 1000 pièces",
@@ -1610,10 +1611,10 @@
   {
     "addedAt": "2026-12-27",
     "badge": "TENDANCE FRANCE",
-    "price": null,
+    "price": 14.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et disponibilité non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "idealo, offre Amazon.fr relevée le 27/12/2026",
     "imageStatus": "product_image_matched",
     "title": "TP-Link Tapo P110 — prise connectée Wi-Fi",
     "category": "technology",
@@ -1624,7 +1625,8 @@
     "model": "Tapo P110",
     "subcategory": "smart-home",
     "subcategoryLabel": "Maison connectée",
-    "department": "Technology"
+    "department": "Technology",
+    "priceSourceUrl": "https://www.idealo.fr/prix/213764236/tapo-tapo-p110-prise-connectee-wi-fi-16a-avec-suivi-de-consommation-tapo-p110.html"
   },
   {
     "addedAt": "2026-12-27",
@@ -1688,10 +1690,10 @@
   {
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "price": null,
+    "price": 149,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "VraisDeals, offre Amazon.fr vérifiée le 27/12/2026",
     "imageStatus": "product_image_matched",
     "title": "Shokz OpenRun Pro 2 — casque à conduction osseuse",
     "model": "Shokz OpenRun Pro 2",
@@ -1702,7 +1704,8 @@
     "description": "Casque Shokz OpenRun Pro 2 à oreilles libres pour l’entraînement et la course. Vérifiez la taille, la couleur et la version sur Amazon.fr.",
     "image": "https://shokz.com/cdn/shop/files/OpenRun_Pro_2_Black_1.png?v=1723621952&width=1200",
     "imageSource": "https://shokz.com/products/openrun-pro2",
-    "amazonUrl": "https://www.amazon.fr/s?k=Shokz+OpenRun+Pro+2&tag=noahstudio-21"
+    "amazonUrl": "https://www.amazon.fr/s?k=Shokz+OpenRun+Pro+2&tag=noahstudio-21",
+    "priceSourceUrl": "https://vraisdeals.fr/d/shokz-openrun-pro-2-casque-x114nxv8s"
   },
   {
     "addedAt": "2026-12-27",
@@ -1803,10 +1806,10 @@
   {
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "price": null,
+    "price": 28.2,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "VraisDeals, offre Amazon.fr vérifiée le 27/12/2026",
     "imageStatus": "product_image_matched",
     "title": "Oral-B Vitality Pro — brosse à dents électrique",
     "model": "Oral-B Vitality Pro",
@@ -1817,7 +1820,8 @@
     "description": "Brosse à dents électrique Oral-B Vitality Pro avec plusieurs modes de brossage selon le coffret. Vérifiez les brossettes incluses et la couleur.",
     "image": "https://oralb.com/en-us/sites/default/files/2022-08/vitality-pro-black.png",
     "imageSource": "https://oralb.com/en-us/products/electric-toothbrushes/vitality-pro/",
-    "amazonUrl": "https://www.amazon.fr/s?k=Oral-B+Vitality+Pro&tag=noahstudio-21"
+    "amazonUrl": "https://www.amazon.fr/s?k=Oral-B+Vitality+Pro&tag=noahstudio-21",
+    "priceSourceUrl": "https://vraisdeals.fr/d/xiemwsw5v"
   },
   {
     "addedAt": "2026-12-27",
