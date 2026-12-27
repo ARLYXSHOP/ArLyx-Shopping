@@ -94,4 +94,31 @@ button:hover{filter:brightness(.97);transform:translateY(-1px)}
 (()=>{const button=document.getElementById("forgotPasswordBtn");const form=document.getElementById("forgotPasswordForm");const email=document.getElementById("email");const recovery=document.getElementById("recoveryEmail");if(button&&form){button.addEventListener("click",()=>{const willOpen=form.classList.contains("hidden");form.classList.toggle("hidden");if(willOpen&&email&&recovery)recovery.value=email.value.trim();});}})();
 </script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="./reviews-config.js"></script><script src="./creator.js"></script>
-</body></html>
+
+<script>
+(()=> {
+ const form=document.getElementById("productForm");
+ if(!form)return;
+ const status=document.getElementById("productStatus");
+ const preview=document.createElement("section");
+ preview.className="note";
+ preview.style.cssText="background:#f8faff;border:1px solid #dfe8fb;margin-top:18px";
+ preview.innerHTML='<strong style="display:block;margin-bottom:8px">Aperçu de ta fiche</strong><div style="display:flex;gap:14px;align-items:flex-start"><img id="liveProductIcon" alt="" style="width:68px;height:68px;object-fit:cover;border-radius:12px;background:#e8edf6;display:none"><div style="min-width:0"><div id="liveProductTitle" style="font-size:17px;font-weight:850;color:#17243b">Nom du produit</div><div id="liveProductCategory" class="muted">Catégorie</div><div id="liveProductPrice" style="font-weight:850;margin-top:5px">0.00 USD</div></div></div><p id="liveProductDescription" class="muted" style="margin:10px 0 0">La description apparaîtra ici.</p><div id="livePreviewImages" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"></div>';
+ form.after(preview);
+ const val=id=>document.getElementById(id)?.value?.trim()||"";
+ const refresh=()=>{
+  document.getElementById("liveProductTitle").textContent=val("title")||"Nom du produit";
+  document.getElementById("liveProductCategory").textContent=val("category")||"Catégorie";
+  const price=val("price");document.getElementById("liveProductPrice").textContent=(price?Number(price).toFixed(2):"0.00")+" USD";
+  document.getElementById("liveProductDescription").textContent=val("description")||"La description apparaîtra ici.";
+ };
+ ["title","category","price","description"].forEach(id=>document.getElementById(id)?.addEventListener("input",refresh));
+ const icon=document.getElementById("icon"),iconImg=document.getElementById("liveProductIcon");
+ icon?.addEventListener("change",()=>{if(iconImg.dataset.url)URL.revokeObjectURL(iconImg.dataset.url);const file=icon.files[0];if(!file){iconImg.style.display="none";return}iconImg.dataset.url=URL.createObjectURL(file);iconImg.src=iconImg.dataset.url;iconImg.style.display="block"});
+ const images=document.getElementById("previews"),gallery=document.getElementById("livePreviewImages");
+ images?.addEventListener("change",()=>{gallery.replaceChildren();[...images.files].slice(0,3).forEach(file=>{const img=document.createElement("img");img.alt="Aperçu";img.src=URL.createObjectURL(file);img.style.cssText="width:72px;height:58px;object-fit:cover;border-radius:8px;border:1px solid #dce4f1";gallery.append(img)})});
+ const zip=document.getElementById("zip"),zipHint=zip?.parentElement?.querySelector(".filehint");
+ zip?.addEventListener("change",()=>{const file=zip.files[0];if(zipHint)zipHint.textContent=file?file.name+" · "+(file.size/1048576).toFixed(2)+" Mo · Stockage privé":"Le fichier sera stocké dans marketplace-private."});
+ refresh();
+})();
+</script>\n</body></html>
