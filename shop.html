@@ -484,14 +484,23 @@ header nav,header .header-actions{display:none!important}
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
-  "@type":"OnlineStore",
-  "name":"ARLYX SHOPPING",
-  "url":"https://arlyxshop.github.io/ArLyx-Shopping/",
-  "image":"https://arlyxshop.github.io/ArLyx-Shopping/assets/log.png",
-  "description":"Catalogue français de produits utiles en technologie, maison et loisirs. Découvrez des idées d’achat et consultez les informations chez les marchands.",
-  "inLanguage":"fr-FR",
-  "currenciesAccepted":"EUR",
-  "areaServed":{"@type":"Country","name":"France"}
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://arlyxshop.github.io/ArLyx-Shopping/#website",
+      "name":"ARLYX SHOPPING",
+      "url":"https://arlyxshop.github.io/ArLyx-Shopping/",
+      "inLanguage":"fr-FR",
+      "description":"Sélection et découverte de produits utiles en technologie, maison et loisirs."
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://arlyxshop.github.io/ArLyx-Shopping/#organization",
+      "name":"ARLYX SHOPPING",
+      "url":"https://arlyxshop.github.io/ArLyx-Shopping/",
+      "logo":"https://arlyxshop.github.io/ArLyx-Shopping/assets/log.png"
+    }
+  ]
 }
 </script>
 </head>
