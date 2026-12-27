@@ -574,13 +574,14 @@
     "subcategory": "smart-home",
     "subcategoryLabel": "Maison connectée",
     "department": "Technologie",
-    "price": null,
+    "price": 23.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Prix actuel Boulanger France pour Fire TV Stick HD 2026, vérifié le 27/12/2026",
     "imageStatus": "product_image_matched",
     "imageSource": "https://developer.amazon.com/docs/fire-tv/device-specifications-fire-tv-streaming-media-player?v=ftvstickhd_2026",
-    "image": "https://deals.smartcanucks.ca/images/offers/814004/amazon-fire-tv-stick-hd-newest-model-free-live-tv-alexa-voice-remote-powered-by-the-tv-effortless-setup-1-max.jpg"
+    "image": "https://deals.smartcanucks.ca/images/offers/814004/amazon-fire-tv-stick-hd-newest-model-free-live-tv-alexa-voice-remote-powered-by-the-tv-effortless-setup-1-max.jpg",
+    "priceSourceUrl": "https://www.boulanger.com/ref/000000000001241625"
   },
   {
     "title": "Philips Hue White — ampoule connectée E27",
@@ -612,13 +613,14 @@
     "subcategory": "smart-home",
     "subcategoryLabel": "Maison connectée",
     "department": "Technologie",
-    "price": null,
+    "price": 22.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Prix actuel boutique officielle Tapo France pour Tapo C200, vérifié le 27/12/2026",
     "imageStatus": "product_image_matched",
     "imageSource": "https://de.store.tapo.com/products/tapo-c200-1080p-360",
-    "image": "https://cdn.shopify.com/s/files/1/0673/2244/6134/files/c200dtc_1.jpg?v=1722266448"
+    "image": "https://cdn.shopify.com/s/files/1/0673/2244/6134/files/c200dtc_1.jpg?v=1722266448",
+    "priceSourceUrl": "https://fr.store.tapo.com/products/tapo-c200"
   },
   {
     "title": "Ninja Creami",
@@ -650,13 +652,14 @@
     "subcategory": "kitchen",
     "subcategoryLabel": "Cuisine",
     "department": "Maison & quotidien",
-    "price": null,
+    "price": 80.02,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Prix Amazon.fr relevé le 27/12/2026 pour la référence EZ245B20",
     "imageStatus": "product_image_matched",
     "imageSource": "https://www.bol.com/nl/nl/p/moulinex-airfryer-easy-fry-max-5l-ez245b20/9300000181932140/",
-    "image": "https://media.s-bol.com/Pk7rmE84JzLW/lYNgAxl/550x673.jpg"
+    "image": "https://media.s-bol.com/Pk7rmE84JzLW/lYNgAxl/550x673.jpg",
+    "priceSourceUrl": "https://www.comparr.fr/products/friteuse-sans-huile-moulinex-easy-fry-max-5l-ez245b20"
   },
   {
     "title": "De’Longhi Dedica EC685 — machine espresso",
@@ -669,13 +672,14 @@
     "subcategory": "kitchen",
     "subcategoryLabel": "Cuisine",
     "department": "Maison & quotidien",
-    "price": null,
+    "price": 129.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Prix Amazon.fr relevé le 27/12/2026 pour Dedica Style EC685.M",
     "imageStatus": "product_image_matched",
     "imageSource": "https://ayoubcomputers.com/de-longhi-dedica-pump-espresso-manual-coffee-machine-silver-ec685/",
-    "image": "https://cdn11.bigcommerce.com/s-sp9oc95xrw/products/41968/images/109249/dl1-1__91105.1753079026.386.513.png?c=2"
+    "image": "https://cdn11.bigcommerce.com/s-sp9oc95xrw/products/41968/images/109249/dl1-1__91105.1753079026.386.513.png?c=2",
+    "priceSourceUrl": "https://www.leguide.com/recherche?mots=delonghi+dedica+style"
   },
   {
     "title": "BRITA Marella — carafe filtrante",
@@ -764,13 +768,14 @@
     "subcategory": "toys",
     "subcategoryLabel": "Jeux & construction",
     "department": "Divertissement",
-    "price": null,
+    "price": 29.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Prix officiel LEGO France, vérifié le 27/12/2026",
     "imageStatus": "verified_match",
     "imageSource": "https://www.lego.com/en-gb/product/lucky-bamboo-10344",
-    "image": "https://vedes-15178.kxcdn.com/media/getproductmainimage/zoom/38542079/38542079_5702017814650_H_10344_boxprod.jpg"
+    "image": "https://vedes-15178.kxcdn.com/media/getproductmainimage/zoom/38542079/38542079_5702017814650_H_10344_boxprod.jpg",
+    "priceSourceUrl": "https://www.lego.com/fr-fr/product/lucky-bamboo-10344"
   },
   {
     "title": "LEGO Speed Champions Mercedes F1 77244",
