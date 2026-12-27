@@ -609,13 +609,14 @@
     "subcategory": "lighting",
     "subcategoryLabel": "Éclairage",
     "department": "Maison & quotidien",
-    "price": null,
+    "price": 16.23,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Prix public affiché sur la boutique officielle Philips Hue France le 27/12/2026 pour l’EAN 8719514288232. Prix Amazon.fr non confirmé; le montant Amazon peut différer.",
     "imageStatus": "product_image_matched",
     "imageSource": "https://www.philips-hue.com/en-gb/p/hue-white-1-pack-e27/8719514288232A",
-    "image": "https://www.purelifestyle.be/media/producttemplate/philips-hue-white-lamp.1512363610.1512460802.jpg"
+    "image": "https://www.purelifestyle.be/media/producttemplate/philips-hue-white-lamp.1512363610.1512460802.jpg",
+    "priceSourceUrl": "https://www.philips-hue.com/fr-fr/p/hue-white-pack-de-1-e27/8719514288232"
   },
   {
     "title": "TP-Link Tapo C200 — caméra Wi-Fi",
