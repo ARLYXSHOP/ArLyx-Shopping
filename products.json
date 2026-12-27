@@ -405,8 +405,9 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "matching_product_image_verified",
+    "imageSource": "Macnificent product listing — AirPods 4",
+    "image": "https://www.macnificent.co.za/cdn/shop/files/Apple_AirPods_4_1_f0741b21-a148-452d-a13b-8a591c887ead_1200x1200.jpg?v=1729240044"
   },
   {
     "title": "JBL Go 5",
@@ -423,8 +424,9 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "matching_product_image_verified",
+    "imageSource": "World Wide Stereo product listing — JBL Go 5",
+    "image": "https://www.worldwidestereo.com/cdn/shop/files/JBL-Go-5-Waterproof-Portable-Bluetooth-Speaker-Teal-Blue-Image-01.jpg?v=1777176232"
   },
   {
     "title": "Soundcore Q20i",
@@ -460,8 +462,9 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "matching_product_image_verified",
+    "imageSource": "NFM product listing — INIU 20000mAh",
+    "image": "https://www.nfm.com/on/demandware.static/-/Sites-nfm-master-catalog/default/dw8f085593/images/068/70/68702133-1.jpg"
   },
   {
     "title": "Samsung Galaxy SmartTag2",
@@ -478,8 +481,9 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "matching_product_image_verified",
+    "imageSource": "Samsung official shop — Galaxy SmartTag2",
+    "image": "https://shop.samsung.com/ie/images/products/29410/29629/2000x2000/EI-T5600BWEGEU.png"
   },
   {
     "title": "SanDisk Ultra microSD 256 Go",
@@ -496,8 +500,9 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "matching_product_image_verified",
+    "imageSource": "SanDisk product image syndication",
+    "image": "https://cdn.cs.1worldsync.com/syndication/feeds/sandisk/inline-content/99/B222EA70775988964E69DC5B20D6BA360681B801_SANDISKULTRALITEUHSIMICROSD256GB_gallery.png"
   },
   {
     "title": "Samsung T7 SSD externe 1 To",
@@ -514,8 +519,9 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "matching_product_image_verified",
+    "imageSource": "Hepsiburada product listing — Samsung T7 1TB",
+    "image": "https://productimages.hepsiburada.net/s/51/1500/11073771733042.jpg"
   },
   {
     "title": "Logitech MX Master 3S",
@@ -532,8 +538,9 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "matching_product_image_verified",
+    "imageSource": "DD Tech product listing — Logitech MX Master 3S",
+    "image": "https://ddtech.mx/assets/uploads/b3f4b2749f69c870e1957d4577a97bdd.jpg"
   },
   {
     "title": "Logitech K380 clavier Bluetooth",
@@ -550,8 +557,9 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "matching_product_image_verified",
+    "imageSource": "Assistive product listing — Logitech K380",
+    "image": "https://assistive.co.nz/wp-content/uploads/2021/08/k380-black.jpg"
   },
   {
     "title": "Amazon Fire TV Stick HD",
