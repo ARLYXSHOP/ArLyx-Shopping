@@ -34,7 +34,7 @@
    if(note===null)return;
    if(!confirm("Confirmer : "+labels[status]+" ce produit ?"))return;
    b.disabled=true;msg("status","Mise à jour du produit…");
-   const {data,error}=await db.from("marketplace_products").update({moderation_status:status,moderation_note:note,moderation_reviewed_at:new Date().toISOString(),moderation_reviewed_by:sessionUser.id}).eq("id",p.id).select("id").maybeSingle();
+   const {data,error}=await db.rpc("admin_moderate_marketplace_product",{p_product_id:p.id,p_status:status,p_note:note});
    b.disabled=false;
    if(error||!data){msg("status",err(error)||"Action non autorisée.",true);return}
    await loadProducts();msg("status","Produit mis à jour.");
