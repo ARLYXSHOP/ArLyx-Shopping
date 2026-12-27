@@ -827,13 +827,14 @@
     "subcategory": "board-games",
     "subcategoryLabel": "Jeux de société",
     "department": "Divertissement",
-    "price": null,
+    "price": 6.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "VraisDeals — Mattel Games UNO jeu de cartes classique, 7 ans et plus, 2 à 10 joueurs; offre Amazon.fr vérifiée le 27/12/2026 à 08:34.",
     "imageStatus": "product_image_matched",
     "imageSource": "https://shop.mattel.com/products/uno-gdj85",
-    "image": "https://shop.mattel.com.au/cdn/shop/files/w2087.png?v=1688900884&width=1445"
+    "image": "https://shop.mattel.com.au/cdn/shop/files/w2087.png?v=1688900884&width=1445",
+    "priceSourceUrl": "https://vraisdeals.fr/d/mattel-games-uno-jeu-de-cartes-x7ankl486"
   },
   {
     "title": "Flip 7 — jeu de cartes",
