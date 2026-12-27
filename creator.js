@@ -25,7 +25,7 @@
    $("productSection").classList.toggle("hidden",profile.seller_status!=="approved");
  }
  async function loadProducts(){
-   const {data,error}=await db.from("marketplace_products").select("id,title,category,subtitle,price_usd,description,features,demo_url,icon_path,preview_paths,zip_path,assets_inventory,license_type,third_party_resources,moderation_status,moderation_note,creator_visible,withdrawn_at,archive_check_status,created_at").eq("creator_id",user.id).order("created_at",{ascending:false}).limit(100);
+   const {data,error}=await db.from("marketplace_products").select("id,title,category,subtitle,price_usd,description,features,demo_url,icon_path,preview_paths,zip_path,assets_inventory,license_type,third_party_resources,moderation_status,moderation_note,moderation_reviewed_at,creator_visible,withdrawn_at,archive_check_status,created_at").eq("creator_id",user.id).order("created_at",{ascending:false}).limit(100);
    if(error)throw error;
    const perfIds=["perfProducts","perfPublished","perfPending","perfSales","perfRevenue"];
    try{
@@ -44,6 +44,25 @@
    }catch(statsError){
      perfIds.forEach(id=>$(id).textContent=id==="perfProducts"?String(data?.length||0):"—");
      $("performanceNote").textContent="Les statistiques de ventes sont indisponibles pour le moment. Les données non accessibles ne sont pas estimées.";
+   }
+   const notificationRoot=$("creatorModerationNotifications");
+   if(notificationRoot){
+     notificationRoot.replaceChildren();
+     const decisions=(data||[]).filter(p=>["approved","rejected","changes_requested"].includes(p.moderation_status)&&p.moderation_reviewed_at)
+       .sort((a,b)=>new Date(b.moderation_reviewed_at)-new Date(a.moderation_reviewed_at)).slice(0,20);
+     if(!decisions.length){
+       const empty=document.createElement("p");empty.className="muted";empty.textContent="Aucune décision de modération à afficher pour le moment.";notificationRoot.append(empty);
+     }else decisions.forEach(p=>{
+       const item=document.createElement("article");item.className="note";item.style.cssText="margin:10px 0;padding:12px";
+       const title=document.createElement("strong");
+       const labels={approved:"Produit approuvé",rejected:"Produit refusé",changes_requested:"Modifications demandées"};
+       title.textContent=labels[p.moderation_status]+" : "+p.title;
+       const date=document.createElement("div");date.className="muted";
+       const stamp=new Date(p.moderation_reviewed_at);date.textContent=Number.isNaN(stamp.getTime())?"Date indisponible":stamp.toLocaleString("fr-FR",{dateStyle:"medium",timeStyle:"short"});
+       item.append(title,date);
+       if(p.moderation_note){const note=document.createElement("p");note.style.margin="8px 0 0";note.textContent=p.moderation_note;item.append(note);}
+       notificationRoot.append(item);
+     });
    }
    const root=$("myProducts");root.replaceChildren();
    if(!data?.length){root.textContent="Aucun produit soumis pour le moment.";return}
