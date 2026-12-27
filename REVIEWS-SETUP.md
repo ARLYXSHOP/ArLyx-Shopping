@@ -51,3 +51,13 @@ The moderation interface is available at `/admin-reviews.html`. It uses Supabase
 Only users whose Auth UUID is explicitly present in `review_admins` can access moderation data or perform moderation actions. The table has RLS enabled; authenticated users can only read their own allowlist row. Never expose a service-role key in the browser.
 
 If the SQL statement inserts zero rows, verify that the Auth account exists and that its email matches exactly. To revoke administrator access, delete that user's row from `public.review_admins`.
+
+## Central administrator dashboard
+
+The general administration page is available at `/admin.html`. It uses the existing `marketplace_admins` allowlist (the same authorization function used by marketplace product moderation), not a URL or browser flag.
+
+1. Run the complete `supabase/admin-dashboard.sql` file in the Supabase SQL Editor.
+2. Sign in with the Auth account whose UUID is already registered in `public.marketplace_admins`.
+3. Open `https://arlyxshop.github.io/ArLyx-Shopping/admin.html`.
+
+The dashboard currently supports product moderation (approve, reject, request changes), a read-only overview of buyer/creator profiles, and a read-only view of recorded orders and order items. It does not mark payments as paid, trigger refunds, or change customer authentication accounts. Those actions require verified payment-provider/server-side workflows and are intentionally not simulated in the browser.
