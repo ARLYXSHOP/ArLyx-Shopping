@@ -792,13 +792,14 @@
     "subcategory": "toys",
     "subcategoryLabel": "Jeux & construction",
     "department": "Divertissement",
-    "price": null,
+    "price": 16.09,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "VraisDeals Amazon.fr LEGO best sellers, offer checked 26/12/2026 17:26; price may change",
     "imageStatus": "official_lego_product_image",
     "imageSource": "LEGO licensed official UAE store product page",
-    "image": "https://api.lego.me/medias/-original-77244-1.jpg-convert-360x240?context=bWFzdGVyfGF6dXJlaW1hZ2VzfDE1MzA5fGltYWdlL2pwZWd8YURVekwyZ3pNQzh4TWpVek9UQXdPVGc1TWpNNE1pOHZiM0pwWjJsdVlXd3ZOemN5TkRSZk1TNXFjR2RmWTI5dWRtVnlkQzB6TmpCNE1qUXd8MGU0MWE1NzYyMjIxNDM4ZTQzNjcyZmY3NmViNmIwYzhmYTZkMDQ1N2Q0YzgwMDMxZDFkZjE1ZDAwNzI5NzU2ZA"
+    "image": "https://api.lego.me/medias/-original-77244-1.jpg-convert-360x240?context=bWFzdGVyfGF6dXJlaW1hZ2VzfDE1MzA5fGltYWdlL2pwZWd8YURVekwyZ3pNQzh4TWpVek9UQXdPVGc1TWpNNE1pOHZiM0pwWjJsdVlXd3ZOemN5TkRSZk1TNXFjR2RmWTI5dWRtVnlkQzB6TmpCNE1qUXd8MGU0MWE1NzYyMjIxNDM4ZTQzNjcyZmY3NmViNmIwYzhmYTZkMDQ1N2Q0YzgwMDMxZDFkZjE1ZDAwNzI5NzU2ZA",
+    "priceSourceUrl": "https://vraisdeals.fr/d/lego-speed-champions-voiture-f1-x6h5i1x7i"
   },
   {
     "title": "UNO Mattel — jeu de cartes classique",
