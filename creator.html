@@ -40,7 +40,18 @@
 <div class="grid"><div class="field"><label for="icon">Icône du produit (PNG, JPEG ou WebP, max. 5 Mo)</label><input id="icon" type="file" accept="image/png,image/jpeg,image/webp" required></div><div class="field"><label for="previews">Images de présentation (1 à 3 images)</label><input id="previews" type="file" accept="image/png,image/jpeg,image/webp" multiple required><div class="filehint">Chaque image : 5 Mo maximum.</div></div></div>
 <button class="primary" id="submitProduct">Envoyer en modération</button>
 </form><div id="productStatus" class="status" role="status"></div></section>
-<section class="card"><h2>Mes produits</h2><div id="myProducts" class="muted">Chargement…</div></section>
+
+<section class="card" id="creatorFinanceSection"><h2>Mes finances</h2>
+<p class="muted">Répartition prévue : ARLYX conserve la commission de la plateforme et le créateur reçoit le solde de chaque vente confirmée.</p>
+<div class="grid">
+ <div class="note"><strong>Commission ARLYX</strong><div id="creatorCommission" style="font-size:24px;font-weight:900">—</div></div>
+ <div class="note"><strong>Part créateur prévue</strong><div id="creatorShare" style="font-size:24px;font-weight:900">—</div></div>
+</div>
+<div class="note">Les paiements ne sont pas encore activés. Ces pourcentages décrivent la règle prévue, pas un revenu disponible. Aucun solde ni retrait n'est calculé tant que les paiements sécurisés ne sont pas opérationnels.</div>
+<h3>Mouvements financiers</h3><div id="creatorFinanceHistory" class="muted">Chargement…</div>
+<h3 style="margin-top:20px">Historique des retraits</h3><div id="creatorWithdrawals" class="muted">Chargement…</div>
+</section>
+\n<section class="card"><h2>Mes produits</h2><div id="myProducts" class="muted">Chargement…</div></section>
 </section>
 </main>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="./reviews-config.js"></script><script src="./creator.js"></script>
