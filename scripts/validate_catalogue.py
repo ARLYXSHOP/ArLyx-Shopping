@@ -64,7 +64,7 @@ for index, product in enumerate(products, start=1):
     amazon_url_value = product.get("amazonUrl", "")
     amazon_url = urlparse(amazon_url_value)
     host = amazon_url.hostname or ""
-    if amazon_url.scheme != "https" or not re.fullmatch(r"(?:www\\.)?amazon\\.[a-z.]{2,}", host):
+    if amazon_url.scheme != "https" or not re.fullmatch(r"(?:www\.)?amazon\.[a-z.]{2,}", host):
         report("ERROR", index, "amazonUrl must point to an Amazon marketplace HTTPS domain")
     else:
         path_match = re.search(r"/(?:dp|gp/product|gp/aw/d)/([A-Z0-9]{10})(?:/|$)", amazon_url.path, re.I)
@@ -84,7 +84,7 @@ for index, product in enumerate(products, start=1):
 
     model = product.get("model")
     if model:
-        normalized_model = re.sub(r"\\s+", " ", model.strip().lower())
+        normalized_model = re.sub(r"\s+", " ", model.strip().lower())
         if normalized_model in seen_models:
             report("WARNING", index, f"model '{model}' is duplicated")
         seen_models.add(normalized_model)
