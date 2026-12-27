@@ -74,7 +74,7 @@ create index if not exists product_review_reports_review_created_idx
   on public.product_review_reports (review_id, created_at desc);
 
 alter table public.product_review_reports enable row level security;
-revoke all on public.product_review_reports from anon, public;
+revoke all on public.product_review_reports from anon, authenticated, public;
 
 drop policy if exists "Visitors can report product reviews" on public.product_review_reports;
 create policy "Visitors can report product reviews"
