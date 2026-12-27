@@ -574,7 +574,7 @@
     "title": "Logitech MX Master 3S",
     "category": "technology",
     "description": "Souris sans fil Logitech MX Master 3S pour la productivité. Vérifiez la couleur et la compatibilité sur Amazon.fr.",
-    "amazonUrl": "https://www.amazon.fr/s?k=Logitech%2BMX%2BMaster%2B3S&tag=noahstudio-21",
+    "amazonUrl": "https://www.amazon.fr/dp/B09HM94VDS?tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "model": "Logitech MX Master 3S",
@@ -589,7 +589,10 @@
     "imageSource": "DD Tech product listing — Logitech MX Master 3S",
     "image": "./assets/product-images/019-logitech-mx-master-3s.jpg",
     "priceSourceUrl": "https://www.idealo.fr/prix/201968115/logitech-mx-master-3s-graphite.html",
-    "imageCachedAt": "2026-12-27T18:57:34.958Z"
+    "imageCachedAt": "2026-12-27T18:57:34.958Z",
+    "asin": "B09HM94VDS",
+    "amazonLinkStatus": "direct_asin_verified",
+    "amazonAsinSource": "Verified by matching exact manufacturer model and product description."
   },
   {
     "title": "Logitech K380 clavier Bluetooth",
@@ -678,7 +681,7 @@
     "title": "Ninja Creami",
     "category": "home-living",
     "description": "Machine Ninja CREAMi pour préparer des desserts glacés selon les recettes compatibles. Vérifiez la référence et les accessoires sur Amazon.fr.",
-    "amazonUrl": "https://www.amazon.fr/s?k=Ninja%2BCreami&tag=noahstudio-21",
+    "amazonUrl": "https://www.amazon.fr/dp/B0G26N7D9N?tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "model": "Ninja Creami",
@@ -693,7 +696,10 @@
     "imageSource": "https://www.sharkninja.fr/machine-a-glace-ninja-creami-7-en-1---gris/NC302EU.html",
     "image": "./assets/product-images/024-ninja-creami.avif",
     "priceSourceUrl": "https://www.lesnumeriques.com/machine-a-glace/la-machine-a-glace-ninja-creami-nc302eu-est-a-138-90-23-n269108.html",
-    "imageCachedAt": "2026-12-27T18:57:35.227Z"
+    "imageCachedAt": "2026-12-27T18:57:35.227Z",
+    "asin": "B0G26N7D9N",
+    "amazonLinkStatus": "direct_asin_verified",
+    "amazonAsinSource": "Verified by matching exact manufacturer model and product description."
   },
   {
     "title": "Moulinex Easy Fry Max 5 L",
