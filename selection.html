@@ -47,4 +47,7 @@ fetch('./products.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('catal
  });
 }).catch(()=>{grid.innerHTML='<p class="empty">La sélection est momentanément indisponible. <a href="./shop.html">Ouvrir le catalogue complet</a>.</p>'});
 </script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="./reviews-config.js"></script>
+<script src="./visitor-tracker.js" defer></script>
 </body></html>
