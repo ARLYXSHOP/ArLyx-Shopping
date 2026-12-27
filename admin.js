@@ -113,11 +113,78 @@
    $("customerTotal").textContent=profiles.length+buyers.length;
    $("orderTotal").textContent=orders.length;
  }
+
+ async function renderFinances(){
+   reset();$("sectionTitle").textContent="Finances";
+   const wrap=el("div","grid");
+   const settingsCard=el("article","card");
+   settingsCard.append(el("h3","","Paramètres de commission"));
+   const settingRow=el("div","actions");
+   const rateInput=el("input");rateInput.type="number";rateInput.min="0";rateInput.max="50";rateInput.step="0.25";rateInput.value="8";rateInput.style.maxWidth="140px";
+   const saveRate=el("button","primary","Enregistrer le taux");
+   settingRow.append(rateInput,el("span","meta","% de chaque vente confirmée"),saveRate);
+   settingsCard.append(settingRow,el("p","meta","Le taux s'applique aux prochaines commandes uniquement. Aucun paiement n'est déclenché ici."));
+   wrap.append(settingsCard);
+   const summary=el("div","stats");
+   const addStat=(label,value)=>{const box=el("div","stat");box.append(el("b","",value),el("span","",label));summary.append(box)};
+   wrap.append(summary);
+   const ledgerCard=el("article","card");ledgerCard.append(el("h3","","Registre financier"));
+   const ledgerTable=el("div","grid");ledgerCard.append(ledgerTable);wrap.append(ledgerCard);
+   const withdrawCard=el("article","card");withdrawCard.append(el("h3","","Demandes de retrait"));
+   const withdrawList=el("div","grid");withdrawCard.append(withdrawList);wrap.append(withdrawCard);
+   $("content").append(wrap);
+   msg("status","Chargement des données financières…");
+   const [sr,lr,wr,or]=await Promise.all([
+     db.from("marketplace_financial_settings").select("id,commission_rate,currency,updated_at").eq("id",1).maybeSingle(),
+     db.from("marketplace_creator_ledger").select("id,creator_id,order_id,order_item_id,entry_type,amount_usd,commission_rate,description,created_at").order("created_at",{ascending:false}).limit(500),
+     db.from("marketplace_withdrawal_requests").select("id,creator_id,amount_usd,payout_method,status,creator_note,admin_note,requested_at,reviewed_at,paid_at,payment_reference").order("requested_at",{ascending:false}).limit(300),
+     db.from("marketplace_orders").select("id,status,total_usd,subtotal_usd,paid_at").not("paid_at","is",null).limit(1000)
+   ]);
+   for(const x of [sr,lr,wr,or])if(x.error)throw x.error;
+   const rate=Number(sr.data?.commission_rate??8);rateInput.value=String(rate);
+   saveRate.onclick=async()=>{
+     const next=Number(rateInput.value);
+     if(!Number.isFinite(next)||next<0||next>50){msg("status","Le taux doit être compris entre 0 et 50 %.",true);return}
+     if(!confirm("Confirmer le nouveau taux de commission : "+next+" % ?"))return;
+     saveRate.disabled=true;
+     const {error}=await db.from("marketplace_financial_settings").update({commission_rate:next,updated_at:new Date().toISOString(),updated_by:sessionUser.id}).eq("id",1);
+     saveRate.disabled=false;
+     if(error){msg("status",err(error),true);return}
+     msg("status","Taux de commission enregistré : "+next+" %.");renderFinances().catch(e=>msg("status",err(e),true));
+   };
+   const ledger=lr.data||[],withdrawals=wr.data||[],paidOrders=or.data||[];
+   const platform=ledger.filter(x=>x.entry_type==="platform_commission"||x.entry_type==="commission").reduce((s,x)=>s+Number(x.amount_usd||0),0);
+   const creatorNet=ledger.filter(x=>x.entry_type==="creator_earning"||x.entry_type==="sale_credit").reduce((s,x)=>s+Number(x.amount_usd||0),0);
+   const pending=withdrawals.filter(x=>x.status==="pending").length;
+   addStat("Commandes avec paiement daté",String(paidOrders.length));
+   addStat("Ventes confirmées (total)",money(paidOrders.reduce((s,x)=>s+Number(x.total_usd||0),0)));
+   addStat("Commissions inscrites au registre",money(platform));
+   addStat("Gains créateurs inscrits",money(creatorNet));
+   addStat("Retraits en attente",String(pending));
+   if(!ledger.length)ledgerTable.append(el("div","empty","Aucune écriture financière. Les écritures apparaîtront après l'intégration sécurisée du paiement."));
+   else ledger.forEach(x=>{
+     const row=el("div","card"),head=el("div","card-head"),left=el("div");
+     left.append(el("strong","",x.description||x.entry_type||"Écriture"),el("div","meta","Créateur : "+x.creator_id),el("div","meta",date(x.created_at)+" · Type : "+x.entry_type+" · Commission : "+(x.commission_rate??"—")+" %"));
+     head.append(left,el("strong","",money(x.amount_usd)));row.append(head);ledgerTable.append(row);
+   });
+   if(!withdrawals.length)withdrawList.append(el("div","empty","Aucune demande de retrait."));
+   else withdrawals.forEach(x=>{
+     const row=el("div","card"),head=el("div","card-head"),left=el("div");
+     left.append(el("strong","",money(x.amount_usd)),el("div","meta","Créateur : "+x.creator_id+" · Méthode : "+(x.payout_method||"non précisée")),el("div","meta","Demandé le "+date(x.requested_at)));
+     if(x.creator_note)left.append(el("p","desc",x.creator_note));
+     if(x.admin_note)left.append(el("p","meta","Note admin : "+x.admin_note));
+     head.append(left,badge(x.status));row.append(head);
+     if(x.payment_reference)row.append(el("div","meta","Référence : "+x.payment_reference));
+     if(x.paid_at)row.append(el("div","meta","Payé le "+date(x.paid_at)));
+     withdrawList.append(row);
+   });
+   msg("status","Données financières actualisées. Les demandes sont en lecture seule jusqu'à la mise en place du processus de paiement sécurisé.");
+ }
  async function load(){
    msg("status","Chargement des données…");
    await Promise.all([loadProducts(),loadCustomers(),loadOrders()]);
    await refreshStats();
-   ({products:renderProducts,customers:renderCustomers,sellers:renderSellerApplications,orders:renderOrders}[view])();
+   ({products:renderProducts,customers:renderCustomers,sellers:renderSellerApplications,orders:renderOrders,finances:renderFinances}[view])();
    msg("status","Données actualisées · "+date(new Date().toISOString()));
  }
  async function openDashboard(session){
@@ -133,7 +200,7 @@
  });
  $("logout").onclick=async()=>{await db.auth.signOut();sessionUser=null;$("dashboard").classList.add("hidden");$("loginPanel").classList.remove("hidden");msg("loginStatus","Déconnecté.")};
  $("refresh").onclick=()=>load().catch(e=>msg("status",err(e),true));
- $("tabs").addEventListener("click",e=>{const b=e.target.closest("[data-view]");if(!b)return;view=b.dataset.view;document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t===b));({products:renderProducts,customers:renderCustomers,sellers:renderSellerApplications,orders:renderOrders}[view])();$("sectionTitle").textContent=({products:"Modération des produits",customers:"Utilisateurs",sellers:"Demandes créateurs",orders:"Ventes & commandes"})[view]});
+ $("tabs").addEventListener("click",e=>{const b=e.target.closest("[data-view]");if(!b)return;view=b.dataset.view;document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t===b));({products:renderProducts,customers:renderCustomers,sellers:renderSellerApplications,orders:renderOrders,finances:renderFinances}[view])().catch(e=>msg("status",err(e),true));$("sectionTitle").textContent=({products:"Modération des produits",customers:"Utilisateurs",sellers:"Demandes créateurs",orders:"Ventes & commandes",finances:"Finances"})[view]});
  db.auth.getSession().then(({data})=>{if(data.session)openDashboard(data.session)});
  db.auth.onAuthStateChange((_event,session)=>{if(!session){sessionUser=null;$("dashboard").classList.add("hidden");$("loginPanel").classList.remove("hidden")}});
 })();
