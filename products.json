@@ -427,13 +427,14 @@
     "subcategory": "audio",
     "subcategoryLabel": "Audio",
     "department": "Technologie",
-    "price": null,
+    "price": 35.98,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "VraisDeals — offre Amazon.fr vendue et expédiée par Amazon.fr, vérifiée le 27/12/2026",
     "imageStatus": "matching_product_image_verified",
     "imageSource": "World Wide Stereo product listing — JBL Go 5",
-    "image": "https://www.worldwidestereo.com/cdn/shop/files/JBL-Go-5-Waterproof-Portable-Bluetooth-Speaker-Teal-Blue-Image-01.jpg?v=1777176232"
+    "image": "https://www.worldwidestereo.com/cdn/shop/files/JBL-Go-5-Waterproof-Portable-Bluetooth-Speaker-Teal-Blue-Image-01.jpg?v=1777176232",
+    "priceSourceUrl": "https://vraisdeals.fr/d/jbl-go-5-enceinte-bluetooth-ultra-xdke9c67p"
   },
   {
     "title": "Soundcore Q20i",
@@ -446,13 +447,14 @@
     "subcategory": "audio",
     "subcategoryLabel": "Audio",
     "department": "Technologie",
-    "price": null,
+    "price": 35.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Hifyr — offre Amazon.fr vérifiée le 26/12/2026, modèle A3004G11",
     "imageStatus": "official_soundcore_product_image",
     "imageSource": "Anker soundcore official product page",
-    "image": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/20251230-142814_3840x.png?v=1767076187"
+    "image": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/20251230-142814_3840x.png?v=1767076187",
+    "priceSourceUrl": "https://hifyr.com/fr-fr/produits/soundcore-van-anker-q20i-hoofdtelefoon-met-hybride-actieve-ruisonderdrukking-blu-jm22j2bqmk"
   },
   {
     "title": "INIU Batterie externe 20 000 mAh",
