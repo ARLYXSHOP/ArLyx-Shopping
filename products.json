@@ -376,23 +376,24 @@
     "priceSourceUrl": "https://verobricks.com/fr-FR/p/voiture-f1-ferrari-sf-24-77242-lego"
   },
   {
-    "title": "Philips OneBlade 360 — rasoir hybride",
+    "title": "Philips OneBlade 360 QP2824/31 — visage et corps",
     "category": "beauty",
-    "description": "Rasoir hybride Philips OneBlade 360 pour tailler, styliser et raser la barbe. Plusieurs références et coffrets existent : vérifiez précisément la variante et les accessoires sur Amazon.",
-    "image": "https://szczoteczki24.pl/userdata/public/gfx/25905/min.png",
-    "amazonUrl": "https://www.amazon.fr/s?k=Philips+OneBlade+360&tag=noahstudio-21",
+    "description": "Rasoir hybride Philips OneBlade 360 pour le visage et le corps. Lame 360, trois sabots barbe (1, 3 et 5 mm), sabot corps et protection pour zones sensibles. Référence fabricant QP2824/31.",
+    "image": "https://a.allegroimg.com/original/11065b/b446a52945b99f47545f92db800f/Philips-OneBlade-360-QP2824-31-Hybrydowa-Golarka-do-Twarzy-i-Ciala",
+    "amazonUrl": "https://www.amazon.fr/dp/B0DXLBZF4Q?tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SOIN HOMME",
-    "model": "Philips OneBlade 360",
-    "imageStatus": "reference_image_found",
-    "imageSource": "Product retailer listing image",
+    "model": "QP2824/31",
+    "imageStatus": "exact_model_reference_image",
+    "imageSource": "Product listing photo for Philips QP2824/31; cross-checked against Philips official product specifications",
     "subcategory": "grooming",
     "subcategoryLabel": "Rasage & soin homme",
     "department": "Beauté & soins",
-    "price": null,
+    "price": 59.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et disponibilité à vérifier sur Amazon.fr"
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Amazon.fr exact model QP2824/31 price captured by Safqio at 03:05 CET; official Philips France also lists 59.99 EUR; price may change",
+    "priceSourceUrl": "https://www.philips.fr/c-p/QP2824_31/oneblade-360-visage-et-corps"
   },
   {
     "title": "Apple AirPods 4",
@@ -4270,5 +4271,48 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
+  },
+  {
+    "title": "Anker Zolo A1689 — batterie externe 20 000 mAh 30 W",
+    "category": "technology",
+    "description": "Batterie externe Anker Zolo noire de 20 000 mAh avec charge rapide 30 W, câble USB-C intégré de 15 cm, un port USB-C et un port USB-A. Référence A1689 / A1689H11.",
+    "image": "https://level-up.gg/cdn/shop/files/b1565707ec5df4f4f728493bdfa3e929_23a7b20f-2bb1-4cc4-ac34-e7061adda88e_grande.jpg?v=1735114726",
+    "amazonUrl": "https://www.amazon.fr/s?k=Anker+Zolo+A1689+20000mAh+30W&tag=noahstudio-21",
+    "addedAt": "2026-12-27",
+    "badge": "TECHNOLOGIE",
+    "model": "A1689 / A1689H11",
+    "imageStatus": "exact_model_reference_image",
+    "imageSource": "Level Up product listing for Anker Zolo A1689H11 black",
+    "subcategory": "power",
+    "subcategoryLabel": "Batteries externes",
+    "department": "Technologie",
+    "price": 31.99,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Lidl France listing, exact Anker A1689 20,000mAh 30W black model, in stock at 31.99 EUR; price may change",
+    "priceSourceUrl": "https://www.lidl.fr/p/anker-batterie-externe-20-000mah-a1689-30w-avec-cable-usb-c-integre/p100412552?v=default",
+    "specifications": [
+      [
+        "Capacité",
+        "20 000 mAh"
+      ],
+      [
+        "Puissance de sortie maximale",
+        "30 W"
+      ],
+      [
+        "Câble intégré",
+        "USB-C, 15 cm"
+      ],
+      [
+        "Ports",
+        "1 × USB-C, 1 × USB-A + câble USB-C intégré"
+      ],
+      [
+        "Couleur",
+        "Noir"
+      ]
+    ],
+    "specificationsSource": "Anker official product documentation and Lidl France listing"
   }
 ]
