@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Créer un compte créateur · ARLYX SHOPPING</title>
+<link rel="icon" type="image/png" href="./assets/log.png">
+<style>
+:root{font-family:Inter,system-ui,Arial,sans-serif;color:#17243b;background:#f4f7fc}*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px}main{width:min(100%,520px);background:#fff;border:1px solid #e3eaf4;border-radius:18px;padding:26px;box-shadow:0 12px 40px #14294a12}.brand{text-align:center;font-size:12px;font-weight:900;letter-spacing:.14em;color:#245bd5}h1{font-size:26px;margin:18px 0 8px}p{color:#65758c;line-height:1.55}.field{margin:16px 0}label{display:block;font-size:13px;font-weight:750;margin-bottom:7px}input{width:100%;padding:13px;border:1px solid #d7dfeb;border-radius:10px;font:inherit}button{width:100%;padding:13px 18px;border:0;border-radius:10px;background:#245bd5;color:#fff;font:inherit;font-weight:800;cursor:pointer}button:disabled{opacity:.55;cursor:wait}.status{min-height:24px;margin-top:14px;font-size:13px;color:#65758c}.status.error{color:#b42318}.status.ok{color:#137447}a{display:block;text-align:center;margin-top:16px;color:#245bd5;text-decoration:none;font-size:14px}.hint{font-size:12px;color:#65758c}
+</style>
+</head>
+<body><main>
+<div class="brand">ARLYX SHOPPING</div>
+<h1>Créer un compte créateur</h1>
+<p>Inscris-toi pour accéder à ton espace créateur et demander l'accès vendeur. La publication des produits reste soumise à l'approbation d'ARLYX SHOPPING. Les clients peuvent acheter sans créer de compte.</p>
+<form id="signupForm">
+<div class="field"><label for="email">Adresse e-mail</label><input id="email" type="email" autocomplete="email" required></div>
+<div class="field"><label for="password">Mot de passe</label><input id="password" type="password" autocomplete="new-password" minlength="8" required><div class="hint">8 caractères minimum.</div></div>
+<div class="field"><label for="confirmPassword">Confirmer le mot de passe</label><input id="confirmPassword" type="password" autocomplete="new-password" minlength="8" required></div>
+<button id="submitBtn" type="submit">Créer mon compte</button>
+</form>
+<div id="status" class="status" role="status" aria-live="polite"></div>
+<a href="./creator.html">Déjà un compte ? Se connecter</a><a href="./shop.html">← Retour à la boutique</a>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="./reviews-config.js"></script>
+<script>
+(()=>{
+const form=document.getElementById('signupForm'),button=document.getElementById('submitBtn'),status=document.getElementById('status');
+const db=window.supabase.createClient(window.ARLYX_SUPABASE_URL,window.ARLYX_SUPABASE_ANON_KEY);
+form.addEventListener('submit',async event=>{
+event.preventDefault();status.className='status';status.textContent='';
+const email=document.getElementById('email').value.trim(),password=document.getElementById('password').value,confirm=document.getElementById('confirmPassword').value;
+if(password!==confirm){status.className='status error';status.textContent='Les deux mots de passe ne correspondent pas.';return}
+button.disabled=true;button.textContent='Création du compte…';
+try{
+const emailRedirectTo=new URL('./creator.html',window.location.href).toString();
+const {data,error}=await db.auth.signUp({email,password,options:{emailRedirectTo}});
+if(error)throw error;
+status.className='status ok';
+status.textContent=data.session?'Compte créé. Tu peux accéder à ton espace créateur.':'Compte créé. Vérifie ta boîte e-mail et clique sur le lien de confirmation. Tu pourras ensuite te connecter à ton espace créateur.';
+if(data.session){form.hidden=true;const link=document.createElement('a');link.href='./creator.html';link.textContent='Ouvrir mon espace créateur';status.appendChild(document.createElement('br'));status.appendChild(link)}
+}catch(error){status.className='status error';status.textContent=error?.message||'Impossible de créer le compte. Réessaie.'}
+finally{button.disabled=false;button.textContent='Créer mon compte'}
+});
+})();
+</script></body></html>
