@@ -586,25 +586,33 @@ function renderCompareTable(){
  const specsFor=p=>Array.isArray(p.specifications)?p.specifications.map(s=>Array.isArray(s)?s:[s.label,s.value]):(p.specifications&&typeof p.specifications==='object'?Object.entries(p.specifications):[]);
  const guide=document.createElement('section');guide.className='compare-recommendation';guide.setAttribute('aria-live','polite');
  const guideHead=document.createElement('div'),guideTitle=document.createElement('strong'),guideText=document.createElement('p'),guideControls=document.createElement('label'),guideSelect=document.createElement('select');
- guideTitle.textContent=languageSelect.value==='fr'?'Guide de choix': 'Quick choice guide';
+ const guideLocales={
+  en:{title:'Quick choice guide',priority:'Priority:',aria:'Recommendation priority',price:'Lowest listed price',detail:'Most listed specifications',unavailable:'Comparable prices are unavailable; check the listed prices and currencies.',lowest:'Lowest listed price: ',specs:'Most detailed listing: ',count:'specifications listed',caveat:'This counts available information, not product quality.'},
+  fr:{title:'Guide de choix',priority:'Priorité :',aria:'Priorité de recommandation',price:'Prix affiché le plus bas',detail:'Fiche la plus détaillée',unavailable:'Prix comparables indisponibles : vérifie les prix et les devises.',lowest:'Prix affiché le plus bas : ',specs:'Fiche la plus détaillée : ',count:'caractéristiques renseignées',caveat:'Cela mesure les informations disponibles, pas la qualité du produit.'},
+  es:{title:'Guía para elegir',priority:'Prioridad:',aria:'Prioridad de recomendación',price:'Precio indicado más bajo',detail:'Ficha más detallada',unavailable:'No hay precios comparables; comprueba los precios y las divisas.',lowest:'Precio indicado más bajo: ',specs:'Ficha más detallada: ',count:'características indicadas',caveat:'Esto cuenta la información disponible, no la calidad del producto.'},
+  de:{title:'Entscheidungshilfe',priority:'Priorität:',aria:'Empfehlungspriorität',price:'Niedrigster angegebener Preis',detail:'Detailliertester Eintrag',unavailable:'Preise sind nicht vergleichbar; prüfe Preise und Währungen.',lowest:'Niedrigster angegebener Preis: ',specs:'Detailliertester Eintrag: ',count:'angegebene Merkmale',caveat:'Gezählt werden Angaben, nicht die Produktqualität.'},
+  ar:{title:'دليل الاختيار',priority:'الأولوية:',aria:'أولوية التوصية',price:'أقل سعر مُدرج',detail:'المنتج ذو المواصفات الأكثر',unavailable:'لا يمكن مقارنة الأسعار؛ تحقق من الأسعار والعملات.',lowest:'أقل سعر مُدرج: ',specs:'المنتج ذو المواصفات الأكثر: ',count:'مواصفات مدرجة',caveat:'هذا يقيس المعلومات المتاحة، وليس جودة المنتج.'}
+ };
+ const guideLocale=()=>guideLocales[languageSelect.value]||guideLocales.en;
+ guideTitle.textContent=guideLocale().title;
  guideText.className='compare-recommendation-result';
- guideControls.textContent=languageSelect.value==='fr'?'Priorité : ':'Priority: ';
- guideSelect.setAttribute('aria-label',languageSelect.value==='fr'?'Priorité de recommandation':'Recommendation priority');
- const priorities=languageSelect.value==='fr'?[['price','Prix le plus bas'],['detail','Fiche la plus détaillée']]:[['price','Lowest listed price'],['detail','Most listed specifications']];
+ guideControls.textContent=guideLocale().priority+' ';
+ guideSelect.setAttribute('aria-label',guideLocale().aria);
+ const priorities=[['price',guideLocale().price],['detail',guideLocale().detail]];
  priorities.forEach(([value,label])=>{const option=document.createElement('option');option.value=value;option.textContent=label;guideSelect.appendChild(option)});
  guideControls.appendChild(guideSelect);guideHead.append(guideTitle,guideControls);guide.append(guideHead,guideText);
  const renderGuide=()=>{
-  const fr=languageSelect.value==='fr',priority=guideSelect.value;
+  const locale=guideLocale(),priority=guideSelect.value;
   let winners=[],detail='';
   if(priority==='price'){
    const currency=p=>p.priceCurrency||p.currency||'EUR';
    const valid=ps.every(p=>Number.isFinite(Number(p.price))&&Number(p.price)>0&&currency(p)===currency(ps[0]));
-   if(!valid){detail=fr?'Prix comparables indisponibles : vérifie les prix et les devises.':'Comparable prices are unavailable; check the listed prices and currencies.'}
-   else{const min=Math.min(...ps.map(p=>Number(p.price)));winners=ps.filter(p=>Number(p.price)===min);detail=(fr?'Prix affiché le plus bas : ':'Lowest listed price: ')+winners.map(p=>p.title).join(', ')+' · '+formatProductPrice(winners[0]);}
+   if(!valid){detail=locale.unavailable}
+   else{const min=Math.min(...ps.map(p=>Number(p.price)));winners=ps.filter(p=>Number(p.price)===min);detail=locale.lowest+winners.map(p=>p.title).join(', ')+' · '+formatProductPrice(winners[0])+' · '+productPriceFreshness(winners[0]);}
   }else{
    const counts=ps.map(p=>specsFor(p).filter(pair=>pair&&pair.length>1&&String(pair[0]||'').trim()&&String(pair[1]??'').trim()).length);
    const max=Math.max(...counts);winners=ps.filter((p,i)=>counts[i]===max);
-   detail=(fr?'Fiche la plus détaillée : ':'Most detailed listing: ')+winners.map(p=>p.title).join(', ')+' · '+max+' '+(fr?'caractéristiques renseignées':'specifications listed')+'. '+(fr?'Cela mesure les informations disponibles, pas la qualité du produit.':'This counts available information, not product quality.');
+   detail=locale.specs+winners.map(p=>p.title).join(', ')+' · '+max+' '+locale.count+'. '+locale.caveat;
   }
   guideText.textContent=detail;
   guide.classList.toggle('has-winner',winners.length>0);
