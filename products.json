@@ -264,10 +264,10 @@
     "subcategory": "reading",
     "subcategoryLabel": "Livres & liseuses",
     "department": "Divertissement",
-    "price": null,
+    "price": 124.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": "2024-10-16",
-    "priceSource": "Amazon France launch price; current offer may differ; historical only — current price not verified",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "VraisDeals — offre Amazon.fr vérifiée le 27/12/2026",
     "specifications": [
       [
         "Génération",
@@ -296,7 +296,8 @@
     ],
     "specificationsSource": "https://digprjsurvey.amazon.com/csad/help/node/GK33S847NN4V6Y83",
     "lastKnownPrice": 109.99,
-    "lastKnownPriceCurrency": "EUR"
+    "lastKnownPriceCurrency": "EUR",
+    "priceSourceUrl": "https://vraisdeals.fr/d/kindle-nouvelle-generation-ecran-6-xsuzj3f5q"
   },
   {
     "title": "Nintendo Switch 2 — console hybride",
@@ -464,13 +465,14 @@
     "subcategory": "power",
     "subcategoryLabel": "Batteries externes",
     "department": "Technologie",
-    "price": null,
+    "price": 34.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "leDénicheur — offre Amazon.fr vérifiée le 27/12/2026",
     "imageStatus": "matching_product_image_verified",
     "imageSource": "NFM product listing — INIU 20000mAh",
-    "image": "https://www.nfm.com/on/demandware.static/-/Sites-nfm-master-catalog/default/dw8f085593/images/068/70/68702133-1.jpg"
+    "image": "https://www.nfm.com/on/demandware.static/-/Sites-nfm-master-catalog/default/dw8f085593/images/068/70/68702133-1.jpg",
+    "priceSourceUrl": "https://ledenicheur.fr/product.php?p=23498192"
   },
   {
     "title": "Samsung Galaxy SmartTag2",
