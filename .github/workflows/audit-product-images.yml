@@ -1,0 +1,37 @@
+name: Audit product images
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'products.json'
+      - 'scripts/audit-product-images.js'
+      - '.github/workflows/audit-product-images.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: product-image-audit
+  cancel-in-progress: true
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Test all product image URLs
+        run: node scripts/audit-product-images.js
+      - name: Save image audit report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add image-audit.json
+          if git diff --cached --quiet; then
+            echo "Image audit report unchanged."
+          else
+            git commit -m "Add automated product image availability report"
+            git push
+          fi
