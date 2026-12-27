@@ -17,7 +17,9 @@
 <form id="authForm">
 <div class="grid"><div class="field"><label for="email">Adresse e-mail</label><input id="email" type="email" autocomplete="username" required></div><div class="field"><label for="password">Mot de passe</label><input id="password" type="password" autocomplete="current-password" minlength="8" required></div></div>
 <div class="row"><button class="primary" id="loginBtn">Se connecter</button><a class="soft" href="./creator-signup.html" style="display:inline-flex;align-items:center;text-decoration:none;border-radius:9px;padding:11px 16px;font-weight:750">Créer un compte créateur</a></div>
-</form><div id="authStatus" class="status" role="status"></div>
+</form><div class="row" style="margin-top:10px"><button type="button" class="soft" id="forgotPasswordBtn">Mot de passe oublié ?</button></div>
+<form id="forgotPasswordForm" class="hidden" style="margin-top:14px"><div class="field"><label for="recoveryEmail">Adresse e-mail du compte</label><input id="recoveryEmail" type="email" autocomplete="email" required></div><button class="primary" id="sendRecoveryBtn" type="submit">Envoyer le lien de récupération</button><div id="recoveryStatus" class="status" role="status"></div></form>
+<div id="authStatus" class="status" role="status"></div>
 </section>
 <section id="app" class="hidden">
 <div class="panel"><div class="row" style="justify-content:space-between"><div><h1>Mon espace</h1><div class="muted" id="signedEmail"></div></div><button id="logout" class="soft">Déconnexion</button></div><div class="note">Les archives ZIP restent privées. Les images de présentation sont publiques. Chaque fichier est rangé dans ton dossier personnel.</div></div>
