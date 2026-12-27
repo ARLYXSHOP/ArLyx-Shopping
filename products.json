@@ -740,13 +740,14 @@
     "subcategory": "storage",
     "subcategoryLabel": "Rangement",
     "department": "Maison & quotidien",
-    "price": null,
+    "price": 139.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Nilahome — modèle VASAGLE LLS107B01, dimensions 158 × 24 × 166 cm, vérifié le 27/12/2026",
     "imageStatus": "product_image_matched",
     "imageSource": "https://www.stylight.it/Prodotto/Vasagle/Vasagle-Libreria-Scaffale-Portaoggetti-Con-14-Ripiani-Struttura-In-Metallo-Soggiorno-Studio-Ufficio-Stile-Industriale-24-X-158-X-166-Cm-Nero--da8a9521-3da7-57ae-8926-c1d0648f597a/",
-    "image": "https://images.cdn.inspogroup.net/YIyi5vyVQfvqtuh88czwir5Bgo4dKU2AeintclKkGkM/czM6L/y9zdH/lsaWdodC1pbWctcHJvY2Vzc2luZy9waG90b2JveC9hODdhODhmMTBhMDk5Y2M0MTdlNDdlN2RiNjI3NjU4Yi5qcGc"
+    "image": "https://images.cdn.inspogroup.net/YIyi5vyVQfvqtuh88czwir5Bgo4dKU2AeintclKkGkM/czM6L/y9zdH/lsaWdodC1pbWctcHJvY2Vzc2luZy9waG90b2JveC9hODdhODhmMTBhMDk5Y2M0MTdlNDdlN2RiNjI3NjU4Yi5qcGc",
+    "priceSourceUrl": "https://www.nilahome.com/fr/etageres/bibliotheque-industrielle/"
   },
   {
     "title": "SONGMICS — penderie portable de rangement",
@@ -913,13 +914,14 @@
     "subcategory": "skincare",
     "subcategoryLabel": "Soins du visage",
     "department": "Beauté & soins",
-    "price": null,
+    "price": 13.88,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Idealo France — CeraVe Baume hydratant 454 g, variante 454 g",
     "imageStatus": "product_image_matched",
     "imageSource": "https://www.droughtskin.com/blog/paraffineczema",
-    "image": "https://images.squarespace-cdn.com/content/v1/5e98428ebe278651195acb2f/529564eb-7ccb-4ba2-a315-3d8073c57307/paraffin%2Beczema.jpg?format=1500w"
+    "image": "https://images.squarespace-cdn.com/content/v1/5e98428ebe278651195acb2f/529564eb-7ccb-4ba2-a315-3d8073c57307/paraffin%2Beczema.jpg?format=1500w",
+    "priceSourceUrl": "https://www.idealo.fr/prix/6277362/cerave-baume-hydratant-454-g.html"
   },
   {
     "title": "La Roche-Posay Anthelios UVMune 400 SPF50+",
