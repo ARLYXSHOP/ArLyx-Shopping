@@ -789,13 +789,13 @@
     "image": "https://api.lego.me/medias/-original-77244-1.jpg-convert-360x240?context=bWFzdGVyfGF6dXJlaW1hZ2VzfDE1MzA5fGltYWdlL2pwZWd8YURVekwyZ3pNQzh4TWpVek9UQXdPVGc1TWpNNE1pOHZiM0pwWjJsdVlXd3ZOemN5TkRSZk1TNXFjR2RmWTI5dWRtVnlkQzB6TmpCNE1qUXd8MGU0MWE1NzYyMjIxNDM4ZTQzNjcyZmY3NmViNmIwYzhmYTZkMDQ1N2Q0YzgwMDMxZDFkZjE1ZDAwNzI5NzU2ZA"
   },
   {
-    "title": "UNO jeu de cartes",
+    "title": "UNO Mattel — jeu de cartes classique",
     "category": "entertainment",
     "description": "Jeu de cartes UNO pour jouer en famille ou entre amis. Vérifiez l'édition et les règles incluses sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=UNO%2Bjeu%2Bcartes&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "UNO jeu cartes",
+    "model": "Mattel UNO classique",
     "subcategory": "board-games",
     "subcategoryLabel": "Jeux de société",
     "department": "Divertissement",
@@ -803,17 +803,18 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://shop.mattel.com/products/uno-gdj85",
+    "image": "https://shop.mattel.com.au/cdn/shop/files/w2087.png?v=1688900884&width=1445"
   },
   {
-    "title": "Flip 7 jeu de société",
+    "title": "Flip 7 — jeu de cartes",
     "category": "entertainment",
     "description": "Jeu de société Flip 7, jeu d'ambiance rapide. Vérifiez l'édition et le nombre de joueurs sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=Flip%2B7%2Bjeu&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "Flip 7 jeu",
+    "model": "Flip 7",
     "subcategory": "board-games",
     "subcategoryLabel": "Jeux de société",
     "department": "Divertissement",
@@ -821,17 +822,18 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://www.theactivityhive.com/product-page/flip-7",
+    "image": "https://static.wixstatic.com/media/ff795b_3836abb041ba4677a4ef64ee22665521~mv2.jpg/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/ff795b_3836abb041ba4677a4ef64ee22665521~mv2.jpg"
   },
   {
-    "title": "Crayola kit créatif",
+    "title": "Crayola Creative Art Box — kit créatif 125 pièces",
     "category": "entertainment",
     "description": "Kit créatif Crayola pour activités de dessin et de coloriage. Vérifiez le contenu et l'âge recommandé sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=Crayola%2Bkit%2Bcr%C3%A9atif&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "Crayola kit créatif",
+    "model": "Crayola Creative Art Box 125 pièces",
     "subcategory": "toys",
     "subcategoryLabel": "Loisirs créatifs",
     "department": "Divertissement",
@@ -839,17 +841,18 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://www.crayolacolor.com/product/crayola-art-set-for-kids-125pcs-art-supplies-kit-with-giant-coloring-books-washable-paints-markers-storage-box-holiday-christmas-gift-for-kids-ages-5-amazon-exclusive/",
+    "image": "https://cdn.crayolacolor.com/cdn/10191/2025/12/18/Crayola-Art-Set-for-Kids-125pcs-Art-Supplies-Kit-with-Giant-Coloring-Books-Washable-Paints-Markers-ampamp-Storage-Box-Holiday-ampamp-Christmas-Gift-fo-1143409-1042.jpg"
   },
   {
-    "title": "VTech jouet d'éveil",
+    "title": "VTech Peek & Turn — livre interactif d’éveil",
     "category": "entertainment",
     "description": "Jouet d'éveil VTech pour accompagner les activités des jeunes enfants. Vérifiez l'âge recommandé et les fonctions sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=VTech%2Bjouet%2B%C3%A9veil&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "VTech jouet éveil",
+    "model": "VTech Peek & Turn Discovery Book",
     "subcategory": "toys",
     "subcategoryLabel": "Jouets",
     "department": "Divertissement",
@@ -857,8 +860,9 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://hktoys.vtech.com/en/collections/vtech",
+    "image": "https://hktoys.vtech.com/cdn/shop/files/80-574200-1_1024x1024.jpg?v=1742526428"
   },
   {
     "title": "The Ordinary Niacinamide 10% + Zinc 1% — sérum 30 ml",
@@ -937,13 +941,13 @@
     "image": "https://m.media-amazon.com/images/I/71ZM7O6uswL._AC_UF1000%2C1000_QL80_.jpg"
   },
   {
-    "title": "L'Oréal Elseve shampooing",
+    "title": "L’Oréal Paris Elseve Total Repair 5 — shampooing",
     "category": "beauty",
     "description": "Soin capillaire L'Oréal Paris Elseve. Comparez les variantes selon votre type de cheveux sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=Loreal%2BElseve%2Bshampooing&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "Loreal Elseve shampooing",
+    "model": "Elseve Total Repair 5 shampoo",
     "subcategory": "haircare",
     "subcategoryLabel": "Soins capillaires",
     "department": "Beauté & soins",
@@ -951,8 +955,9 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://www.letu.ru/product/elseve-shampun-polnoe-vosstanovlenie-5-dlya-oslablennyh-ili-povrezhdennyh-volos/31800003",
+    "image": "https://i.letu.ru/common/img/pim/2025/01/EX_cdb00208-7396-426e-8d13-29f8d365127f.jpg"
   },
   {
     "title": "Nike Brasilia — sac de sport",
@@ -1012,13 +1017,13 @@
     "image": "https://images.puma.com/image/upload/f_auto%2Cq_auto%2Cb_rgb%3Afafafa%2Cw_2000%2Ch_2000/global/907940/03/fnd/EEA/fmt/png/Calcetines-unisex-ligeros-PUMA-Sport-Crew%2C-pack-de-3-pares"
   },
   {
-    "title": "Eastpak sac à dos Padded Pak'r",
+    "title": "Eastpak Padded Pak’r — sac à dos noir",
     "category": "fashion",
     "description": "Sac à dos Eastpak Padded Pak'r pour les déplacements quotidiens. Vérifiez le coloris et les dimensions sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=Eastpak%2BPadded%2BPakr&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "Eastpak Padded Pakr",
+    "model": "Eastpak EK0006200081",
     "subcategory": "bags",
     "subcategoryLabel": "Sacs & accessoires",
     "department": "Mode",
@@ -1026,17 +1031,18 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://www.martellimoda.com/it/articolo/eastpak-padded-pak-r-ek000620-0081",
+    "image": "https://www.martellimoda.com/sync/foto/126---eastpak---EK0006200081_1_P.JPG"
   },
   {
-    "title": "Amazon Basics piles rechargeables AAA",
+    "title": "Amazon Basics — lot de 12 piles AAA rechargeables",
     "category": "home-living",
     "description": "Lot de piles rechargeables AAA Amazon Basics. Vérifiez la capacité et le chargeur compatible sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=Amazon%2BBasics%2BAAA%2Brechargeables&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "Amazon Basics AAA rechargeables",
+    "model": "Amazon Basics AAA NiMH 800 mAh 12-pack",
     "subcategory": "daily-essentials",
     "subcategoryLabel": "Essentiels du quotidien",
     "department": "Maison & quotidien",
@@ -1044,17 +1050,18 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://www.jungle.deals/blog/amazonbasics-aaa-rechargeable-batteries-pre-charged-pack-of-12",
+    "image": "https://jungledealsblog.com/jd-images/products/B007B9NXAC-1721798761_600.jpg"
   },
   {
-    "title": "DURACELL piles AA lot",
+    "title": "Duracell — lot de 12 piles AA",
     "category": "home-living",
     "description": "Piles alcalines Duracell AA pour appareils compatibles. Vérifiez le nombre de piles par lot sur Amazon.fr.",
     "amazonUrl": "https://www.amazon.fr/s?k=Duracell%2BAA%2Bpiles&tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "model": "Duracell AA piles",
+    "model": "Duracell AA 12-pack",
     "subcategory": "daily-essentials",
     "subcategoryLabel": "Essentiels du quotidien",
     "department": "Maison & quotidien",
@@ -1062,8 +1069,9 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "product_image_matched",
+    "imageSource": "https://www.spinneys.com/en-ae/catalogue/duracell-cb-aa-12bl-monet_42261/",
+    "image": "https://prod-spinneys-cdn-new.azureedge.net/media/images/products/2025/05/5000394132559.jpg"
   },
   {
     "title": "Litière agglomérante pour chat",
