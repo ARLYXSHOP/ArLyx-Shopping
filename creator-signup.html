@@ -6,7 +6,7 @@
 <title>Créer un compte créateur · ARLYX SHOPPING</title>
 <link rel="icon" type="image/png" href="./assets/log.png">
 <style>
-:root{font-family:Inter,system-ui,Arial,sans-serif;color:#17243b;background:#f4f7fc}*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px}main{width:min(100%,520px);background:#fff;border:1px solid #e3eaf4;border-radius:18px;padding:26px;box-shadow:0 12px 40px #14294a12}.brand{text-align:center;font-size:12px;font-weight:900;letter-spacing:.14em;color:#245bd5}h1{font-size:26px;margin:18px 0 8px}p{color:#65758c;line-height:1.55}.field{margin:16px 0}label{display:block;font-size:13px;font-weight:750;margin-bottom:7px}input{width:100%;padding:13px;border:1px solid #d7dfeb;border-radius:10px;font:inherit}button{width:100%;padding:13px 18px;border:0;border-radius:10px;background:#245bd5;color:#fff;font:inherit;font-weight:800;cursor:pointer}button:disabled{opacity:.55;cursor:wait}.status{min-height:24px;margin-top:14px;font-size:13px;color:#65758c}.status.error{color:#b42318}.status.ok{color:#137447}a{display:block;text-align:center;margin-top:16px;color:#245bd5;text-decoration:none;font-size:14px}.hint{font-size:12px;color:#65758c}
+:root{font-family:Inter,system-ui,Arial,sans-serif;color:#17243b;background:#f4f7fc}*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px}main{width:min(100%,520px);background:#fff;border:1px solid #e3eaf4;border-radius:18px;padding:26px;box-shadow:0 12px 40px #14294a12}.brand{text-align:center;font-size:12px;font-weight:900;letter-spacing:.14em;color:#245bd5}h1{font-size:26px;margin:18px 0 8px}p{color:#65758c;line-height:1.55}.field{margin:16px 0}label{display:block;font-size:13px;font-weight:750;margin-bottom:7px}input{width:100%;padding:13px;border:1px solid #d7dfeb;border-radius:10px;font:inherit}button{width:100%;padding:13px 18px;border:0;border-radius:10px;background:#245bd5;color:#fff;font:inherit;font-weight:800;cursor:pointer}button:disabled{opacity:.55;cursor:wait}.status{min-height:24px;margin-top:14px;font-size:13px;color:#65758c;line-height:1.5}.status.error{color:#b42318}.status.ok{color:#137447}.status a{font-weight:800}a{display:block;text-align:center;margin-top:16px;color:#245bd5;text-decoration:none;font-size:14px}.hint{font-size:12px;color:#65758c}
 </style>
 </head>
 <body><main>
@@ -27,20 +27,39 @@
 (()=>{
 const form=document.getElementById('signupForm'),button=document.getElementById('submitBtn'),status=document.getElementById('status');
 const db=window.supabase.createClient(window.ARLYX_SUPABASE_URL,window.ARLYX_SUPABASE_ANON_KEY);
+const showStatus=(kind,message,withLogin=false)=>{
+ status.className='status '+kind;
+ status.textContent=message;
+ if(withLogin){const link=document.createElement('a');link.href='./creator.html';link.textContent='Se connecter à mon espace créateur';status.appendChild(document.createElement('br'));status.appendChild(link)}
+};
 form.addEventListener('submit',async event=>{
-event.preventDefault();status.className='status';status.textContent='';
-const email=document.getElementById('email').value.trim(),password=document.getElementById('password').value,confirm=document.getElementById('confirmPassword').value;
-if(password!==confirm){status.className='status error';status.textContent='Les deux mots de passe ne correspondent pas.';return}
-button.disabled=true;button.textContent='Création du compte…';
-try{
-const emailRedirectTo=new URL('./creator.html',window.location.href).toString();
-const {data,error}=await db.auth.signUp({email,password,options:{emailRedirectTo}});
-if(error)throw error;
-status.className='status ok';
-status.textContent=data.session?'Compte créé. Tu peux accéder à ton espace créateur.':'Compte créé. Vérifie ta boîte e-mail et clique sur le lien de confirmation. Tu pourras ensuite te connecter à ton espace créateur.';
-if(data.session){form.hidden=true;const link=document.createElement('a');link.href='./creator.html';link.textContent='Ouvrir mon espace créateur';status.appendChild(document.createElement('br'));status.appendChild(link)}
-}catch(error){status.className='status error';status.textContent=error?.message||'Impossible de créer le compte. Réessaie.'}
-finally{button.disabled=false;button.textContent='Créer mon compte'}
+ event.preventDefault();status.className='status';status.textContent='';
+ const email=document.getElementById('email').value.trim(),password=document.getElementById('password').value,confirm=document.getElementById('confirmPassword').value;
+ if(password!==confirm){showStatus('error','Les deux mots de passe ne correspondent pas.');return}
+ button.disabled=true;button.textContent='Création du compte…';
+ try{
+  const emailRedirectTo=new URL('./creator.html',window.location.href).toString();
+  const {data,error}=await db.auth.signUp({email,password,options:{emailRedirectTo}});
+  if(error)throw error;
+  // With email confirmations enabled, Supabase returns an empty identities
+  // array when this email is already registered (to avoid duplicate signup).
+  if(data.user && Array.isArray(data.user.identities) && data.user.identities.length===0){
+   showStatus('error','Cette adresse e-mail possède déjà un compte créateur. Connecte-toi avec ton compte existant.',true);
+   return;
+  }
+  if(data.session){
+   showStatus('ok','Compte créé et session ouverte. Tu peux accéder à ton espace créateur.');
+   form.hidden=true;
+   const link=document.createElement('a');link.href='./creator.html';link.textContent='Ouvrir mon espace créateur';status.appendChild(document.createElement('br'));status.appendChild(link);
+  }else{
+   showStatus('ok','Demande d’inscription acceptée par Supabase. Un e-mail de confirmation doit être envoyé à '+email+'. Vérifie aussi les courriers indésirables. Si rien n’arrive, réessaie plus tard ou contacte le support.');
+  }
+ }catch(error){
+  const message=error?.message||'Erreur inconnue.';
+  showStatus('error','Inscription impossible : '+message+' Aucun e-mail de confirmation n’a été confirmé comme envoyé. Vérifie les informations et réessaie.');
+ }finally{
+  button.disabled=false;button.textContent='Créer mon compte';
+ }
 });
 })();
 </script></body></html>
