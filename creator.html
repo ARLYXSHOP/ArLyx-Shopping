@@ -60,6 +60,14 @@ button:hover{filter:brightness(.97);transform:translateY(-1px)}
 <div class="field"><label for="bio">Présentation</label><textarea id="bio" maxlength="1500"></textarea></div>
 <div class="field"><label><input id="contactPublic" type="checkbox" style="width:auto"> Afficher mon e-mail de contact sur mon profil public</label></div>
 <button class="soft" id="saveProfile">Enregistrer le profil</button></form><div id="profileStatus" class="status"></div></section>
+<section class="card" id="creatorPerformanceSection"><h2>Performances de ma boutique</h2><p class="muted">Indicateurs calculés à partir de tes produits et des ventes confirmées enregistrées. Les visites et clics ne sont pas encore mesurés.</p>
+<div class="grid" id="creatorPerformanceGrid">
+<div class="note"><strong>Produits envoyés</strong><div id="perfProducts" style="font-size:25px;font-weight:900">—</div></div>
+<div class="note"><strong>Produits publiés</strong><div id="perfPublished" style="font-size:25px;font-weight:900">—</div></div>
+<div class="note"><strong>En modération</strong><div id="perfPending" style="font-size:25px;font-weight:900">—</div></div>
+<div class="note"><strong>Ventes confirmées</strong><div id="perfSales" style="font-size:25px;font-weight:900">—</div></div>
+<div class="note"><strong>Revenus créateur confirmés</strong><div id="perfRevenue" style="font-size:25px;font-weight:900">—</div></div>
+</div><p class="muted" id="performanceNote">Chargement des statistiques…</p></section>
 <section id="productSection" class="card hidden"><h2>Soumettre un produit</h2><p class="muted">Les nouveaux produits sont envoyés en modération avant leur publication.</p>
 <form id="productForm">
 <div class="grid"><div class="field"><label for="title">Titre du produit</label><input id="title" maxlength="120" required></div><div class="field"><label for="category">Catégorie</label><input id="category" maxlength="80" required></div></div>
