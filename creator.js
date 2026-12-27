@@ -12,6 +12,15 @@
    if(error)throw error;profile=data;
    if(!profile){$("sellerStatus").textContent="Profil non créé";$("sellerStatus").className="badge";$("displayName").value=user.email?.split("@")[0]||"";return}
    $("sellerStatus").textContent="Statut vendeur : "+profile.seller_status;$("sellerStatus").className="badge "+profile.seller_status;
+   const approvalNotice=$("sellerApprovalNotice");
+   if(approvalNotice){
+     const messages={
+       pending:"Ta demande de compte vendeur est en attente. Tu dois attendre la confirmation de l’administration. La création et l’envoi de produits seront accessibles après approbation.",
+       approved:"Ton compte vendeur est approuvé. Tu peux maintenant créer et soumettre des produits. Chaque produit sera ensuite vérifié par l’administration avant publication.",
+       rejected:"Ta demande de compte vendeur n’a pas été approuvée. Consulte le message de l’administration ou contacte l’assistance pour connaître la suite."
+     };
+     approvalNotice.textContent=messages[profile.seller_status]||"Ton statut vendeur est en cours de vérification. Attends la confirmation de l’administration avant de pouvoir soumettre des produits.";
+   }
    $("displayName").value=profile.display_name||"";$("bio").value=profile.bio||"";$("contactEmail").value=profile.contact_email||"";$("contactPublic").checked=!!profile.contact_public;
    $("productSection").classList.toggle("hidden",profile.seller_status!=="approved");
  }
