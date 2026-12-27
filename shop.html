@@ -1077,4 +1077,5 @@ fetch('./products.json?v=20261227-catalogue-fix1',{cache:'no-store'}).then(respo
  updateCatalogue();updateCompareTray();if(document.getElementById('cartHubView')&&!document.getElementById('cartHubView').hidden)renderShoppingList();
 }).catch(error=>{console.error('ARLYX catalogue loading error:',error);catalogueProducts=[];updateCatalogue();const status=document.getElementById('catalogueResultsStatus');if(status)status.textContent='Catalogue temporairement indisponible. Rechargez la page.'});
 </script>
+<script src="./visitor-tracker.js" defer></script>
 </body></html>
