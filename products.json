@@ -3334,11 +3334,12 @@
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "asin": null,
-    "price": null,
+    "price": 11.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "specificationsSource": "Retail product image — LEGO Creator 31173 exact set"
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Relevé Amazon.fr du 27/12/2026 pour LEGO Creator 31173, prix constaté 11,99 €",
+    "specificationsSource": "Retail product image — LEGO Creator 31173 exact set",
+    "priceSourceUrl": "https://juliensauvageot.fr/comparateur-jouet-educatif/f/construction/"
   },
   {
     "title": "LEGO Creator 3-en-1 — La tortue et la fleur de nénuphar (31377)",
@@ -3567,11 +3568,12 @@
     "asin": null,
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "price": null,
+    "price": 31.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "specificationsSource": "Sports Direct exact LEGO Creator 31166 product image"
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Brickfact — meilleure offre Amazon.fr relevée le 20/12/2026 pour LEGO Creator 31166; prix à reconfirmer au panier",
+    "specificationsSource": "Sports Direct exact LEGO Creator 31166 product image",
+    "priceSourceUrl": "https://brickfact.com/fr-fr/sets/lego-creator-le-beau-cheval-31166"
   },
   {
     "title": "LEGO Creator 3-en-1 — La console de jeu rétro (31380)",
@@ -3602,11 +3604,12 @@
     "asin": null,
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "price": null,
+    "price": 11.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "specificationsSource": "Joybuy exact LEGO Creator 31380 product image"
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Comparateur CheZEmil — meilleure offre Cdiscount relevée le 26/12/2026 pour LEGO Creator 31380",
+    "specificationsSource": "Joybuy exact LEGO Creator 31380 product image",
+    "priceSourceUrl": "https://chezemil.fr/themes-lego/lego-creator/page/2/"
   },
   {
     "title": "LEGO Editions — Cristiano Ronaldo Soccer Highlights (43012)",
