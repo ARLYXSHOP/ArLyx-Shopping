@@ -1,65 +1,21 @@
 {
-  "checkedAt": "2026-12-27T18:14:35.697Z",
+  "checkedAt": "2026-12-27T18:15:59.395Z",
   "total": 254,
   "counts": {
-    "ok": 229,
-    "http-error": 10,
-    "network-error": 2,
-    "blocked": 12,
-    "not-image": 1
+    "ok": 238,
+    "blocked": 13,
+    "http-error": 2,
+    "timeout": 1
   },
   "unavailable": [
-    {
-      "index": 30,
-      "title": "SONGMICS — penderie portable de rangement",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "application/json",
-      "finalUrl": "https://static.songmics.co.uk/fit-in/1000x1000/image/Product/UKRYG094G02/RYG094G02-2.jpg",
-      "image": "https://static.songmics.co.uk/fit-in/1000x1000/image/Product/UKRYG094G02/RYG094G02-2.jpg"
-    },
-    {
-      "index": 36,
-      "title": "VTech Peek & Turn — livre interactif d’éveil",
-      "status": "network-error",
-      "error": "fetch failed",
-      "image": "https://www.vtechkids.com/assets/data/products/%7B177B35F1-9A21-8112-E063-0A7104678112%7D/images/80-574200-Main_thumb_detail_sm.jpg"
-    },
-    {
-      "index": 46,
-      "title": "Amazon Basics — lot de 12 piles AAA rechargeables",
-      "status": "not-image",
-      "httpStatus": 200,
-      "contentType": "text/html",
-      "finalUrl": "https://www.jungle.deals/",
-      "image": "https://jungledealsblog.com/jd-images/products/B007B9NXAC-1721798761_600.jpg"
-    },
     {
       "index": 56,
       "title": "Revlon One-Step Volumiser — brosse soufflante",
       "status": "http-error",
       "httpStatus": 404,
-      "contentType": "image/svg+xml",
-      "finalUrl": "https://gzhls.at/pix/84/eb/84eb579ea817389a-l.webp",
-      "image": "https://gzhls.at/pix/84/eb/84eb579ea817389a-l.webp"
-    },
-    {
-      "index": 70,
-      "title": "Pokémon JCC — Elite Trainer Box 30th Celebration",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://www.asmodee.co.uk/cdn/shop/files/POK1010447101_3.jpg?v=1783338146&width=1214",
-      "image": "https://www.asmodee.co.uk/cdn/shop/files/POK1010447101_3.jpg?v=1783338146&width=1214"
-    },
-    {
-      "index": 84,
-      "title": "Oral-B Vitality Pro — brosse à dents électrique",
-      "status": "http-error",
-      "httpStatus": 404,
       "contentType": "text/plain",
-      "finalUrl": "https://oralb.com/en-us/sites/default/files/2022-08/vitality-pro-black.png",
-      "image": "https://oralb.com/en-us/sites/default/files/2022-08/vitality-pro-black.png"
+      "finalUrl": "https://m.media-amazon.com/images/I/91PLHXmCZgL.jpg",
+      "image": "https://m.media-amazon.com/images/I/91PLHXmCZgL.jpg"
     },
     {
       "index": 85,
@@ -71,55 +27,10 @@
       "image": "https://m.media-amazon.com/images/I/81Q8x3qPqUL._AC_SL1500_.jpg"
     },
     {
-      "index": 86,
-      "title": "WaterWipes — lingettes bébé peau sensible",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://www.waterwipes.com/dw/image/v2/BDPC_PRD/on/demandware.static/-/Sites-waterwipes-master/default/dw6f1c52c2/images/products/WW_Original_60_Wipes_Front.png?sw=800",
-      "image": "https://www.waterwipes.com/dw/image/v2/BDPC_PRD/on/demandware.static/-/Sites-waterwipes-master/default/dw6f1c52c2/images/products/WW_Original_60_Wipes_Front.png?sw=800"
-    },
-    {
-      "index": 87,
-      "title": "Hitster — jeu musical",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://jumboplay.com/cdn/shop/files/Hitster_Original_Front.png?v=1712224700&width=1200",
-      "image": "https://jumboplay.com/cdn/shop/files/Hitster_Original_Front.png?v=1712224700&width=1200"
-    },
-    {
-      "index": 88,
-      "title": "Playmobil — Grand château de princesse",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://www.playmobil.com/dw/image/v2/BBQV_PRD/on/demandware.static/-/Sites-playmobil-master-catalog/default/dw1c9e0d80/71845_product_detail.jpg?sw=1000",
-      "image": "https://www.playmobil.com/dw/image/v2/BBQV_PRD/on/demandware.static/-/Sites-playmobil-master-catalog/default/dw1c9e0d80/71845_product_detail.jpg?sw=1000"
-    },
-    {
-      "index": 142,
-      "title": "Baseus — support voiture magnétique pour smartphone",
-      "status": "network-error",
-      "error": "fetch failed",
-      "image": "https://odokit.com/cdn/shop/files/Support-telephone-magnetique-voiture-Baseus-Iphone-android.webp?v=1728882756&width=416"
-    },
-    {
-      "index": 149,
-      "title": "Philips OneBlade — lames de rechange",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://images.clasohlson.com/medias/sys_master/h81/h4d/68820534984734.jpg",
-      "image": "https://images.clasohlson.com/medias/sys_master/h81/h4d/68820534984734.jpg"
-    },
-    {
       "index": 170,
       "title": "Mattel KPop Demon Hunters — poupée Rumi HUNTR/X",
-      "status": "http-error",
-      "httpStatus": 503,
-      "contentType": "",
-      "finalUrl": "https://www.bigw.com.au/medias/sys_master/images/images/hf2/h4f/151919608954910.jpg",
+      "status": "timeout",
+      "error": "This operation was aborted",
       "image": "https://www.bigw.com.au/medias/sys_master/images/images/hf2/h4f/151919608954910.jpg"
     }
   ],
@@ -222,6 +133,15 @@
       "contentType": "text/html",
       "finalUrl": "https://lumiskin.app/_next/image/?q=75&url=https%3A%2F%2Flspassets.s3.amazonaws.com%2Fproducts%2Fe7ea0ed9580e8aab939673e4fa191d9e_thumbnail.jpg&w=3840",
       "image": "https://lumiskin.app/_next/image/?q=75&url=https%3A%2F%2Flspassets.s3.amazonaws.com%2Fproducts%2Fe7ea0ed9580e8aab939673e4fa191d9e_thumbnail.jpg&w=3840"
+    },
+    {
+      "index": 149,
+      "title": "Philips OneBlade — lames de rechange",
+      "status": "blocked",
+      "httpStatus": 403,
+      "contentType": "text/html",
+      "finalUrl": "https://pimcdn.sharafdg.com/cdn-cgi/image/width%3D600%2Cheight%3D600%2Cfit%3Dpad/images/000000000001199841_1?1703631095%3Fg=0",
+      "image": "https://pimcdn.sharafdg.com/cdn-cgi/image/width%3D600%2Cheight%3D600%2Cfit%3Dpad/images/000000000001199841_1?1703631095%3Fg=0"
     },
     {
       "index": 175,
@@ -498,11 +418,11 @@
     {
       "index": 30,
       "title": "SONGMICS — penderie portable de rangement",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "application/json",
-      "finalUrl": "https://static.songmics.co.uk/fit-in/1000x1000/image/Product/UKRYG094G02/RYG094G02-2.jpg",
-      "image": "https://static.songmics.co.uk/fit-in/1000x1000/image/Product/UKRYG094G02/RYG094G02-2.jpg"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/avif",
+      "finalUrl": "https://songmicshome.co.uk/cdn/shop/files/UKRYG094G02-1_1000x1000.jpg?v=1780556847",
+      "image": "https://songmicshome.co.uk/cdn/shop/files/UKRYG094G02-1_1000x1000.jpg?v=1780556847"
     },
     {
       "index": 31,
@@ -552,9 +472,11 @@
     {
       "index": 36,
       "title": "VTech Peek & Turn — livre interactif d’éveil",
-      "status": "network-error",
-      "error": "fetch failed",
-      "image": "https://www.vtechkids.com/assets/data/products/%7B177B35F1-9A21-8112-E063-0A7104678112%7D/images/80-574200-Main_thumb_detail_sm.jpg"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/jpeg",
+      "finalUrl": "https://cdn.vtech-store.com/cdn/10997/2026/05/02/main-VTech-Baby-Peek-and-Turn-Discovery-Book-7759085-1070.jpg",
+      "image": "https://cdn.vtech-store.com/cdn/10997/2026/05/02/main-VTech-Baby-Peek-and-Turn-Discovery-Book-7759085-1070.jpg"
     },
     {
       "index": 37,
@@ -640,11 +562,11 @@
     {
       "index": 46,
       "title": "Amazon Basics — lot de 12 piles AAA rechargeables",
-      "status": "not-image",
-      "httpStatus": 200,
-      "contentType": "text/html",
-      "finalUrl": "https://www.jungle.deals/",
-      "image": "https://jungledealsblog.com/jd-images/products/B007B9NXAC-1721798761_600.jpg"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/gif",
+      "finalUrl": "https://images-na.ssl-images-amazon.com/images/P/B007B9NXAC.01.LZZZZZZZ.jpg",
+      "image": "https://images-na.ssl-images-amazon.com/images/P/B007B9NXAC.01.LZZZZZZZ.jpg"
     },
     {
       "index": 47,
@@ -732,9 +654,9 @@
       "title": "Revlon One-Step Volumiser — brosse soufflante",
       "status": "http-error",
       "httpStatus": 404,
-      "contentType": "image/svg+xml",
-      "finalUrl": "https://gzhls.at/pix/84/eb/84eb579ea817389a-l.webp",
-      "image": "https://gzhls.at/pix/84/eb/84eb579ea817389a-l.webp"
+      "contentType": "text/plain",
+      "finalUrl": "https://m.media-amazon.com/images/I/91PLHXmCZgL.jpg",
+      "image": "https://m.media-amazon.com/images/I/91PLHXmCZgL.jpg"
     },
     {
       "index": 57,
@@ -856,11 +778,11 @@
     {
       "index": 70,
       "title": "Pokémon JCC — Elite Trainer Box 30th Celebration",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://www.asmodee.co.uk/cdn/shop/files/POK1010447101_3.jpg?v=1783338146&width=1214",
-      "image": "https://www.asmodee.co.uk/cdn/shop/files/POK1010447101_3.jpg?v=1783338146&width=1214"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/jpeg",
+      "finalUrl": "https://i.ebayimg.com/thumbs/images/g/604AAeSw2WlqsZaz/s-l500.jpg",
+      "image": "https://i.ebayimg.com/thumbs/images/g/604AAeSw2WlqsZaz/s-l500.jpg"
     },
     {
       "index": 71,
@@ -982,11 +904,11 @@
     {
       "index": 84,
       "title": "Oral-B Vitality Pro — brosse à dents électrique",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/plain",
-      "finalUrl": "https://oralb.com/en-us/sites/default/files/2022-08/vitality-pro-black.png",
-      "image": "https://oralb.com/en-us/sites/default/files/2022-08/vitality-pro-black.png"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/webp",
+      "finalUrl": "https://shop15101.sfstatic.io/upload_dir/shop/_thumbs/1-4599.w1200.jpg",
+      "image": "https://shop15101.sfstatic.io/upload_dir/shop/_thumbs/1-4599.w1200.jpg"
     },
     {
       "index": 85,
@@ -1000,29 +922,29 @@
     {
       "index": 86,
       "title": "WaterWipes — lingettes bébé peau sensible",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://www.waterwipes.com/dw/image/v2/BDPC_PRD/on/demandware.static/-/Sites-waterwipes-master/default/dw6f1c52c2/images/products/WW_Original_60_Wipes_Front.png?sw=800",
-      "image": "https://www.waterwipes.com/dw/image/v2/BDPC_PRD/on/demandware.static/-/Sites-waterwipes-master/default/dw6f1c52c2/images/products/WW_Original_60_Wipes_Front.png?sw=800"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/avif",
+      "finalUrl": "https://i5.walmartimages.com/seo/WaterWipes-Original-99-9-Water-Based-Baby-Wipes-Unscented-1-Resealable-Pack-60-Wipes-Pack-of-4_a68259e5-0f68-471a-b95d-8928d162fd53.a9a453194b5caecc89f8c4fa7b7ee9c9.jpeg?odnBg=FFFFFF&odnHeight=640&odnWidth=640",
+      "image": "https://i5.walmartimages.com/seo/WaterWipes-Original-99-9-Water-Based-Baby-Wipes-Unscented-1-Resealable-Pack-60-Wipes-Pack-of-4_a68259e5-0f68-471a-b95d-8928d162fd53.a9a453194b5caecc89f8c4fa7b7ee9c9.jpeg?odnBg=FFFFFF&odnHeight=640&odnWidth=640"
     },
     {
       "index": 87,
       "title": "Hitster — jeu musical",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://jumboplay.com/cdn/shop/files/Hitster_Original_Front.png?v=1712224700&width=1200",
-      "image": "https://jumboplay.com/cdn/shop/files/Hitster_Original_Front.png?v=1712224700&width=1200"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/webp",
+      "finalUrl": "https://www.groencentrumwitmarsum.nl/files/images/webshop/hitster-original-1100x1100-673f045b4f48b_src.webp",
+      "image": "https://www.groencentrumwitmarsum.nl/files/images/webshop/hitster-original-1100x1100-673f045b4f48b_src.webp"
     },
     {
       "index": 88,
       "title": "Playmobil — Grand château de princesse",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://www.playmobil.com/dw/image/v2/BBQV_PRD/on/demandware.static/-/Sites-playmobil-master-catalog/default/dw1c9e0d80/71845_product_detail.jpg?sw=1000",
-      "image": "https://www.playmobil.com/dw/image/v2/BBQV_PRD/on/demandware.static/-/Sites-playmobil-master-catalog/default/dw1c9e0d80/71845_product_detail.jpg?sw=1000"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/avif",
+      "finalUrl": "https://luksusbaby.kr/cdn/shop/files/888209.jpg?v=1775547400&width=1000",
+      "image": "https://luksusbaby.kr/cdn/shop/files/888209.jpg?v=1775547400&width=1000"
     },
     {
       "index": 89,
@@ -1244,7 +1166,7 @@
       "index": 113,
       "title": "Rowenta X-Force Flex 9.60 — aspirateur balai",
       "status": "ok",
-      "httpStatus": 206,
+      "httpStatus": 200,
       "contentType": "image/webp",
       "finalUrl": "https://images4.joy-sourcing.com/product/jfsintlpro-000-product/t1/4294967296/7012352/620737110580/234162/69f894f7E752fde40/42b10752b5083d5e.png.webp",
       "image": "https://images4.joy-sourcing.com/product/jfsintlpro-000-product/t1/4294967296/7012352/620737110580/234162/69f894f7E752fde40/42b10752b5083d5e.png.webp"
@@ -1504,16 +1426,18 @@
     {
       "index": 142,
       "title": "Baseus — support voiture magnétique pour smartphone",
-      "status": "network-error",
-      "error": "fetch failed",
-      "image": "https://odokit.com/cdn/shop/files/Support-telephone-magnetique-voiture-Baseus-Iphone-android.webp?v=1728882756&width=416"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/avif",
+      "finalUrl": "https://eu.baseus.com/cdn/shop/files/Baseus_PrimeTrip_C03s_Magnetic_Car_Mount_1_1200x.jpg?v=1749608353",
+      "image": "https://eu.baseus.com/cdn/shop/files/Baseus_PrimeTrip_C03s_Magnetic_Car_Mount_1_1200x.jpg?v=1749608353"
     },
     {
       "index": 143,
       "title": "Anker Soundcore Space One — casque Bluetooth",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/avif",
+      "contentType": "image/webp",
       "finalUrl": "https://cdn.shopify.com/s/files/1/0743/7769/1325/files/63fa1776-8ad3-4ad3-a54f-f4c3484cfbe7_A3035Z11_Rich_image_TD01_US_V1.png?v=1778665765&width=1600",
       "image": "https://cdn.shopify.com/s/files/1/0743/7769/1325/files/63fa1776-8ad3-4ad3-a54f-f4c3484cfbe7_A3035Z11_Rich_image_TD01_US_V1.png?v=1778665765&width=1600"
     },
@@ -1565,11 +1489,11 @@
     {
       "index": 149,
       "title": "Philips OneBlade — lames de rechange",
-      "status": "http-error",
-      "httpStatus": 404,
+      "status": "blocked",
+      "httpStatus": 403,
       "contentType": "text/html",
-      "finalUrl": "https://images.clasohlson.com/medias/sys_master/h81/h4d/68820534984734.jpg",
-      "image": "https://images.clasohlson.com/medias/sys_master/h81/h4d/68820534984734.jpg"
+      "finalUrl": "https://pimcdn.sharafdg.com/cdn-cgi/image/width%3D600%2Cheight%3D600%2Cfit%3Dpad/images/000000000001199841_1?1703631095%3Fg=0",
+      "image": "https://pimcdn.sharafdg.com/cdn-cgi/image/width%3D600%2Cheight%3D600%2Cfit%3Dpad/images/000000000001199841_1?1703631095%3Fg=0"
     },
     {
       "index": 150,
@@ -1674,7 +1598,7 @@
       "index": 161,
       "title": "LEGO Creator 3-en-1 — La console de jeu rétro (31380)",
       "status": "ok",
-      "httpStatus": 206,
+      "httpStatus": 200,
       "contentType": "image/webp",
       "finalUrl": "https://images4.joy-sourcing.com/product/jfsintlpro-000-product/t1/4294967296/6881280/61098360176445/284350/69a59dc7E04f7bc3f/42b10752b5083d5e.jpg%21q70.webp",
       "image": "https://images4.joy-sourcing.com/product/jfsintlpro-000-product/t1/4294967296/6881280/61098360176445/284350/69a59dc7E04f7bc3f/42b10752b5083d5e.jpg%21q70.webp"
@@ -1754,10 +1678,8 @@
     {
       "index": 170,
       "title": "Mattel KPop Demon Hunters — poupée Rumi HUNTR/X",
-      "status": "http-error",
-      "httpStatus": 503,
-      "contentType": "",
-      "finalUrl": "https://www.bigw.com.au/medias/sys_master/images/images/hf2/h4f/151919608954910.jpg",
+      "status": "timeout",
+      "error": "This operation was aborted",
       "image": "https://www.bigw.com.au/medias/sys_master/images/images/hf2/h4f/151919608954910.jpg"
     },
     {
