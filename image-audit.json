@@ -1,31 +1,22 @@
 {
-  "checkedAt": "2026-12-27T18:19:50.189Z",
+  "checkedAt": "2026-12-27T18:20:44.361Z",
   "total": 254,
   "counts": {
-    "ok": 252,
-    "blocked": 2
+    "ok": 253,
+    "http-error": 1
   },
-  "unavailable": [],
-  "blocked": [
+  "unavailable": [
     {
       "index": 112,
       "title": "Ninja Foodi MAX — multicuiseur",
-      "status": "blocked",
-      "httpStatus": 403,
+      "status": "http-error",
+      "httpStatus": 404,
       "contentType": "text/html",
-      "finalUrl": "https://cdn.shopify.com/s/files/1/0511/5900/7386/files/op500-n-the-box-1.jpg?v=1612761256",
-      "image": "https://cdn.shopify.com/s/files/1/0511/5900/7386/files/op500-n-the-box-1.jpg?v=1612761256"
-    },
-    {
-      "index": 143,
-      "title": "Anker Soundcore Space One — casque Bluetooth",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://cdn.shopify.com/s/files/1/0743/7769/1325/files/63fa1776-8ad3-4ad3-a54f-f4c3484cfbe7_A3035Z11_Rich_image_TD01_US_V1.png?v=1778665765&width=1600",
-      "image": "https://cdn.shopify.com/s/files/1/0743/7769/1325/files/63fa1776-8ad3-4ad3-a54f-f4c3484cfbe7_A3035Z11_Rich_image_TD01_US_V1.png?v=1778665765&width=1600"
+      "finalUrl": "https://teknikproffset.fi/img/bilder/artiklar/zoom/D10311_1.jpg?m=1738647215",
+      "image": "https://www.teknikproffset.fi/img/bilder/artiklar/zoom/D10311_1.jpg?m=1738647215"
     }
   ],
+  "blocked": [],
   "results": [
     {
       "index": 1,
@@ -149,7 +140,7 @@
       "title": "Soundcore Q20i",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/webp",
+      "contentType": "image/avif",
       "finalUrl": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/20251230-142814_3840x.png?v=1767076187",
       "image": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/20251230-142814_3840x.png?v=1767076187"
     },
@@ -184,7 +175,7 @@
       "index": 18,
       "title": "Samsung T7 SSD externe 1 To",
       "status": "ok",
-      "httpStatus": 206,
+      "httpStatus": 200,
       "contentType": "image/jpeg",
       "finalUrl": "https://productimages.hepsiburada.net/s/51/1500/11073771733042.jpg",
       "image": "https://productimages.hepsiburada.net/s/51/1500/11073771733042.jpg"
@@ -275,7 +266,7 @@
       "title": "Stanley Quencher H2.0 — gobelet isotherme 1,18 L",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/jpeg",
+      "contentType": "image/webp",
       "finalUrl": "https://static.ftshp.digital/img/p/1/2/1/4/5/0/9/1214509-full_product.jpg",
       "image": "https://static.ftshp.digital/img/p/1/2/1/4/5/0/9/1214509-full_product.jpg"
     },
@@ -392,7 +383,7 @@
       "title": "L’Oréal Paris Elseve Total Repair 5 — shampooing",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/webp",
+      "contentType": "image/jpeg",
       "finalUrl": "https://gomagcdn.ro/domains/greenonline.ro/files/product/large/Sampon-L%27Oreal-Paris-Elseve-Total-Repair-400ml-261-9257.jpg",
       "image": "https://gomagcdn.ro/domains/greenonline.ro/files/product/large/Sampon-L%27Oreal-Paris-Elseve-Total-Repair-400ml-261-9257.jpg"
     },
@@ -563,7 +554,7 @@
       "title": "Oral-B iO Series 5 — brosse à dents électrique",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/jpeg",
+      "contentType": "image/avif",
       "finalUrl": "https://i5.walmartimages.com/seo/Oral-B-iO-Series-5-Electric-Toothbrush-with-1-Brush-Head-Rechargeable-White-for-Adults-and-Children-3_df88d029-2ff1-4385-bd4b-feae400c02a1.f535ccce3f76aa3692ca95818d0f5ea1.jpeg",
       "image": "https://i5.walmartimages.com/seo/Oral-B-iO-Series-5-Electric-Toothbrush-with-1-Brush-Head-Rechargeable-White-for-Adults-and-Children-3_df88d029-2ff1-4385-bd4b-feae400c02a1.f535ccce3f76aa3692ca95818d0f5ea1.jpeg"
     },
@@ -868,8 +859,8 @@
       "index": 94,
       "title": "Legrand — Multiprise parafoudre 5 prises avec USB",
       "status": "ok",
-      "httpStatus": 200,
-      "contentType": "image/jpeg",
+      "httpStatus": 206,
+      "contentType": "image/webp",
       "finalUrl": "https://media.adeo.com/media/1592414/media.jpg?fit=bounds&format=jpg&height=3000&quality=80&width=3000",
       "image": "https://media.adeo.com/media/1592414/media.jpg?fit=bounds&format=jpg&height=3000&quality=80&width=3000"
     },
@@ -914,7 +905,7 @@
       "title": "UGREEN Nexode — chargeur USB-C 65 W",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/jpeg",
+      "contentType": "image/avif",
       "finalUrl": "https://m.magazineluiza.com.br/a-static/420x420/carregador-ugreen-nexode-65w-gan-usb-c-power-delivery-pd-3-0-quick-charge-4-0-fast-charging/deandreonline/4d5011daf6da11ee8d9d4201ac185034/d63adac4c5a916c22c016c0f540db4fc.jpeg",
       "image": "https://m.magazineluiza.com.br/a-static/420x420/carregador-ugreen-nexode-65w-gan-usb-c-power-delivery-pd-3-0-quick-charge-4-0-fast-charging/deandreonline/4d5011daf6da11ee8d9d4201ac185034/d63adac4c5a916c22c016c0f540db4fc.jpeg"
     },
@@ -1029,11 +1020,11 @@
     {
       "index": 112,
       "title": "Ninja Foodi MAX — multicuiseur",
-      "status": "blocked",
-      "httpStatus": 403,
+      "status": "http-error",
+      "httpStatus": 404,
       "contentType": "text/html",
-      "finalUrl": "https://cdn.shopify.com/s/files/1/0511/5900/7386/files/op500-n-the-box-1.jpg?v=1612761256",
-      "image": "https://cdn.shopify.com/s/files/1/0511/5900/7386/files/op500-n-the-box-1.jpg?v=1612761256"
+      "finalUrl": "https://teknikproffset.fi/img/bilder/artiklar/zoom/D10311_1.jpg?m=1738647215",
+      "image": "https://www.teknikproffset.fi/img/bilder/artiklar/zoom/D10311_1.jpg?m=1738647215"
     },
     {
       "index": 113,
@@ -1308,11 +1299,11 @@
     {
       "index": 143,
       "title": "Anker Soundcore Space One — casque Bluetooth",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://cdn.shopify.com/s/files/1/0743/7769/1325/files/63fa1776-8ad3-4ad3-a54f-f4c3484cfbe7_A3035Z11_Rich_image_TD01_US_V1.png?v=1778665765&width=1600",
-      "image": "https://cdn.shopify.com/s/files/1/0743/7769/1325/files/63fa1776-8ad3-4ad3-a54f-f4c3484cfbe7_A3035Z11_Rich_image_TD01_US_V1.png?v=1778665765&width=1600"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/avif",
+      "finalUrl": "https://cdn.shopify.com/s/files/1/0609/8154/3047/files/20230907-202756.jpg?v=1721704879",
+      "image": "https://cdn.shopify.com/s/files/1/0609/8154/3047/files/20230907-202756.jpg?v=1721704879"
     },
     {
       "index": 144,
