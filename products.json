@@ -1651,10 +1651,10 @@
   {
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "price": null,
+    "price": 99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-10",
+    "priceSource": "Prix Amazon.fr de la variante rose relevé le 10/12/2026 par Noodeals; prix à recontrôler avant achat",
     "imageStatus": "official_jbl_product_image",
     "title": "JBL Flip 7 — enceinte Bluetooth portable rose",
     "model": "JBL Flip 7",
@@ -1665,7 +1665,8 @@
     "description": "Enceinte portable JBL Flip 7 avec son JBL Pro et conception résistante à l’eau et à la poussière. Vérifiez la couleur et les accessoires sur Amazon.fr.",
     "image": "https://mm.jbl.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0951f0fa/JBL_FLIP_7_HERO_PINK_068_x1.jpg?sw=1200&sh=1200&sm=fit&sfrm=png",
     "imageSource": "JBL official product catalogue — Pink variant",
-    "amazonUrl": "https://www.amazon.fr/s?k=JBL+Flip+7&tag=noahstudio-21"
+    "amazonUrl": "https://www.amazon.fr/s?k=JBL+Flip+7&tag=noahstudio-21",
+    "priceSourceUrl": "https://noodeals.com/p/34864135-enceinte-portable-flip-7-rose-bluetooth-etanche-autonomie-16h"
   },
   {
     "addedAt": "2026-12-27",
