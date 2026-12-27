@@ -215,10 +215,10 @@
     "subcategory": "cleaning",
     "subcategoryLabel": "Nettoyage",
     "department": "Maison & quotidien",
-    "price": null,
+    "price": 189.97,
     "priceCurrency": "EUR",
-    "priceCheckedAt": "2026-10-26",
-    "priceSource": "French Amazon Marketplace comparison listing; verify at checkout; historical only — current price not verified",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Amazon.fr exact ASIN B0C8182997, 189.97 EUR offer captured 27/12/2026; seller and stock may change",
     "specifications": [
       [
         "Puissance d’aspiration",
@@ -247,7 +247,8 @@
     ],
     "specificationsSource": "https://ae.roborock.com/pages/roborock-q5-pro",
     "lastKnownPrice": 279.19,
-    "lastKnownPriceCurrency": "EUR"
+    "lastKnownPriceCurrency": "EUR",
+    "priceSourceUrl": "https://andrealolli.it/fr/produits-que-achetes/roborock-q5-pro-aspirateur-laveur-robot-et-brosse-duoroller-aspiration-5500pa-bac-poussi-re-de-770ml-r-servoir-180ml-robot-aspirateur-sans-fil-navigation-lidar-precisense-app-alexa-noir.html"
   },
   {
     "title": "Amazon Kindle 2024 — 16 Go",
