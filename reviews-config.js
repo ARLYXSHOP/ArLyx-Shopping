@@ -1,3 +1,4 @@
-// Public Supabase browser settings. The publishable key is designed for client-side use.
-window.ARLYX_SUPABASE_URL = "https://hmjwtqycfywogufvasde.supabase.co";
-window.ARLYX_SUPABASE_ANON_KEY = "sb_publishable_lFlLF24nm7A3wlYcCNxZ7g_wzLqp3z2";
+// ARLYX SHOPPING — independent Supabase project.
+// Public publishable key only; never place service-role or secret keys here.
+window.ARLYX_SUPABASE_URL = "https://rlguupvdrjmpxjdttizr.supabase.co";
+window.ARLYX_SUPABASE_ANON_KEY = "sb_publishable_0RIn9vEEKFghnmjwFmV_zg_zVMT3iWw";
