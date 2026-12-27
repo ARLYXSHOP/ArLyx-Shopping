@@ -93,10 +93,22 @@ for index, product in enumerate(products, start=1):
     if price is not None:
         try:
             numeric_price = float(price)
-            if numeric_price < 0:
+            if numeric_price <= 0:
                 raise ValueError()
         except (TypeError, ValueError):
-            report("ERROR", index, "price must be a non-negative number")
+            report("ERROR", index, "current price must be a positive number")
+    else:
+        report("WARNING", index, "no current verified price; display as unavailable until rechecked")
+
+    last_known_price = product.get("lastKnownPrice")
+    if last_known_price is not None:
+        try:
+            if float(last_known_price) <= 0:
+                raise ValueError()
+        except (TypeError, ValueError):
+            report("ERROR", index, "lastKnownPrice must be a positive number")
+        if not product.get("lastKnownPriceCurrency"):
+            report("WARNING", index, "lastKnownPriceCurrency is missing")
 
     checked = product.get("priceCheckedAt")
     if price is not None and checked:
