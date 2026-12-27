@@ -202,4 +202,36 @@ button:hover{filter:brightness(.97);transform:translateY(-1px)}
  });
  render();
 })();
-</script>\n</body></html>
+</script>\n
+<script>
+(()=> {
+ const form=document.getElementById("productForm");
+ if(!form||!window.supabase?.createClient)return;
+ const db=window.supabase.createClient(window.ARLYX_SUPABASE_URL,window.ARLYX_SUPABASE_ANON_KEY);
+ const ids=["title","category","subtitle","description","features","price","license","demo","inventory","thirdParty"];
+ let key="",timer=null;
+ const banner=document.createElement("div");
+ banner.className="note";banner.style.cssText="display:none;background:#f1f6ff;border:1px solid #d8e5ff";
+ banner.innerHTML='<strong>Brouillon sauvegardé sur cet appareil</strong><p style="margin:5px 0 10px">Un brouillon précédent est disponible. Les fichiers devront être sélectionnés à nouveau.</p><div class="row"><button type="button" class="primary" id="restoreProductDraft">Restaurer le brouillon</button><button type="button" class="soft" id="discardProductDraft">Ignorer</button></div>';
+ form.prepend(banner);
+ const read=()=>Object.fromEntries(ids.map(id=>[id,document.getElementById(id)?.value??""]));
+ const write=data=>ids.forEach(id=>{const el=document.getElementById(id);if(el&&typeof data[id]==="string")el.value=data[id]});
+ function show(message){banner.style.display="block";banner.querySelector("strong").textContent=message}
+ document.getElementById("restoreProductDraft").addEventListener("click",()=>{
+  try{const data=JSON.parse(localStorage.getItem(key)||"{}");write(data);banner.style.display="none";form.dispatchEvent(new Event("input",{bubbles:true}));}
+  catch(e){show("Impossible de restaurer ce brouillon.");}
+ });
+ document.getElementById("discardProductDraft").addEventListener("click",()=>{localStorage.removeItem(key);banner.style.display="none"});
+ function save(){if(!key)return;try{localStorage.setItem(key,JSON.stringify(read()));show("Brouillon sauvegardé automatiquement sur cet appareil");}catch(e){show("Sauvegarde locale indisponible sur ce navigateur");}}
+ form.addEventListener("input",()=>{clearTimeout(timer);timer=setTimeout(save,500)});
+ form.addEventListener("change",()=>{clearTimeout(timer);timer=setTimeout(save,250)});
+ db.auth.getSession().then(({data})=>{
+  const uid=data?.session?.user?.id;if(!uid)return;
+  key="arlyx_creator_product_draft_"+uid;
+  try{const draft=localStorage.getItem(key);if(draft){const data=JSON.parse(draft);if(data&&Object.values(data).some(v=>String(v).trim()))show("Un brouillon précédent est disponible");}}
+  catch(e){localStorage.removeItem(key)}
+ });
+ db.auth.onAuthStateChange((_event,session)=>{if(session?.user?.id)key="arlyx_creator_product_draft_"+session.user.id;else key=""});
+})();
+</script>
+\n</body></html>
