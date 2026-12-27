@@ -3608,12 +3608,12 @@
     "asin": null,
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "price": 11.99,
+    "price": 12.71,
     "priceCurrency": "EUR",
     "priceCheckedAt": "2026-12-27",
-    "priceSource": "Comparateur CheZEmil — meilleure offre Cdiscount relevée le 26/12/2026 pour LEGO Creator 31380",
+    "priceSource": "BricksValue France, Amazon.fr offer captured 27/12/2026; price may change",
     "specificationsSource": "Joybuy exact LEGO Creator 31380 product image",
-    "priceSourceUrl": "https://chezemil.fr/themes-lego/lego-creator/page/2/"
+    "priceSourceUrl": "https://bricksvalue.com/fr/promos-lego/amazon"
   },
   {
     "title": "LEGO Editions — Cristiano Ronaldo Soccer Highlights (43012)",
@@ -4314,5 +4314,153 @@
       ]
     ],
     "specificationsSource": "Anker official product documentation and Lidl France listing"
+  },
+  {
+    "title": "LEGO Creator 3-en-1 — Le dinosaure féroce (31379)",
+    "category": "entertainment",
+    "description": "Set LEGO Creator 3-en-1 31379, 283 pièces, dès 8 ans. Construisez un vélociraptor puis transformez-le en stégosaure ou ptérosaure. Les trois modèles ne se construisent pas simultanément.",
+    "image": "https://lagranderecre-lagranderecre-fr-storage.omn.proximis.com/Imagestorage/imagesSynchro/5000/5000/6789e58703a63837125679560c922c0a598eb9cd_920754_1.jpg",
+    "amazonUrl": "https://www.amazon.fr/s?k=LEGO+31379+dinosaure+feroce&tag=noahstudio-21",
+    "addedAt": "2026-12-27",
+    "badge": "JEUX & CONSTRUCTION",
+    "model": "31379",
+    "imageStatus": "exact_set_image_verified",
+    "imageSource": "La Grande Récré product listing image for LEGO 31379; product identity confirmed by official LEGO France",
+    "subcategory": "toys",
+    "subcategoryLabel": "Jeux & construction",
+    "department": "Divertissement",
+    "price": 18.99,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Smyths Toys France listing for exact LEGO Creator 31379, 18.99 EUR; price may change",
+    "priceSourceUrl": "https://www.smythstoys.com/fr/fr-fr/jouets/lego/lego-creator/c/SM13010703",
+    "specifications": [
+      [
+        "Référence",
+        "31379"
+      ],
+      [
+        "Pièces",
+        "283"
+      ],
+      [
+        "Âge recommandé",
+        "8+"
+      ],
+      [
+        "Modèles",
+        "Vélociraptor, stégosaure ou ptérosaure"
+      ]
+    ],
+    "specificationsSource": "LEGO official product information"
+  },
+  {
+    "title": "LEGO Creator 3-en-1 — Tableau floral (31390)",
+    "category": "home-living",
+    "description": "Set LEGO Creator 3-en-1 31390, 348 pièces, dès 8 ans. Construisez un tableau floral sur chevalet, un cadre photo fleuri ou un dessin de flamant rose avec palette et pinceau.",
+    "image": "https://www.lego.com/cdn/cs/set/assets/bltc1202339743b945b/blt53b23092155d2118-31390_boxprod_v39_en-us.png?dpr=1&fit=crop&height=800&quality=80&width=800",
+    "amazonUrl": "https://www.amazon.fr/s?k=LEGO+31390+tableau+floral&tag=noahstudio-21",
+    "addedAt": "2026-12-27",
+    "badge": "DÉCORATION",
+    "model": "31390",
+    "imageStatus": "official_exact_set_image",
+    "imageSource": "Official LEGO product image for set 31390",
+    "subcategory": "decor",
+    "subcategoryLabel": "Décoration",
+    "department": "Maison & quotidien",
+    "price": 19.78,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Amazon.fr offer recorded by Excalibrick on 26/12/2026; price may change",
+    "priceSourceUrl": "https://www.excalibrick.com/en/set/31390/floral-art-decor-painting",
+    "specifications": [
+      [
+        "Référence",
+        "31390"
+      ],
+      [
+        "Pièces",
+        "348"
+      ],
+      [
+        "Âge recommandé",
+        "8+"
+      ],
+      [
+        "Options de construction",
+        "Tableau floral, cadre photo, dessin de flamant rose"
+      ]
+    ],
+    "specificationsSource": "Official LEGO product page"
+  },
+  {
+    "title": "LEGO Creator 3-en-1 — Flacon de parfum au décor floral (31383)",
+    "category": "home-living",
+    "description": "Set LEGO Creator 3-en-1 31383, 286 pièces, dès 8 ans. Construisez un flacon de parfum floral puis transformez-le en deux autres décorations fleuries.",
+    "image": "https://www.lego.com/cdn/cs/set/assets/bltaf8ca7f83b8ee650/bltae9e52e993836261-31383_boxprod_v29.png",
+    "amazonUrl": "https://www.amazon.fr/s?k=LEGO+31383+flacon+parfum+floral&tag=noahstudio-21",
+    "addedAt": "2026-12-27",
+    "badge": "DÉCORATION",
+    "model": "31383",
+    "imageStatus": "official_exact_set_image",
+    "imageSource": "Official LEGO product image for set 31383",
+    "subcategory": "decor",
+    "subcategoryLabel": "Décoration",
+    "department": "Maison & quotidien",
+    "price": 20.59,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "BricksValue France comparison, Alternate offer recorded 27/12/2026; price may change",
+    "priceSourceUrl": "https://bricksvalue.com/fr/themes-lego/creator-3-in-1",
+    "specifications": [
+      [
+        "Référence",
+        "31383"
+      ],
+      [
+        "Pièces",
+        "286"
+      ],
+      [
+        "Âge recommandé",
+        "8+"
+      ]
+    ],
+    "specificationsSource": "Official LEGO product catalogue"
+  },
+  {
+    "title": "LEGO Creator 3-en-1 — Sac fashion avec rangement (31391)",
+    "category": "fashion",
+    "description": "Set LEGO Creator 3-en-1 31391, 272 pièces, dès 8 ans. Construisez un sac violet avec poignée et accessoires amovibles, puis transformez-le en deux autres modèles de rangement.",
+    "image": "https://www.lego.com/cdn/cs/set/assets/blt727d6d9fc2fad5c9/blt2a21d3800a5cad38-31391_boxprod_v39_en-us.png?dpr=1&fit=crop&height=800&quality=80&width=800",
+    "amazonUrl": "https://www.amazon.fr/s?k=LEGO+31391+sac+fashion+rangement&tag=noahstudio-21",
+    "addedAt": "2026-12-27",
+    "badge": "LOISIRS CRÉATIFS",
+    "model": "31391",
+    "imageStatus": "official_exact_set_image",
+    "imageSource": "Official LEGO product image for set 31391",
+    "subcategory": "toys",
+    "subcategoryLabel": "Jeux & construction",
+    "department": "Mode & loisirs",
+    "price": 19.78,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Brickfact France comparison, Amazon.fr offer with delivery included; checked 27/12/2026; price may change",
+    "priceSourceUrl": "https://brickfact.com/fr-fr/sets/lego-creator-sac-fashion-avec-rangement-31391",
+    "specifications": [
+      [
+        "Référence",
+        "31391"
+      ],
+      [
+        "Pièces",
+        "272"
+      ],
+      [
+        "Âge recommandé",
+        "8+"
+      ]
+    ],
+    "specificationsSource": "Official LEGO product page"
   }
 ]
