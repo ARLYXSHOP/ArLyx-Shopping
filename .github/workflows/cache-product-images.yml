@@ -1,0 +1,34 @@
+name: Cache product images locally
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/cache-product-images.js'
+      - '.github/workflows/cache-product-images.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cache-product-images
+  cancel-in-progress: false
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Download and cache all catalogue images
+        run: node scripts/cache-product-images.js
+      - name: Commit local product images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add products.json assets/product-images image-cache-report.json
+          git diff --cached --quiet || git commit -m "Cache product images locally for reliable display"
+          git pull --rebase origin main
+          git push
