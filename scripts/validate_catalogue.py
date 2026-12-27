@@ -45,8 +45,12 @@ for index, product in enumerate(products, start=1):
 
     image_url = product.get("image", "")
     image = urlparse(image_url)
-    if not valid_https_url(image_url):
-        report("ERROR", index, "image must be a valid HTTPS URL")
+    repo_root = CATALOGUE.parent
+    local_image = re.fullmatch(r"\\.?/?assets/product-images/[A-Za-z0-9._-]+\\.(?:jpe?g|png|webp|gif|avif|svg)", image_url or "", re.I)
+    local_image_path = repo_root / (image_url[2:] if image_url.startswith("./") else image_url)
+    image_is_local = bool(local_image and local_image_path.is_file() and local_image_path.stat().st_size > 0)
+    if not image_is_local and not valid_https_url(image_url):
+        report("ERROR", index, "image must be a valid HTTPS URL or an existing local product image")
 
     image_source = product.get("imageSource")
     if not isinstance(image_source, str) or not image_source.strip():
@@ -124,7 +128,7 @@ for index, product in enumerate(products, start=1):
     elif price is not None:
         report("WARNING", index, "price has no priceCheckedAt date")
 
-    if image.netloc and not any(token in image.netloc.lower() for token in ("amazon", "jbl", "anker", "sharkninja", "roborock", "kindle")):
+    if image.netloc and not image_is_local and not any(token in image.netloc.lower() for token in ("amazon", "jbl", "anker", "sharkninja", "roborock", "kindle")):
         report("WARNING", index, f"image is hosted by a third party ({image.netloc}); visually verify product and variant")
 
 for message in warnings:
