@@ -67,6 +67,7 @@ create index if not exists product_review_reports_review_created_idx
   on public.product_review_reports (review_id, created_at desc);
 
 alter table public.product_review_reports enable row level security;
+revoke all on public.product_review_reports from anon, public;
 
 drop policy if exists "Visitors can report product reviews" on public.product_review_reports;
 create policy "Visitors can report product reviews"
@@ -90,7 +91,7 @@ create table if not exists public.review_admins (
   created_at timestamptz not null default now()
 );
 alter table public.review_admins enable row level security;
-revoke all on public.review_admins from anon, authenticated;
+revoke all on public.review_admins from anon, authenticated, public;
 grant select on public.review_admins to authenticated;
 drop policy if exists "Review admins can read their own grant" on public.review_admins;
 create policy "Review admins can read their own grant"
