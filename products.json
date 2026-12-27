@@ -1311,9 +1311,9 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": "2026-12-27",
     "priceSource": "Offre Amazon.fr rapportée par Frandroid le 14/12/2026, promotion annoncée jusqu'au 29/12/2026; vérifier la configuration à l'achat",
-    "imageStatus": "product_image_matched",
-    "imageSource": "https://www.bigw.com.au/product/kindle-paperwhite-2024-16gb-black/p/6023679",
-    "image": "https://www.bigw.com.au/medias/sys_master/images/images/h54/h94/85360867672094.jpg",
+    "imageStatus": "verified_frandroid_product_photo_2024",
+    "imageSource": "https://www.frandroid.com/produits/liseuses/amazon/2376084-amazon-kindle-paperwhite-2024/actus",
+    "image": "https://c0.lestechnophiles.com/images.frandroid.com/wp-content/uploads/2024/10/amazon-kindle-paperwhite-2024-frandroid-2024-300x300.png?key=3fc84bac&resize=290%2C290",
     "priceSourceUrl": "https://www.frandroid.com/bons-plans/3363531_apres-la-hausse-amazon-refait-enfin-chuter-le-prix-de-sa-liseuse-phare-la-kindle-paperwhite-2024"
   },
   {
