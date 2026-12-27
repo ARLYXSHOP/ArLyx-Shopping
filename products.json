@@ -630,8 +630,9 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "verified_match",
+    "imageSource": "https://www.sharkninja.fr/machine-a-glace-ninja-creami-7-en-1---gris/NC302EU.html",
+    "image": "https://assets.sharkninja.com/image/upload/dpr_1.0%2Cf_auto%2Cq_60/v1/Spain/PDP/Ninja/Ice%20Cream%20NC302EU/01.%20Parent%20NC302EU/Highlights/Ninja-NC300EU-ES-Creami-3-tarrinas-incluidas2?_i=AH"
   },
   {
     "title": "Moulinex Easy Fry",
