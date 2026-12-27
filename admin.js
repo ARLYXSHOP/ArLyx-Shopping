@@ -123,6 +123,38 @@
    $("orderTotal").textContent=orders.length;
  }
 
+
+ async function renderTraffic(){
+   reset();$("sectionTitle").textContent="Audience du site";
+   const wrap=el("div","grid");
+   const summary=el("div","stats");
+   const addStat=(label,value)=>{const box=el("div","stat");box.append(el("b","",String(value??0)),el("span","",label));summary.append(box)};
+   wrap.append(summary);
+   const daily=el("article","card");daily.append(el("h3","","Visites des 7 derniers jours"));
+   const dailyList=el("div","grid");daily.append(dailyList);wrap.append(daily);
+   const sources=el("article","card");sources.append(el("h3","","Origine des visiteurs (30 jours)"));
+   const sourceList=el("div","grid");sources.append(sourceList);wrap.append(sources);
+   const privacy=el("p","meta","Mesure anonyme : aucun nom, e-mail ni adresse IP n'est enregistré. Un identifiant aléatoire permet d'estimer les visiteurs uniques sur leur navigateur.");
+   wrap.append(privacy);$("content").append(wrap);
+   msg("status","Chargement des statistiques de fréquentation…");
+   const {data,error}=await db.rpc("admin_get_site_traffic");
+   if(error)throw error;
+   const d=data||{};
+   addStat("Visiteurs uniques (total)",d.unique_visitors||0);
+   addStat("Pages vues (total)",d.total_pageviews||0);
+   addStat("Visiteurs aujourd'hui",d.today_visitors||0);
+   addStat("Pages vues aujourd'hui",d.today_pageviews||0);
+   addStat("Visiteurs sur 7 jours",d.week_visitors||0);
+   addStat("Pages vues sur 7 jours",d.week_pageviews||0);
+   const days=Array.isArray(d.daily)?d.daily:[];
+   if(!days.length)dailyList.append(el("div","empty","Aucune visite enregistrée pour le moment. Les premières statistiques apparaîtront après les prochaines visites."));
+   else days.forEach(x=>{const row=el("div","card-head");row.append(el("strong","",new Date(x.day+"T12:00:00").toLocaleDateString("fr-FR",{weekday:"short",day:"2-digit",month:"short"})),el("span","meta",String(x.visitors)+" visiteurs · "+String(x.visits)+" pages vues"));dailyList.append(row)});
+   const src=Array.isArray(d.sources)?d.sources:[];
+   if(!src.length)sourceList.append(el("div","empty","Les sources de trafic apparaîtront dès que des visiteurs arriveront depuis d'autres sites."));
+   else src.forEach(x=>{const row=el("div","card-head");row.append(el("strong","",x.source),el("span","meta",String(x.visits)+" visites"));sourceList.append(row)});
+   msg("status","Statistiques actualisées · "+date(new Date().toISOString()));
+ }
+
  async function renderFinances(){
    reset();$("sectionTitle").textContent="Finances";
    const wrap=el("div","grid");
@@ -193,7 +225,7 @@
    msg("status","Chargement des données…");
    await Promise.all([loadProducts(),loadCustomers(),loadOrders()]);
    await refreshStats();
-   await ({products:renderProducts,customers:renderCustomers,sellers:renderSellerApplications,orders:renderOrders,finances:renderFinances}[view])();
+   await ({products:renderProducts,customers:renderCustomers,sellers:renderSellerApplications,orders:renderOrders,finances:renderFinances,traffic:renderTraffic}[view])();
    msg("status","Données actualisées · "+date(new Date().toISOString()));
  }
  async function openDashboard(session){
@@ -209,7 +241,7 @@
  });
  $("logout").onclick=async()=>{await db.auth.signOut();sessionUser=null;$("dashboard").classList.add("hidden");$("loginPanel").classList.remove("hidden");msg("loginStatus","Déconnecté.")};
  $("refresh").onclick=()=>load().catch(e=>msg("status",err(e),true));
- $("tabs").addEventListener("click",e=>{const b=e.target.closest("[data-view]");if(!b)return;view=b.dataset.view;document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t===b));({products:renderProducts,customers:renderCustomers,sellers:renderSellerApplications,orders:renderOrders,finances:renderFinances}[view])().catch(e=>msg("status",err(e),true));$("sectionTitle").textContent=({products:"Modération des produits",customers:"Utilisateurs",sellers:"Demandes créateurs",orders:"Ventes & commandes",finances:"Finances"})[view]});
+ $("tabs").addEventListener("click",e=>{const b=e.target.closest("[data-view]");if(!b)return;view=b.dataset.view;document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t===b));({products:renderProducts,customers:renderCustomers,sellers:renderSellerApplications,orders:renderOrders,finances:renderFinances,traffic:renderTraffic}[view])().catch(e=>msg("status",err(e),true));$("sectionTitle").textContent=({products:"Modération des produits",customers:"Utilisateurs",sellers:"Demandes créateurs",orders:"Ventes & commandes",finances:"Finances",traffic:"Audience du site"})[view]});
  db.auth.getSession().then(({data})=>{if(data.session)openDashboard(data.session)});
  db.auth.onAuthStateChange((_event,session)=>{if(!session){sessionUser=null;$("dashboard").classList.add("hidden");$("loginPanel").classList.remove("hidden")}});
 })();
