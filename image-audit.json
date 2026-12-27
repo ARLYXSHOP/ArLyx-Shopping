@@ -1,21 +1,33 @@
 {
-  "checkedAt": "2026-12-27T18:17:04.653Z",
+  "checkedAt": "2026-12-27T18:17:39.530Z",
   "total": 254,
   "counts": {
-    "ok": 241,
-    "blocked": 13
+    "ok": 247,
+    "blocked": 5,
+    "http-error": 1,
+    "not-image": 1
   },
-  "unavailable": [],
-  "blocked": [
+  "unavailable": [
     {
-      "index": 41,
-      "title": "L’Oréal Paris Elseve Total Repair 5 — shampooing",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://benu.rs/data/images/product-640x640-webp/6/4_38256.webp",
-      "image": "https://benu.rs/data/images/product-640x640-webp/6/4_38256.webp"
+      "index": 114,
+      "title": "Vileda Turbo — système de nettoyage à pédale",
+      "status": "http-error",
+      "httpStatus": 404,
+      "contentType": "text/plain",
+      "finalUrl": "https://a.allegroimg.com/original/114be5/c4e3b38e492ab3bae2f076e2f0d6/Wiadro-i-mop-obrotowy-sznurkowy-Vileda-TURBO-2w1",
+      "image": "https://a.allegroimg.com/original/114be5/c4e3b38e492ab3bae2f076e2f0d6/Wiadro-i-mop-obrotowy-sznurkowy-Vileda-TURBO-2w1"
     },
+    {
+      "index": 134,
+      "title": "La Roche-Posay Effaclar — gel moussant",
+      "status": "not-image",
+      "httpStatus": 206,
+      "contentType": "binary/octet-stream",
+      "finalUrl": "https://lspassets.s3.amazonaws.com/products/e7ea0ed9580e8aab939673e4fa191d9e_thumbnail.jpg",
+      "image": "https://lspassets.s3.amazonaws.com/products/e7ea0ed9580e8aab939673e4fa191d9e_thumbnail.jpg"
+    }
+  ],
+  "blocked": [
     {
       "index": 64,
       "title": "Speedbac — jeu de société",
@@ -24,24 +36,6 @@
       "contentType": "text/html",
       "finalUrl": "https://lilleauxjouets.com/11452-large_default/speedbac-jeu-de-societe-rapide-et-delirant-2-a-7-joueurs-famille-et-amis-fabrique-en-france.jpg",
       "image": "https://lilleauxjouets.com/11452-large_default/speedbac-jeu-de-societe-rapide-et-delirant-2-a-7-joueurs-famille-et-amis-fabrique-en-france.jpg"
-    },
-    {
-      "index": 75,
-      "title": "Sony WH-CH720N — casque Bluetooth à réduction de bruit",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "application/xml",
-      "finalUrl": "https://www.sony.com/image/5d02da5df552836db894cead1ed8d6e8?fmt=pjpeg&wid=330&bgcolor=FFFFFF&bgc=FFFFFF",
-      "image": "https://www.sony.com/image/5d02da5df552836db894cead1ed8d6e8?fmt=pjpeg&wid=330&bgcolor=FFFFFF&bgc=FFFFFF"
-    },
-    {
-      "index": 77,
-      "title": "Garmin vívoactive 5 — montre connectée",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://www.beattys.ie/cdn/shop/files/garmin-vivoactive-5-slate1-682026.webp?v=1730514399",
-      "image": "https://www.beattys.ie/cdn/shop/files/garmin-vivoactive-5-slate1-682026.webp?v=1730514399"
     },
     {
       "index": 81,
@@ -62,15 +56,6 @@
       "image": "https://www.delonghi.com/medias/EN80-B-0132201200-0000-2000x2000.png?context=bWFzdGVyfGltYWdlc3wzNjA4ODF8aW1hZ2UvcG5nfGFEZzBMMmhoWkM4eE5qYzFOakl5T1RZMk1qQXlOQzh4TkRneVh6QXhNekl5TWpBeE1qQXdYekF3TURBdWNHNW58YzBkYjVhZjE2OTc3YjU0YzM5N2JkMTI4YjI1ZGE1YjVjOTk4NTQwMDI0ZTI2N2Q4M2M2NjY1MmY4MjI4YQ"
     },
     {
-      "index": 83,
-      "title": "Moulinex Easy Fry Dual XXL — friteuse sans huile",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "",
-      "finalUrl": "https://www.moulinex.fr/medias/?context=bWFzdGVyfHJvb3R8MTQ1MDAwfGltYWdlL2pwZWd8YURrMkwyZzJZaTh4TkRVMk1qazVNVFl5T1RreU1pOHhOelV5T0RFMU5qRXdOemN1YW5Cbnw1OTYwNDcxM2Y5OTU5NDAzMjBhYWE3ODQyYzJmM2QwN2U0NmU2NDQwMzQ3MmZlOTM1NjYxNmRhZWM3Zjk5",
-      "image": "https://www.moulinex.fr/medias/?context=bWFzdGVyfHJvb3R8MTQ1MDAwfGltYWdlL2pwZWd8YURrMkwyZzJZaTh4TkRVMk1qazVNVFl5T1RreU1pOHhOelV5T0RFMU5qRXdOemN1YW5Cbnw1OTYwNDcxM2Y5OTU5NDAzMjBhYWE3ODQyYzJmM2QwN2U0NmU2NDQwMzQ3MmZlOTM1NjYxNmRhZWM3Zjk5"
-    },
-    {
       "index": 112,
       "title": "Ninja Foodi MAX — multicuiseur",
       "status": "blocked",
@@ -80,15 +65,6 @@
       "image": "https://ninjakitchen.it/INTERSHOP/static/WFS/SharkNinja-IT-Site/ninjait/SharkNinja/de_DE/L/L-OP500EU-506x506/OP500EU_Front-506x506.jpg"
     },
     {
-      "index": 114,
-      "title": "Vileda Turbo — système de nettoyage à pédale",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://media.prod.bunnings.com.au/api/public/content/df7295bb0f2c4b149d7dd32cd570c80a?v=3cdf1dcc",
-      "image": "https://media.prod.bunnings.com.au/api/public/content/df7295bb0f2c4b149d7dd32cd570c80a?v=3cdf1dcc"
-    },
-    {
       "index": 126,
       "title": "Maped Creativ — coffret loisirs créatifs enfant",
       "status": "blocked",
@@ -96,33 +72,6 @@
       "contentType": "text/html",
       "finalUrl": "https://i.actva.cz/i/1/1/41d/5241d/710x544/lO9w05_710x543_6f431d443e74f04a.jpg",
       "image": "https://i.actva.cz/i/1/1/41d/5241d/710x544/lO9w05_710x543_6f431d443e74f04a.jpg"
-    },
-    {
-      "index": 134,
-      "title": "La Roche-Posay Effaclar — gel moussant",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://lumiskin.app/_next/image/?q=75&url=https%3A%2F%2Flspassets.s3.amazonaws.com%2Fproducts%2Fe7ea0ed9580e8aab939673e4fa191d9e_thumbnail.jpg&w=3840",
-      "image": "https://lumiskin.app/_next/image/?q=75&url=https%3A%2F%2Flspassets.s3.amazonaws.com%2Fproducts%2Fe7ea0ed9580e8aab939673e4fa191d9e_thumbnail.jpg&w=3840"
-    },
-    {
-      "index": 149,
-      "title": "Philips OneBlade — lames de rechange",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://pimcdn.sharafdg.com/cdn-cgi/image/width%3D600%2Cheight%3D600%2Cfit%3Dpad/images/000000000001199841_1?1703631095%3Fg=0",
-      "image": "https://pimcdn.sharafdg.com/cdn-cgi/image/width%3D600%2Cheight%3D600%2Cfit%3Dpad/images/000000000001199841_1?1703631095%3Fg=0"
-    },
-    {
-      "index": 175,
-      "title": "Speed Bac — jeu d’ambiance et de lettres",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://www.clubjouet.com/PREXTRA/docs/143PIX1169.jpg",
-      "image": "https://www.clubjouet.com/PREXTRA/docs/143PIX1169.jpg"
     }
   ],
   "results": [
@@ -248,7 +197,7 @@
       "title": "Soundcore Q20i",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/webp",
+      "contentType": "image/avif",
       "finalUrl": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/20251230-142814_3840x.png?v=1767076187",
       "image": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/20251230-142814_3840x.png?v=1767076187"
     },
@@ -283,7 +232,7 @@
       "index": 18,
       "title": "Samsung T7 SSD externe 1 To",
       "status": "ok",
-      "httpStatus": 200,
+      "httpStatus": 206,
       "contentType": "image/jpeg",
       "finalUrl": "https://productimages.hepsiburada.net/s/51/1500/11073771733042.jpg",
       "image": "https://productimages.hepsiburada.net/s/51/1500/11073771733042.jpg"
@@ -489,11 +438,11 @@
     {
       "index": 41,
       "title": "L’Oréal Paris Elseve Total Repair 5 — shampooing",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://benu.rs/data/images/product-640x640-webp/6/4_38256.webp",
-      "image": "https://benu.rs/data/images/product-640x640-webp/6/4_38256.webp"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/jpeg",
+      "finalUrl": "https://gomagcdn.ro/domains/greenonline.ro/files/product/large/Sampon-L%27Oreal-Paris-Elseve-Total-Repair-400ml-261-9257.jpg",
+      "image": "https://gomagcdn.ro/domains/greenonline.ro/files/product/large/Sampon-L%27Oreal-Paris-Elseve-Total-Repair-400ml-261-9257.jpg"
     },
     {
       "index": 42,
@@ -662,7 +611,7 @@
       "title": "Oral-B iO Series 5 — brosse à dents électrique",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/jpeg",
+      "contentType": "image/avif",
       "finalUrl": "https://i5.walmartimages.com/seo/Oral-B-iO-Series-5-Electric-Toothbrush-with-1-Brush-Head-Rechargeable-White-for-Adults-and-Children-3_df88d029-2ff1-4385-bd4b-feae400c02a1.f535ccce3f76aa3692ca95818d0f5ea1.jpeg",
       "image": "https://i5.walmartimages.com/seo/Oral-B-iO-Series-5-Electric-Toothbrush-with-1-Brush-Head-Rechargeable-White-for-Adults-and-Children-3_df88d029-2ff1-4385-bd4b-feae400c02a1.f535ccce3f76aa3692ca95818d0f5ea1.jpeg"
     },
@@ -795,11 +744,11 @@
     {
       "index": 75,
       "title": "Sony WH-CH720N — casque Bluetooth à réduction de bruit",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "application/xml",
-      "finalUrl": "https://www.sony.com/image/5d02da5df552836db894cead1ed8d6e8?fmt=pjpeg&wid=330&bgcolor=FFFFFF&bgc=FFFFFF",
-      "image": "https://www.sony.com/image/5d02da5df552836db894cead1ed8d6e8?fmt=pjpeg&wid=330&bgcolor=FFFFFF&bgc=FFFFFF"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/jpeg",
+      "finalUrl": "https://ee-emma.s3.us-east-1.amazonaws.com/ebay/WHCH720NB/207858.jpg",
+      "image": "https://ee-emma.s3.us-east-1.amazonaws.com/ebay/WHCH720NB/207858.jpg"
     },
     {
       "index": 76,
@@ -813,11 +762,11 @@
     {
       "index": 77,
       "title": "Garmin vívoactive 5 — montre connectée",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://www.beattys.ie/cdn/shop/files/garmin-vivoactive-5-slate1-682026.webp?v=1730514399",
-      "image": "https://www.beattys.ie/cdn/shop/files/garmin-vivoactive-5-slate1-682026.webp?v=1730514399"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/webp",
+      "finalUrl": "https://cdn11.bigcommerce.com/s-8ek7z3h3jn/images/stencil/1280x1280/products/10603/64063/garmin-vivoactive-5-smartwatch-slate-or-010-02862-10__88429.1741947187.jpg?c=1%3Fimbypass%3Don",
+      "image": "https://cdn11.bigcommerce.com/s-8ek7z3h3jn/images/stencil/1280x1280/products/10603/64063/garmin-vivoactive-5-smartwatch-slate-or-010-02862-10__88429.1741947187.jpg?c=1%3Fimbypass%3Don"
     },
     {
       "index": 78,
@@ -867,11 +816,11 @@
     {
       "index": 83,
       "title": "Moulinex Easy Fry Dual XXL — friteuse sans huile",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "",
-      "finalUrl": "https://www.moulinex.fr/medias/?context=bWFzdGVyfHJvb3R8MTQ1MDAwfGltYWdlL2pwZWd8YURrMkwyZzJZaTh4TkRVMk1qazVNVFl5T1RreU1pOHhOelV5T0RFMU5qRXdOemN1YW5Cbnw1OTYwNDcxM2Y5OTU5NDAzMjBhYWE3ODQyYzJmM2QwN2U0NmU2NDQwMzQ3MmZlOTM1NjYxNmRhZWM3Zjk5",
-      "image": "https://www.moulinex.fr/medias/?context=bWFzdGVyfHJvb3R8MTQ1MDAwfGltYWdlL2pwZWd8YURrMkwyZzJZaTh4TkRVMk1qazVNVFl5T1RreU1pOHhOelV5T0RFMU5qRXdOemN1YW5Cbnw1OTYwNDcxM2Y5OTU5NDAzMjBhYWE3ODQyYzJmM2QwN2U0NmU2NDQwMzQ3MmZlOTM1NjYxNmRhZWM3Zjk5"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/png",
+      "finalUrl": "https://www.facilitea.com/on/demandware.static/-/Sites-promocaixa-m-catalog/default/dwdb90c2a0/hogar/pequenoelectrodomesticos/121-4007912/121-4007912_02.png",
+      "image": "https://www.facilitea.com/on/demandware.static/-/Sites-promocaixa-m-catalog/default/dwdb90c2a0/hogar/pequenoelectrodomesticos/121-4007912/121-4007912_02.png"
     },
     {
       "index": 84,
@@ -940,7 +889,7 @@
       "index": 91,
       "title": "Aquabeads — Atelier d’initiation",
       "status": "ok",
-      "httpStatus": 200,
+      "httpStatus": 206,
       "contentType": "image/jpeg",
       "finalUrl": "https://cdn.auchan.fr/media/9aab277c-d7db-4836-b47d-4ef389fdfcc5_2048x2048/B2CD/?height=1200&width=1200",
       "image": "https://cdn.auchan.fr/media/9aab277c-d7db-4836-b47d-4ef389fdfcc5_2048x2048/B2CD/?height=1200&width=1200"
@@ -967,8 +916,8 @@
       "index": 94,
       "title": "Legrand — Multiprise parafoudre 5 prises avec USB",
       "status": "ok",
-      "httpStatus": 200,
-      "contentType": "image/jpeg",
+      "httpStatus": 206,
+      "contentType": "image/webp",
       "finalUrl": "https://media.adeo.com/media/1592414/media.jpg?fit=bounds&format=jpg&height=3000&quality=80&width=3000",
       "image": "https://media.adeo.com/media/1592414/media.jpg?fit=bounds&format=jpg&height=3000&quality=80&width=3000"
     },
@@ -1013,7 +962,7 @@
       "title": "UGREEN Nexode — chargeur USB-C 65 W",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/avif",
+      "contentType": "image/jpeg",
       "finalUrl": "https://m.magazineluiza.com.br/a-static/420x420/carregador-ugreen-nexode-65w-gan-usb-c-power-delivery-pd-3-0-quick-charge-4-0-fast-charging/deandreonline/4d5011daf6da11ee8d9d4201ac185034/d63adac4c5a916c22c016c0f540db4fc.jpeg",
       "image": "https://m.magazineluiza.com.br/a-static/420x420/carregador-ugreen-nexode-65w-gan-usb-c-power-delivery-pd-3-0-quick-charge-4-0-fast-charging/deandreonline/4d5011daf6da11ee8d9d4201ac185034/d63adac4c5a916c22c016c0f540db4fc.jpeg"
     },
@@ -1146,11 +1095,11 @@
     {
       "index": 114,
       "title": "Vileda Turbo — système de nettoyage à pédale",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://media.prod.bunnings.com.au/api/public/content/df7295bb0f2c4b149d7dd32cd570c80a?v=3cdf1dcc",
-      "image": "https://media.prod.bunnings.com.au/api/public/content/df7295bb0f2c4b149d7dd32cd570c80a?v=3cdf1dcc"
+      "status": "http-error",
+      "httpStatus": 404,
+      "contentType": "text/plain",
+      "finalUrl": "https://a.allegroimg.com/original/114be5/c4e3b38e492ab3bae2f076e2f0d6/Wiadro-i-mop-obrotowy-sznurkowy-Vileda-TURBO-2w1",
+      "image": "https://a.allegroimg.com/original/114be5/c4e3b38e492ab3bae2f076e2f0d6/Wiadro-i-mop-obrotowy-sznurkowy-Vileda-TURBO-2w1"
     },
     {
       "index": 115,
@@ -1326,11 +1275,11 @@
     {
       "index": 134,
       "title": "La Roche-Posay Effaclar — gel moussant",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://lumiskin.app/_next/image/?q=75&url=https%3A%2F%2Flspassets.s3.amazonaws.com%2Fproducts%2Fe7ea0ed9580e8aab939673e4fa191d9e_thumbnail.jpg&w=3840",
-      "image": "https://lumiskin.app/_next/image/?q=75&url=https%3A%2F%2Flspassets.s3.amazonaws.com%2Fproducts%2Fe7ea0ed9580e8aab939673e4fa191d9e_thumbnail.jpg&w=3840"
+      "status": "not-image",
+      "httpStatus": 206,
+      "contentType": "binary/octet-stream",
+      "finalUrl": "https://lspassets.s3.amazonaws.com/products/e7ea0ed9580e8aab939673e4fa191d9e_thumbnail.jpg",
+      "image": "https://lspassets.s3.amazonaws.com/products/e7ea0ed9580e8aab939673e4fa191d9e_thumbnail.jpg"
     },
     {
       "index": 135,
@@ -1409,7 +1358,7 @@
       "title": "Anker Soundcore Space One — casque Bluetooth",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/webp",
+      "contentType": "image/avif",
       "finalUrl": "https://cdn.shopify.com/s/files/1/0743/7769/1325/files/63fa1776-8ad3-4ad3-a54f-f4c3484cfbe7_A3035Z11_Rich_image_TD01_US_V1.png?v=1778665765&width=1600",
       "image": "https://cdn.shopify.com/s/files/1/0743/7769/1325/files/63fa1776-8ad3-4ad3-a54f-f4c3484cfbe7_A3035Z11_Rich_image_TD01_US_V1.png?v=1778665765&width=1600"
     },
@@ -1461,11 +1410,11 @@
     {
       "index": 149,
       "title": "Philips OneBlade — lames de rechange",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://pimcdn.sharafdg.com/cdn-cgi/image/width%3D600%2Cheight%3D600%2Cfit%3Dpad/images/000000000001199841_1?1703631095%3Fg=0",
-      "image": "https://pimcdn.sharafdg.com/cdn-cgi/image/width%3D600%2Cheight%3D600%2Cfit%3Dpad/images/000000000001199841_1?1703631095%3Fg=0"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/webp",
+      "finalUrl": "https://cdn.leroymerlin.com.br/products/lamina_philips_oneblade_qp210_50_1566834405_2e5d_600x600.jpg",
+      "image": "https://cdn.leroymerlin.com.br/products/lamina_philips_oneblade_qp210_50_1566834405_2e5d_600x600.jpg"
     },
     {
       "index": 150,
@@ -1552,7 +1501,7 @@
       "index": 159,
       "title": "VTech Pat’ Patrouille — Stella interactive Mission sauvetage",
       "status": "ok",
-      "httpStatus": 206,
+      "httpStatus": 200,
       "contentType": "image/jpeg",
       "finalUrl": "https://www.rossy.ca/media/A2W/products/vtech-pat-patrouille-stella-interactive-mission-securite-edition-francaise-83244-1.jpg",
       "image": "https://www.rossy.ca/media/A2W/products/vtech-pat-patrouille-stella-interactive-mission-securite-edition-francaise-83244-1.jpg"
@@ -1695,11 +1644,11 @@
     {
       "index": 175,
       "title": "Speed Bac — jeu d’ambiance et de lettres",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://www.clubjouet.com/PREXTRA/docs/143PIX1169.jpg",
-      "image": "https://www.clubjouet.com/PREXTRA/docs/143PIX1169.jpg"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/avif",
+      "finalUrl": "https://www.lavantgardiste.com/cdn/shop/files/speedbac-jeu-d-ambiance-rapide-et-dejante-1.jpg?v=1693906040",
+      "image": "https://www.lavantgardiste.com/cdn/shop/files/speedbac-jeu-d-ambiance-rapide-et-dejante-1.jpg?v=1693906040"
     },
     {
       "index": 176,
