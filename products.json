@@ -260,7 +260,7 @@
     "category": "entertainment",
     "description": "Liseuse Kindle compacte de génération 2024 avec 16 Go de stockage. Comparez les coloris, la présence de publicités et les conditions de livraison sur Amazon.",
     "image": "./assets/product-images/006-amazon-kindle-2024-16-go.avif",
-    "amazonUrl": "https://www.amazon.fr/s?k=Kindle+2024+16+Go&tag=noahstudio-21",
+    "amazonUrl": "https://www.amazon.fr/dp/B0CP31T5M6?tag=noahstudio-21",
     "addedAt": "2026-12-25",
     "badge": "LECTURE",
     "model": "Kindle 2024 16 Go",
@@ -303,7 +303,10 @@
     "lastKnownPrice": 109.99,
     "lastKnownPriceCurrency": "EUR",
     "priceSourceUrl": "https://vraisdeals.fr/d/kindle-nouvelle-generation-ecran-6-xsuzj3f5q",
-    "imageCachedAt": "2026-12-27T18:57:34.351Z"
+    "imageCachedAt": "2026-12-27T18:57:34.351Z",
+    "asin": "B0CP31T5M6",
+    "amazonLinkStatus": "direct_asin_verified",
+    "amazonAsinSource": "Verified product identity using matching product model and independent Amazon catalogue references."
   },
   {
     "title": "Nintendo Switch 2 — console hybride",
@@ -352,7 +355,7 @@
     "category": "home-living",
     "description": "Set LEGO Botanicals Orchidée à construire et à exposer comme décoration intérieure. Vérifiez le numéro de set, le nombre de pièces et la disponibilité sur Amazon.",
     "image": "./assets/product-images/009-lego-botanicals-orchidee-10311.avif",
-    "amazonUrl": "https://www.amazon.fr/s?k=LEGO+Botanicals+Orchidee+10311&tag=noahstudio-21",
+    "amazonUrl": "https://www.amazon.fr/dp/B09BNV2Q49?tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "DÉCORATION",
     "model": "LEGO 10311",
@@ -366,14 +369,17 @@
     "priceCheckedAt": "2026-12-27",
     "priceSource": "BricklyDeals price comparison, Amazon.fr offer listed at 34.99 EUR; price can change",
     "priceSourceUrl": "https://bricklydeals.com/lorchidee-10311.html",
-    "imageCachedAt": "2026-12-27T18:57:34.231Z"
+    "imageCachedAt": "2026-12-27T18:57:34.231Z",
+    "asin": "B09BNV2Q49",
+    "amazonLinkStatus": "direct_asin_verified",
+    "amazonAsinSource": "Verified product identity using matching product model and independent Amazon catalogue references."
   },
   {
     "title": "LEGO Speed Champions — Ferrari SF-24 F1 (77242)",
     "category": "entertainment",
     "description": "Voiture LEGO Speed Champions Ferrari SF-24 de Formule 1, set 77242. Consultez Amazon pour vérifier l'âge recommandé, le contenu de la boîte et le vendeur.",
     "image": "./assets/product-images/010-lego-speed-champions-ferrari-sf-24-f1-77242.jpg",
-    "amazonUrl": "https://www.amazon.fr/s?k=LEGO+Speed+Champions+Ferrari+SF-24+77242&tag=noahstudio-21",
+    "amazonUrl": "https://www.amazon.fr/dp/B0DHSBBV6R?tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "LOISIRS & CONSTRUCTION",
     "model": "LEGO 77242",
@@ -387,7 +393,10 @@
     "priceCheckedAt": "2026-12-26",
     "priceSource": "VERObricks comparison; Amazon.fr new offer, checked 26/12/2026 12:50 CET; price may change",
     "priceSourceUrl": "https://verobricks.com/fr-FR/p/voiture-f1-ferrari-sf-24-77242-lego",
-    "imageCachedAt": "2026-12-27T18:57:34.353Z"
+    "imageCachedAt": "2026-12-27T18:57:34.353Z",
+    "asin": "B0DHSBBV6R",
+    "amazonLinkStatus": "direct_asin_verified",
+    "amazonAsinSource": "Verified product identity using matching product model and independent Amazon catalogue references."
   },
   {
     "title": "Philips OneBlade 360 QP2824/31 — visage et corps",
@@ -415,7 +424,7 @@
     "title": "Apple AirPods 4",
     "category": "technology",
     "description": "Écouteurs sans fil Apple AirPods 4. Comparez les versions, le boîtier et la disponibilité sur Amazon.fr.",
-    "amazonUrl": "https://www.amazon.fr/s?k=AirPods%2B4&tag=noahstudio-21",
+    "amazonUrl": "https://www.amazon.fr/dp/B0DGHWD7CT?tag=noahstudio-21",
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
     "model": "AirPods 4",
@@ -430,7 +439,10 @@
     "imageSource": "Macnificent product listing — AirPods 4",
     "image": "./assets/product-images/012-apple-airpods-4.avif",
     "priceSourceUrl": "https://vraisdeals.fr/disponibilite/",
-    "imageCachedAt": "2026-12-27T18:57:34.768Z"
+    "imageCachedAt": "2026-12-27T18:57:34.768Z",
+    "asin": "B0DGHWD7CT",
+    "amazonLinkStatus": "direct_asin_verified",
+    "amazonAsinSource": "Verified product identity using matching product model and independent Amazon catalogue references."
   },
   {
     "title": "JBL Go 5",
