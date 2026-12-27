@@ -368,10 +368,11 @@
     "subcategory": "toys",
     "subcategoryLabel": "Jeux & construction",
     "department": "Divertissement",
-    "price": null,
+    "price": 16.09,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et disponibilité à vérifier sur Amazon.fr"
+    "priceCheckedAt": "2026-12-26",
+    "priceSource": "VERObricks comparison; Amazon.fr new offer, checked 26/12/2026 12:50 CET; price may change",
+    "priceSourceUrl": "https://verobricks.com/fr-FR/p/voiture-f1-ferrari-sf-24-77242-lego"
   },
   {
     "title": "Philips OneBlade 360 — rasoir hybride",
