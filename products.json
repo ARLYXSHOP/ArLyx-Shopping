@@ -756,8 +756,9 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
-    "imageStatus": "image_pending",
-    "imageSource": null
+    "imageStatus": "verified_match",
+    "imageSource": "https://www.lego.com/en-gb/product/lucky-bamboo-10344",
+    "image": "https://vedes-15178.kxcdn.com/media/getproductmainimage/zoom/38542079/38542079_5702017814650_H_10344_boxprod.jpg"
   },
   {
     "title": "LEGO Speed Champions Mercedes F1 77244",
