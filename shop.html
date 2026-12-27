@@ -869,7 +869,7 @@ function renderProductCard(product){
  const actions=document.createElement('div');actions.className='card-actions';actions.append(listButton,fav);
  body.append(compareLabel,category,title,price,priceMeta,destination,description,link,actions);article.append(imageWrap,body);return article;
 }
-function normalizeSearchText(value){return String(value||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().replace(/\\s+/g,' ')}
+function normalizeSearchText(value){return String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ')}
 const searchSynonymGroups=[
  ['casque','casques','headphone','headphones','headset','audio'],
  ['ecouteur','ecouteurs','earbuds','earphones','wireless earbuds'],
