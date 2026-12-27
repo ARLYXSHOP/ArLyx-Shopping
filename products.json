@@ -4462,5 +4462,118 @@
       ]
     ],
     "specificationsSource": "Official LEGO product page"
+  },
+  {
+    "title": "LEGO Creator 3-en-1 — L’adorable hamster et la fleur (31376)",
+    "category": "entertainment",
+    "description": "Set LEGO Creator 3-en-1 31376, 166 pièces, dès 7 ans. Construisez un hamster avec une fleur, puis transformez-le en hérisson ou en aigle avec son nid. Les modèles ne se construisent pas simultanément.",
+    "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw8b9609ec/images/col/865/8654067-esquerdo.png?sh=2000&sw=2000",
+    "amazonUrl": "https://www.amazon.fr/s?k=LEGO+31376+hamster+fleur&tag=noahstudio-21",
+    "addedAt": "2026-12-27",
+    "badge": "JEUX & CONSTRUCTION",
+    "model": "31376",
+    "imageStatus": "exact_set_image_verified",
+    "imageSource": "Continente product listing image for LEGO set 31376",
+    "subcategory": "toys",
+    "subcategoryLabel": "Jeux & construction",
+    "department": "Divertissement",
+    "price": 9.99,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Smyths Toys France Creator catalogue, listing price 9.99 EUR; price may change",
+    "priceSourceUrl": "https://www.smythstoys.com/fr/fr-fr/jouets/lego/lego-creator/c/SM13010703",
+    "specifications": [
+      [
+        "Référence",
+        "31376"
+      ],
+      [
+        "Pièces",
+        "166"
+      ],
+      [
+        "Âge recommandé",
+        "7+"
+      ],
+      [
+        "Modèles",
+        "Hamster, hérisson ou aigle"
+      ]
+    ],
+    "specificationsSource": "Official LEGO product information"
+  },
+  {
+    "title": "LEGO Creator 3-en-1 — Les adorables animaux : le chiot joueur (31382)",
+    "category": "entertainment",
+    "description": "Set LEGO Creator 3-en-1 31382, 336 pièces, dès 8 ans. Construisez un chiot articulé, puis transformez-le en écureuil ou en canard avec les mêmes briques.",
+    "image": "https://i5.walmartimages.cl/asr/d68eec61-a35a-48a8-b835-1428b577fd5f.d511963c8bf9619d03482860b5d97b94.jpeg",
+    "amazonUrl": "https://www.amazon.fr/s?k=LEGO+31382+chiot+joueur&tag=noahstudio-21",
+    "addedAt": "2026-12-27",
+    "badge": "JEUX & CONSTRUCTION",
+    "model": "31382",
+    "imageStatus": "exact_set_image_verified",
+    "imageSource": "Product listing image for LEGO Creator 31382 Playful Puppy",
+    "subcategory": "toys",
+    "subcategoryLabel": "Jeux & construction",
+    "department": "Divertissement",
+    "price": 19.9,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "BricksValue France comparison, Amazon.fr offer recorded 27/12/2026; price may change",
+    "priceSourceUrl": "https://bricksvalue.com/fr/themes-lego/creator-3-in-1",
+    "specifications": [
+      [
+        "Référence",
+        "31382"
+      ],
+      [
+        "Pièces",
+        "336"
+      ],
+      [
+        "Âge recommandé",
+        "8+"
+      ],
+      [
+        "Modèles",
+        "Chiot, écureuil ou canard"
+      ]
+    ],
+    "specificationsSource": "Official LEGO product information"
+  },
+  {
+    "title": "LEGO Creator 3-en-1 — Animaux sauvages : le colibri coloré (31384)",
+    "category": "home-living",
+    "description": "Set LEGO Creator 3-en-1 31384, 312 pièces, dès 8 ans. Construisez un colibri coloré au-dessus de fleurs, puis transformez les briques en deux autres modèles d’animaux et de fleurs.",
+    "image": "https://i5.walmartimages.cl/asr/7b20cfc9-2492-4d47-9406-d72e69f88f0e.b6b84d206430135abf7f5a41851bf9a1.jpeg",
+    "amazonUrl": "https://www.amazon.fr/s?k=LEGO+31384+colibri+colore&tag=noahstudio-21",
+    "addedAt": "2026-12-27",
+    "badge": "DÉCORATION",
+    "model": "31384",
+    "imageStatus": "exact_set_image_verified",
+    "imageSource": "Product listing image for LEGO Creator 31384 Colourful Hummingbird",
+    "subcategory": "decor",
+    "subcategoryLabel": "Décoration",
+    "department": "Maison & quotidien",
+    "price": 19.9,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "BricksValue France comparison, Amazon.fr offer recorded 27/12/2026; price may change",
+    "priceSourceUrl": "https://bricksvalue.com/fr/themes-lego/creator-3-in-1",
+    "specifications": [
+      [
+        "Référence",
+        "31384"
+      ],
+      [
+        "Pièces",
+        "312"
+      ],
+      [
+        "Âge recommandé",
+        "8+"
+      ]
+    ],
+    "specificationsSource": "Official LEGO product information"
   }
 ]
