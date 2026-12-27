@@ -1489,10 +1489,10 @@
   {
     "addedAt": "2026-12-27",
     "badge": "TENDANCE FRANCE",
-    "price": null,
+    "price": 59.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et disponibilité non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Boutique LEGO officielle France — prix public du set exact 72046, disponible le 27/12/2026",
     "imageStatus": "product_image_matched",
     "title": "LEGO Game Boy 72046 — modèle de collection",
     "category": "entertainment",
@@ -1503,7 +1503,8 @@
     "model": "LEGO 72046",
     "subcategory": "toys",
     "subcategoryLabel": "Jeux & construction",
-    "department": "Divertissement"
+    "department": "Divertissement",
+    "priceSourceUrl": "https://www.lego.com/fr-fr/product/game-boy-72046"
   },
   {
     "addedAt": "2026-12-27",
@@ -1698,10 +1699,10 @@
   {
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "price": null,
+    "price": 76.49,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "VraisDeals — prix Amazon.fr relevé le 27/12/2026 à 00:24 pour Bosch EasyDrill 18V-40 avec batterie 2,0 Ah; confirmer le contenu du pack au paiement",
     "imageStatus": "product_image_matched",
     "title": "Bosch EasyDrill 18V-40 — perceuse-visseuse sans fil",
     "model": "Bosch EasyDrill 18V-40",
@@ -1712,7 +1713,8 @@
     "description": "Perceuse-visseuse Bosch EasyDrill 18V-40 pour les travaux courants et le montage. Vérifiez si la batterie et le chargeur sont inclus dans le coffret.",
     "image": "https://media.bosch-diy.com/ocsmedia/optimized/full/o390725v52_2024-03-28-10-14-10-206.jpg",
     "imageSource": "https://www.bosch-diy.com/fr/fr/p/easydrill-18v-40-06039d8000",
-    "amazonUrl": "https://www.amazon.fr/s?k=Bosch+EasyDrill+18V-40&tag=noahstudio-21"
+    "amazonUrl": "https://www.amazon.fr/s?k=Bosch+EasyDrill+18V-40&tag=noahstudio-21",
+    "priceSourceUrl": "https://vraisdeals.fr/offres/nouveaux-bons-plans/?page=24"
   },
   {
     "addedAt": "2026-12-27",
