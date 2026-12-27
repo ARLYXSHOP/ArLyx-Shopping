@@ -528,13 +528,14 @@
     "subcategory": "storage",
     "subcategoryLabel": "Stockage",
     "department": "Technologie",
-    "price": null,
+    "price": 199,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Le Bon Plan / ZeroBluff — Samsung Portable SSD T7 1 To gris titane MU-PC1T0T/WW, Amazon.fr, relevé le 27/12/2026.",
     "imageStatus": "matching_product_image_verified",
     "imageSource": "Hepsiburada product listing — Samsung T7 1TB",
-    "image": "https://productimages.hepsiburada.net/s/51/1500/11073771733042.jpg"
+    "image": "https://productimages.hepsiburada.net/s/51/1500/11073771733042.jpg",
+    "priceSourceUrl": "https://www.zerobluff.fr/bon-plan/samsung-portable-ssd-t7-1-to-gris-titane"
   },
   {
     "title": "Logitech MX Master 3S",
@@ -723,13 +724,14 @@
     "subcategory": "drinkware",
     "subcategoryLabel": "Gourdes & bouteilles",
     "department": "Maison & quotidien",
-    "price": null,
+    "price": 27.5,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "VraisDeals — Stanley Quencher H2.0 FlowState 1,18 L, offre Amazon.fr vérifiée le 27/12/2026.",
     "imageStatus": "product_image_matched",
     "imageSource": "https://polynesiamarket.net/collections/stanley",
-    "image": "https://polynesiamarket.net/cdn/shop/files/tumbler-stanley-quencher-118l-gardez-vos-boissons-fraiches-toute-la-journee-110463.jpg?v=1741547312"
+    "image": "https://polynesiamarket.net/cdn/shop/files/tumbler-stanley-quencher-118l-gardez-vos-boissons-fraiches-toute-la-journee-110463.jpg?v=1741547312",
+    "priceSourceUrl": "https://vraisdeals.fr/t/bons-plans-jour-h122711"
   },
   {
     "title": "VASAGLE — bibliothèque industrielle 14 étagères",
@@ -2230,12 +2232,13 @@
     "model": null,
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "price": null,
+    "price": 69.26,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "DeaLynx — Sony DualSense officielle sans fil PS5, Amazon.fr, relevé le 27/12/2026.",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "priceSourceUrl": "https://dealynx.fr/en/retailers/amazon"
   },
   {
     "title": "SteelSeries Arctis Nova 1 — casque gaming",
