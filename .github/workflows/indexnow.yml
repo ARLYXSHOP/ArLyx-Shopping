@@ -10,6 +10,7 @@ on:
       - 'products.json'
       - 'sitemap.xml'
       - 'robots.txt'
+      - '.github/workflows/indexnow.yml'
       - 'assets/**'
   workflow_dispatch:
 
