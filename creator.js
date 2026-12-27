@@ -184,7 +184,7 @@
    const {data:insertedProduct,error}=await db.from("marketplace_products").insert(row).select("id").single();if(error)throw error;createdProduct=insertedProduct;
    const {data:screening,error:screenError}=await db.functions.invoke("screen-product-archive",{body:{product_id:createdProduct.id}});
    if(screenError)throw new Error("Produit enregistré, mais le contrôle ZIP n'a pas pu se terminer. Il reste en attente de modération. "+fail(screenError));
-   $("productForm").reset();await loadProducts();
+   $("productForm").reset();try{localStorage.removeItem("arlyx_creator_product_draft_"+user.id)}catch(_){}await loadProducts();
    if(screening?.archive_check_status==="passed")say("productStatus","Produit envoyé. Contrôle structurel ZIP réussi ; contrôle antivirus non effectué. En attente de modération.","ok");
    else say("productStatus","Produit enregistré, mais l'archive a échoué au contrôle structurel. Il reste bloqué en attente de vérification.","error");
  }catch(e){
