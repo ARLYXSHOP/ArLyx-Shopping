@@ -60,6 +60,25 @@ button:hover{filter:brightness(.97);transform:translateY(-1px)}
 }
 @media(max-width:380px){.my-products-toolbar{grid-template-columns:1fr}.my-products-toolbar input,.my-products-count{grid-column:auto}.my-product-actions{grid-template-columns:1fr}}
 
+/* Finance history */
+#creatorFinanceSection>.grid{gap:12px}
+#creatorFinanceSection>.note{line-height:1.55}
+.finance-row,.withdrawal-row{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.finance-row>div:first-child{min-width:0}
+.finance-row strong,.withdrawal-row strong{overflow-wrap:anywhere}
+.finance-amount{white-space:nowrap;font-size:16px}
+.finance-empty{padding:12px 0}
+.withdrawal-row{display:block}
+.withdrawal-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:5px}
+.finance-status{display:inline-flex;padding:4px 10px;border-radius:20px;background:#edf2fa;color:#344766;font-size:12px;font-weight:800;white-space:nowrap}
+.finance-note{margin-top:6px;overflow-wrap:anywhere}
+@media(max-width:480px){
+ .finance-row{display:block}
+ .finance-amount{display:block;margin-top:8px}
+ .withdrawal-head{align-items:flex-start;flex-direction:column;gap:6px}
+}
+
+
 </style>
 </head>
 <body>
