@@ -65,10 +65,10 @@
     "subcategory": "charging",
     "subcategoryLabel": "Chargeurs & alimentation",
     "department": "Technology",
-    "price": null,
+    "price": 18.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": "2026-11-26",
-    "priceSource": "Amazon.fr price comparison listing; verify at checkout; historical only — current price not verified",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Prix public officiel Anker France, vérifié le 27/12/2026",
     "specifications": [
       [
         "Puissance maximale",
@@ -93,7 +93,8 @@
     ],
     "specificationsSource": "https://service.anker.com/product-description/a085g000004zRHdAAM/anker-511-charger-nano-3-30w",
     "lastKnownPrice": 10.99,
-    "lastKnownPriceCurrency": "EUR"
+    "lastKnownPriceCurrency": "EUR",
+    "priceSourceUrl": "https://www.anker.com/fr/products/a2147"
   },
   {
     "title": "Anker Power Bank 20 000 mAh",
@@ -162,10 +163,10 @@
     "subcategory": "kitchen",
     "subcategoryLabel": "Cuisine",
     "department": "Maison & quotidien",
-    "price": 119.99,
+    "price": 149.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": "2026-12-26",
-    "priceSource": "Recent French retail listing; verify Amazon seller price",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Prix public officiel SharkNinja France pour AF180EU, vérifié le 27/12/2026",
     "specifications": [
       [
         "Capacité",
@@ -196,7 +197,8 @@
         "Tiroir et plaque compatibles lave-vaisselle"
       ]
     ],
-    "specificationsSource": "https://www.sharkninja.fr/air-fryer-ninja-1-tiroir-6-en-1-62-l-noir-af180eu/AF180EU.html"
+    "specificationsSource": "https://www.sharkninja.fr/air-fryer-ninja-1-tiroir-6-en-1-62-l-noir-af180eu/AF180EU.html",
+    "priceSourceUrl": "https://www.sharkninja.fr/air-fryer-ninja-max-pro-6.2l-6-en-1/AF180EU-MASTER.html"
   },
   {
     "title": "Roborock Q5 Pro — aspirateur robot",
@@ -4205,10 +4207,11 @@
     "asin": null,
     "addedAt": "2026-12-27",
     "badge": "TENDANCE FRANCE",
-    "price": null,
+    "price": 16.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Prix affiché par Smyths Toys France pour la référence 77242, vérifié le 27/12/2026",
+    "priceSourceUrl": "https://www.smythstoys.com/fr/fr-fr/jouets/lego/lego-speed-champions/lego-speed-champions-77242-voiture-f1-ferrari-sf-24/p/243606"
   },
   {
     "title": "Apple AirTag — pack de 4 traceurs",
