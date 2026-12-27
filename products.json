@@ -4053,5 +4053,196 @@
     "priceCurrency": "EUR",
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
+  },
+  {
+    "title": "Speed Bac — jeu d’ambiance et de lettres",
+    "category": "entertainment",
+    "department": "Divertissement",
+    "subcategory": "board-games",
+    "subcategoryLabel": "Jeux de société",
+    "description": "Jeu d’ambiance Speed Bac : débarrassez-vous de vos cartes en trouvant rapidement des réponses correspondant aux thèmes. De 2 à 7 joueurs, dès 10 ans. Vérifiez l’édition et la disponibilité sur Amazon.fr.",
+    "image": "https://www.clubjouet.com/PREXTRA/docs/143PIX1169.jpg",
+    "imageSource": "Club Jouet — boîte exacte Speed Bac jaune, édition française",
+    "imageStatus": "exact_model_image_found",
+    "model": "ATMSBJ0101FR",
+    "specifications": [
+      [
+        "Joueurs",
+        "2 à 7"
+      ],
+      [
+        "Âge recommandé",
+        "10+"
+      ],
+      [
+        "Durée indicative",
+        "15 à 20 min"
+      ],
+      [
+        "EAN",
+        "3701380500049"
+      ]
+    ],
+    "specificationsSource": "Fiche Asmodee France Speedbac FR",
+    "amazonUrl": "https://www.amazon.fr/s?k=Speed+Bac+jeu+de+soci%C3%A9t%C3%A9&tag=noahstudio-21",
+    "asin": null,
+    "addedAt": "2026-12-27",
+    "badge": "TENDANCE FRANCE",
+    "price": null,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": null,
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
+  },
+  {
+    "title": "Mouton Mouton — jeu d’ambiance",
+    "category": "entertainment",
+    "department": "Divertissement",
+    "subcategory": "board-games",
+    "subcategoryLabel": "Jeux de société",
+    "description": "Jeu d’ambiance Mouton Mouton : tentez de penser comme les autres pour donner les mêmes réponses. Un jeu convivial pour les soirées entre amis ou en famille. Vérifiez l’édition et la disponibilité sur Amazon.fr.",
+    "image": "https://imaginaire.com/docs/PIX1897.JPG",
+    "imageSource": "Imaginaire — boîte exacte du jeu Mouton Mouton",
+    "imageStatus": "exact_model_image_found",
+    "model": "Mouton Mouton — Antoine & Rémy",
+    "specifications": [
+      [
+        "Type",
+        "Jeu d’ambiance"
+      ],
+      [
+        "Joueurs",
+        "3 à 9"
+      ],
+      [
+        "Âge recommandé",
+        "12+"
+      ],
+      [
+        "Durée indicative",
+        "20 min"
+      ]
+    ],
+    "specificationsSource": "Fiche détaillant du jeu Mouton Mouton",
+    "amazonUrl": "https://www.amazon.fr/s?k=Mouton+Mouton+jeu&tag=noahstudio-21",
+    "asin": null,
+    "addedAt": "2026-12-27",
+    "badge": "TENDANCE FRANCE",
+    "price": null,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": null,
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
+  },
+  {
+    "title": "LEGO Botanicals 10311 — orchidée",
+    "category": "entertainment",
+    "department": "Divertissement",
+    "subcategory": "building-sets",
+    "subcategoryLabel": "Construction & collection",
+    "description": "Set LEGO Botanicals 10311 permettant de construire une orchidée décorative en briques, avec pot et fleurs ajustables. 608 pièces, recommandé dès 18 ans. Vérifiez la disponibilité sur Amazon.fr.",
+    "image": "https://assets.target.com.au/transform/43977884-8141-4fb1-afaf-9d01cab7abdb/66054078-IMG-001?io=transform%3Afit%2Cwidth%3A1400%2Cheight%3A1600&output=webp&quality=90",
+    "imageSource": "Target — boîte exacte LEGO Botanicals Orchid 10311",
+    "imageStatus": "exact_model_image_found",
+    "model": "10311",
+    "specifications": [
+      [
+        "Référence",
+        "10311"
+      ],
+      [
+        "Pièces",
+        "608"
+      ],
+      [
+        "Âge recommandé",
+        "18+"
+      ],
+      [
+        "Gamme",
+        "LEGO Botanicals"
+      ]
+    ],
+    "specificationsSource": "Fiche LEGO Botanicals 10311",
+    "amazonUrl": "https://www.amazon.fr/s?k=LEGO+Botanicals+10311+orchid%C3%A9e&tag=noahstudio-21",
+    "asin": null,
+    "addedAt": "2026-12-27",
+    "badge": "TENDANCE FRANCE",
+    "price": null,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": null,
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
+  },
+  {
+    "title": "LEGO Speed Champions 77242 — Ferrari SF-24",
+    "category": "entertainment",
+    "department": "Divertissement",
+    "subcategory": "building-sets",
+    "subcategoryLabel": "Construction & collection",
+    "description": "Set LEGO Speed Champions 77242 représentant la Ferrari SF-24 de Formule 1. 275 pièces, recommandé dès 10 ans. Vérifiez la référence et la disponibilité sur Amazon.fr.",
+    "image": "https://lego.bravostore.bg/cdn/shop/files/lego-speed-champions-77242-02.jpg?v=1763453404",
+    "imageSource": "Bravo Store — boîte exacte LEGO Speed Champions Ferrari SF-24 77242",
+    "imageStatus": "exact_model_image_found",
+    "model": "77242",
+    "specifications": [
+      [
+        "Référence",
+        "77242"
+      ],
+      [
+        "Pièces",
+        "275"
+      ],
+      [
+        "Âge recommandé",
+        "10+"
+      ],
+      [
+        "Modèle",
+        "Ferrari SF-24"
+      ]
+    ],
+    "specificationsSource": "Fiche LEGO Speed Champions 77242",
+    "amazonUrl": "https://www.amazon.fr/s?k=LEGO+77242+Ferrari+SF-24&tag=noahstudio-21",
+    "asin": null,
+    "addedAt": "2026-12-27",
+    "badge": "TENDANCE FRANCE",
+    "price": null,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": null,
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
+  },
+  {
+    "title": "Apple AirTag — pack de 4 traceurs",
+    "category": "electronics",
+    "department": "High-tech",
+    "subcategory": "trackers",
+    "subcategoryLabel": "Objets connectés & traceurs",
+    "description": "Pack de quatre Apple AirTag pour retrouver des objets personnels via l’app Localiser sur les appareils Apple compatibles. Vérifiez la compatibilité, la génération et la disponibilité sur Amazon.fr.",
+    "image": "https://cdn.awsli.com.br/2500x2500/2642/2642824/produto/367718850/airtag-kit-1111-xjmutic5jy.jpg",
+    "imageSource": "IPhocell Store — visuel exact Apple AirTag pack de 4",
+    "imageStatus": "exact_model_image_found",
+    "model": "AirTag pack de 4",
+    "specifications": [
+      [
+        "Contenu",
+        "4 AirTag"
+      ],
+      [
+        "Écosystème",
+        "Apple Localiser"
+      ],
+      [
+        "Pile",
+        "CR2032 remplaçable"
+      ]
+    ],
+    "specificationsSource": "Fiche Apple AirTag",
+    "amazonUrl": "https://www.amazon.fr/s?k=Apple+AirTag+pack+4&tag=noahstudio-21",
+    "asin": null,
+    "addedAt": "2026-12-27",
+    "badge": "TENDANCE FRANCE",
+    "price": null,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": null,
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
   }
 ]
