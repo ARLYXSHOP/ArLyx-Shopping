@@ -29,3 +29,25 @@ For stronger protection before high traffic, add CAPTCHA/Turnstile and a server-
 4. Remove or reject content that violates the shop's review rules.
 
 The review table currently uses the connected MDC Studio Supabase project. The frontend uses its public publishable key only.
+
+## Secure website administrator dashboard
+
+The moderation interface is available at `/admin-reviews.html`. It uses Supabase Auth and database Row Level Security; hiding the page URL is not treated as security.
+
+### One-time administrator setup
+
+1. In Supabase **Authentication → Users**, create an account for the administrator with an email and a strong password. Do not add a public sign-up form to the website.
+2. In **SQL Editor**, replace the example email below with that exact account email and run:
+
+   ```sql
+   insert into public.review_admins (user_id)
+   select id from auth.users where lower(email) = lower('admin@example.com')
+   on conflict (user_id) do nothing;
+   ```
+
+3. Sign in at `https://arlyxshop.github.io/ArLyx-Shopping/admin-reviews.html`.
+4. The dashboard lets the administrator review pending submissions, inspect private reports, approve or reject reviews, and permanently delete reviews.
+
+Only users whose Auth UUID is explicitly present in `review_admins` can access moderation data or perform moderation actions. The table has RLS enabled; authenticated users can only read their own allowlist row. Never expose a service-role key in the browser.
+
+If the SQL statement inserts zero rows, verify that the Auth account exists and that its email matches exactly. To revoke administrator access, delete that user's row from `public.review_admins`.
