@@ -2806,9 +2806,9 @@
     "subcategory": "oral-care",
     "subcategoryLabel": "Hygiène bucco-dentaire",
     "description": "Brosse à dents électrique Oral-B Pro 3 avec technologie de brossage oscillante selon le modèle. Vérifiez les brossettes et accessoires inclus.",
-    "image": null,
-    "imageSource": null,
-    "imageStatus": "image_pending",
+    "image": "https://jo-cell.com/cdn/shop/files/71bXW2TFC1L._AC_SL1500_-copy-min-920x920.jpg?v=1709980281",
+    "imageSource": "Jo-Cell exact Oral-B Pro 3 3000 product listing",
+    "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Oral-B%20Pro%203%20%20%20brosse%20%C3%A0%20dents%20%C3%A9lectrique&tag=noahstudio-21",
     "asin": null,
     "model": null,
@@ -3286,5 +3286,238 @@
       ]
     ],
     "specificationsSource": "PlayStation official product page"
+  },
+  {
+    "title": "LEGO Creator 3-en-1 — Animaux sauvages : le toucan tropical (31173)",
+    "category": "entertainment",
+    "department": "Divertissement",
+    "subcategory": "construction",
+    "subcategoryLabel": "Jeux de construction",
+    "description": "Set LEGO Creator 3-en-1 31173 : construisez un toucan tropical, un papillon ou un poisson avec les mêmes 225 pièces. Produit présenté sur la boutique LEGO France. Vérifiez la disponibilité sur Amazon.fr.",
+    "image": "https://retiredsets.co.uk/cdn/shop/files/31173_boxprod_v39.jpg?v=1764600338&width=2048",
+    "imageSource": "Retail product image — LEGO Creator 31173 exact set",
+    "imageStatus": "exact_model_image_found",
+    "model": "31173",
+    "amazonUrl": "https://www.amazon.fr/s?k=LEGO+31173+toucan+tropical&tag=noahstudio-21",
+    "specifications": [
+      [
+        "Pièces",
+        "225"
+      ],
+      [
+        "Âge conseillé",
+        "7+"
+      ],
+      [
+        "Modèles",
+        "Toucan, papillon ou poisson"
+      ]
+    ],
+    "addedAt": "2026-12-27",
+    "badge": "SÉLECTION ARLYX",
+    "asin": null,
+    "price": null,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": null,
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "specificationsSource": "Retail product image — LEGO Creator 31173 exact set"
+  },
+  {
+    "title": "LEGO Creator 3-en-1 — La tortue et la fleur de nénuphar (31377)",
+    "category": "entertainment",
+    "department": "Divertissement",
+    "subcategory": "construction",
+    "subcategoryLabel": "Jeux de construction",
+    "description": "Set LEGO Creator 3-en-1 31377 de 124 pièces : construisez une tortue, un caméléon ou une grenouille. Vérifiez la disponibilité et les détails de l’édition sur Amazon.fr.",
+    "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/194/19447/19447438.jpg",
+    "imageSource": "Best Buy exact LEGO Creator 31377 product image",
+    "imageStatus": "exact_model_image_found",
+    "model": "31377",
+    "amazonUrl": "https://www.amazon.fr/s?k=LEGO+31377+tortue+fleur+nenuphar&tag=noahstudio-21",
+    "specifications": [
+      [
+        "Pièces",
+        "124"
+      ],
+      [
+        "Âge conseillé",
+        "7+"
+      ],
+      [
+        "Modèles",
+        "Tortue, caméléon ou grenouille"
+      ]
+    ],
+    "addedAt": "2026-12-27",
+    "badge": "SÉLECTION ARLYX",
+    "asin": null,
+    "price": null,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": null,
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "specificationsSource": "Best Buy exact LEGO Creator 31377 product image"
+  },
+  {
+    "title": "LEGO Botanicals — Le bonsaï (10281)",
+    "category": "home-living",
+    "department": "Maison & quotidien",
+    "subcategory": "decoration",
+    "subcategoryLabel": "Décoration",
+    "description": "Set LEGO Botanicals 10281 pour construire un bonsaï décoratif avec feuilles vertes ou fleurs roses interchangeables. Vérifiez l’édition et la disponibilité sur Amazon.fr.",
+    "image": "https://banbatoys.ie/cdn/shop/products/10281_boxprod_v29.jpg?v=1694102693",
+    "imageSource": "Retail product image — LEGO Botanicals 10281 exact set",
+    "imageStatus": "exact_model_image_found",
+    "model": "10281",
+    "amazonUrl": "https://www.amazon.fr/s?k=LEGO+Botanicals+bonsai+10281&tag=noahstudio-21",
+    "specifications": [
+      [
+        "Pièces",
+        "878"
+      ],
+      [
+        "Collection",
+        "LEGO Botanicals"
+      ],
+      [
+        "Modèle",
+        "Bonsaï avec feuilles interchangeables"
+      ]
+    ],
+    "addedAt": "2026-12-27",
+    "badge": "SÉLECTION ARLYX",
+    "asin": null,
+    "price": null,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": null,
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "specificationsSource": "Retail product image — LEGO Botanicals 10281 exact set"
+  },
+  {
+    "title": "Perplexus Epic — labyrinthe 3D",
+    "category": "entertainment",
+    "department": "Divertissement",
+    "subcategory": "puzzles",
+    "subcategoryLabel": "Puzzles & casse-têtes",
+    "description": "Casse-tête Perplexus Epic avec une sphère transparente et 125 obstacles à franchir en faisant progresser une bille dans un labyrinthe en trois dimensions. Vérifiez la version et l’âge conseillé sur Amazon.fr.",
+    "image": "https://www.gamesweb.dk/cdn/shop/products/19041a_1800x1800.jpg?v=1669744315",
+    "imageSource": "Gamesweb exact Perplexus Epic product image",
+    "imageStatus": "exact_model_image_found",
+    "model": "Perplexus Epic",
+    "amazonUrl": "https://www.amazon.fr/s?k=Perplexus+Epic+labyrinthe+3D&tag=noahstudio-21",
+    "specifications": [
+      [
+        "Obstacles",
+        "125"
+      ],
+      [
+        "Type",
+        "Casse-tête 3D"
+      ]
+    ],
+    "addedAt": "2026-12-27",
+    "badge": "SÉLECTION ARLYX",
+    "asin": null,
+    "price": null,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": null,
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "specificationsSource": "Gamesweb exact Perplexus Epic product image"
+  },
+  {
+    "title": "Crack List — jeu de cartes français",
+    "category": "entertainment",
+    "department": "Divertissement",
+    "subcategory": "board-games",
+    "subcategoryLabel": "Jeux de société",
+    "description": "Jeu de cartes Crack List, inspiré du Petit Bac : trouvez rapidement des mots correspondant aux catégories. Jeu d’ambiance en français. Vérifiez la version et le nombre de joueurs sur Amazon.fr.",
+    "image": "https://laboiteludik.com/1832-large_default/crack-list.jpg",
+    "imageSource": "La Boîte Ludik exact Crack List product image",
+    "imageStatus": "exact_model_image_found",
+    "model": "Crack List",
+    "amazonUrl": "https://www.amazon.fr/s?k=Crack+List+jeu+de+cartes&tag=noahstudio-21",
+    "specifications": [
+      [
+        "Langue",
+        "Français"
+      ],
+      [
+        "Type",
+        "Jeu de cartes d’ambiance"
+      ]
+    ],
+    "addedAt": "2026-12-27",
+    "badge": "SÉLECTION ARLYX",
+    "asin": null,
+    "price": null,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": null,
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "specificationsSource": "La Boîte Ludik exact Crack List product image"
+  },
+  {
+    "title": "MOOOV 477407 — lecteur CD/MP3 enfant licorne",
+    "category": "entertainment",
+    "department": "Divertissement",
+    "subcategory": "kids-audio",
+    "subcategoryLabel": "Audio enfant",
+    "description": "Lecteur CD/MP3 MOOOV 477407 au décor licorne, avec radio, port USB et entrée AUX selon la fiche produit. Vérifiez les fonctions et les accessoires inclus sur Amazon.fr.",
+    "image": "https://media.ldlc.com/r1600/mktp/product/productImage/240115/55/f246bee855af4a419ecd6bf1625d9557.webp",
+    "imageSource": "LDLC exact MOOOV 477407 product image",
+    "imageStatus": "exact_model_image_found",
+    "model": "477407",
+    "amazonUrl": "https://www.amazon.fr/s?k=MOOOV+477407+lecteur+CD+licorne&tag=noahstudio-21",
+    "specifications": [
+      [
+        "Référence",
+        "477407"
+      ],
+      [
+        "Lecture",
+        "CD / MP3"
+      ],
+      [
+        "Connectique",
+        "USB et AUX selon version"
+      ]
+    ],
+    "addedAt": "2026-12-27",
+    "badge": "SÉLECTION ARLYX",
+    "asin": null,
+    "price": null,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": null,
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "specificationsSource": "LDLC exact MOOOV 477407 product image"
+  },
+  {
+    "title": "VTech Pat’ Patrouille — Stella interactive Mission sauvetage",
+    "category": "baby",
+    "department": "Bébé & jouets",
+    "subcategory": "interactive-toys",
+    "subcategoryLabel": "Jouets interactifs",
+    "description": "Figurine interactive VTech Pat’ Patrouille Stella Mission sauvetage, édition française. Vérifiez les fonctions, les accessoires et l’âge conseillé sur Amazon.fr.",
+    "image": "https://www.rossy.ca/media/A2W/products/vtech-pat-patrouille-stella-interactive-mission-securite-edition-francaise-83244-1.jpg",
+    "imageSource": "Retail exact VTech Stella interactive product image",
+    "imageStatus": "exact_model_image_found",
+    "model": "Stella Interactive Mission Sécurité",
+    "amazonUrl": "https://www.amazon.fr/s?k=VTech+Pat+Patrouille+Stella+interactive+Mission+securite&tag=noahstudio-21",
+    "specifications": [
+      [
+        "Langue",
+        "Édition française"
+      ],
+      [
+        "Univers",
+        "Pat’ Patrouille"
+      ]
+    ],
+    "addedAt": "2026-12-27",
+    "badge": "SÉLECTION ARLYX",
+    "asin": null,
+    "price": null,
+    "priceCurrency": "EUR",
+    "priceCheckedAt": null,
+    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "specificationsSource": "Retail exact VTech Stella interactive product image"
   }
 ]
