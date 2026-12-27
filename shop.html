@@ -290,6 +290,18 @@ header nav,header .header-actions{display:none!important}
  visibility:visible!important;opacity:1!important;pointer-events:auto!important;
 }
 #browseToolsToggle[aria-expanded="true"]{background:#102544!important}
+/* Categories stays independently accessible at the upper-right corner. */
+#openDrawer{
+ position:fixed!important;top:0!important;right:0!important;left:auto!important;
+ z-index:2147483647!important;margin:0!important;
+ min-height:44px;padding:11px 16px!important;
+ border-radius:0 0 0 13px!important;
+ box-shadow:0 5px 20px rgba(23,105,224,.25)!important;
+ display:inline-flex!important;align-items:center;justify-content:center;
+}
+@media(max-width:560px){
+ #openDrawer{top:0!important;right:0!important;padding:10px 12px!important;font-size:12px!important;min-height:44px}
+}
 #browseToolsPanel{
  position:fixed!important;left:12px!important;right:auto!important;top:66px!important;bottom:auto!important;
  width:min(620px,calc(100vw - 56px))!important;max-width:620px!important;
@@ -875,7 +887,7 @@ const browseToggle=document.getElementById('browseToolsToggle');
 const browseClose=document.getElementById('browseToolsClose');
 const moveTo=(selector,target)=>{const node=document.querySelector(selector),dest=document.getElementById(target);if(node&&dest)dest.appendChild(node)};
 moveTo('#languageSelect','browsePanelHeaderControls');
-moveTo('#openDrawer','browsePanelHeaderControls');
+moveTo('#openDrawer','header');
 moveTo('.search-box','browsePanelSearchControls');
 moveTo('#resetRecommendations','browsePanelSearchControls');
 moveTo('.catalogue-tabs','browsePanelTabs');
@@ -885,6 +897,17 @@ const countryLabel=document.querySelector("label[for='countrySelect']");
 const countrySelectNode=document.getElementById('countrySelect');
 const countryWrap=document.getElementById('browseCountryWrap');
 if(countryLabel&&countrySelectNode&&countryWrap){countryLabel.textContent='Shopping country / marketplace';countryWrap.appendChild(countryLabel);countryWrap.appendChild(countrySelectNode)}
+/* Close the explorer after a user applies an action so the catalogue is visible again. */
+browsePanel.addEventListener('click',e=>{
+ const action=e.target.closest('button');
+ if(action&&action.id!=='browseToolsClose')setTimeout(()=>setBrowsePanel(false),0);
+});
+browsePanel.addEventListener('change',e=>{
+ if(e.target.matches('input,select'))setTimeout(()=>setBrowsePanel(false),0);
+});
+browsePanel.addEventListener('keydown',e=>{
+ if(e.key==='Enter'&&e.target.matches('input'))setTimeout(()=>setBrowsePanel(false),0);
+});
 function setBrowsePanel(open){browsePanel.classList.toggle('open',open);browsePanel.setAttribute('aria-hidden',String(!open));browseToggle.setAttribute('aria-expanded',String(open));browseToggle.innerHTML=open?'×':'›';browsePanel.style.setProperty('display',open?'block':'none','important');browsePanel.style.setProperty('visibility',open?'visible':'hidden','important');browsePanel.style.setProperty('pointer-events',open?'auto':'none','important');if(open){showSearchSuggestions();productSearch.focus();}}
 browseToggle.addEventListener('click',()=>setBrowsePanel(!browsePanel.classList.contains('open')));
 browseClose.addEventListener('click',()=>{setBrowsePanel(false);browseToggle.focus()});
