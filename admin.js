@@ -184,7 +184,7 @@
    msg("status","Chargement des données…");
    await Promise.all([loadProducts(),loadCustomers(),loadOrders()]);
    await refreshStats();
-   ({products:renderProducts,customers:renderCustomers,sellers:renderSellerApplications,orders:renderOrders,finances:renderFinances}[view])();
+   await ({products:renderProducts,customers:renderCustomers,sellers:renderSellerApplications,orders:renderOrders,finances:renderFinances}[view])();
    msg("status","Données actualisées · "+date(new Date().toISOString()));
  }
  async function openDashboard(session){
