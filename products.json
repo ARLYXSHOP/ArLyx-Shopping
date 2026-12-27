@@ -313,10 +313,11 @@
     "subcategory": "gaming",
     "subcategoryLabel": "Consoles & jeux vidéo",
     "department": "Divertissement",
-    "price": null,
+    "price": 432,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et disponibilité à vérifier sur Amazon.fr"
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "VraisDeals — Nintendo Switch 2 console seule, vendue et expédiée par Amazon.fr; vérifié le 27/12/2026 à 02:08",
+    "priceSourceUrl": "https://vraisdeals.fr/disponibilite/nintendo-switch-2/"
   },
   {
     "title": "Apple AirTag — localiseur Bluetooth",
@@ -408,13 +409,14 @@
     "subcategory": "audio",
     "subcategoryLabel": "Audio",
     "department": "Technologie",
-    "price": null,
+    "price": 159.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "VraisDeals — AirPods 4 disponibles et vendus par Amazon.fr; vérifié le 27/12/2026",
     "imageStatus": "matching_product_image_verified",
     "imageSource": "Macnificent product listing — AirPods 4",
-    "image": "https://www.macnificent.co.za/cdn/shop/files/Apple_AirPods_4_1_f0741b21-a148-452d-a13b-8a591c887ead_1200x1200.jpg?v=1729240044"
+    "image": "https://www.macnificent.co.za/cdn/shop/files/Apple_AirPods_4_1_f0741b21-a148-452d-a13b-8a591c887ead_1200x1200.jpg?v=1729240044",
+    "priceSourceUrl": "https://vraisdeals.fr/disponibilite/"
   },
   {
     "title": "JBL Go 5",
@@ -1617,10 +1619,10 @@
   {
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "price": null,
+    "price": 54,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "VraisDeals — offre Amazon.fr exacte Sony WH-CH720N, vérifiée le 27/12/2026 à 12:24",
     "imageStatus": "product_image_matched",
     "title": "Sony WH-CH720N — casque Bluetooth à réduction de bruit",
     "model": "Sony WH-CH720N",
@@ -1631,7 +1633,8 @@
     "description": "Casque Sony WH-CH720N avec réduction de bruit active et connexion Bluetooth. Vérifiez les caractéristiques, la couleur et la disponibilité sur Amazon.fr.",
     "image": "https://www.sony.com/image/5d02da5df552836db894cead1ed8d6e8?fmt=pjpeg&wid=330&bgcolor=FFFFFF&bgc=FFFFFF",
     "imageSource": "https://www.sony.com/electronics/headband-headphones/wh-ch720n",
-    "amazonUrl": "https://www.amazon.fr/s?k=Sony+WH-CH720N&tag=noahstudio-21"
+    "amazonUrl": "https://www.amazon.fr/s?k=Sony+WH-CH720N&tag=noahstudio-21",
+    "priceSourceUrl": "https://vraisdeals.fr/d/sony-wh-ch720n-casque-bluetooth-x3f8b043t"
   },
   {
     "addedAt": "2026-12-27",
@@ -1655,10 +1658,10 @@
   {
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "price": null,
+    "price": 169.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "VraisDeals — Garmin vívoactive 5 noir/gris 42 mm, offre Amazon.fr vérifiée le 27/12/2026 à 13:43",
     "imageStatus": "product_image_matched",
     "title": "Garmin vívoactive 5 — montre connectée",
     "model": "Garmin vívoactive 5",
@@ -1669,7 +1672,8 @@
     "description": "Montre connectée Garmin vívoactive 5 avec suivi d’activité et fonctions santé et sport. Vérifiez la taille et la couleur sur Amazon.fr.",
     "image": "https://static.garmin.com/en/products/010-02862-10/v/cf-lg.jpg",
     "imageSource": "https://www.garmin.com/en-US/p/1095456",
-    "amazonUrl": "https://www.amazon.fr/s?k=Garmin+vivoactive+5&tag=noahstudio-21"
+    "amazonUrl": "https://www.amazon.fr/s?k=Garmin+vivoactive+5&tag=noahstudio-21",
+    "priceSourceUrl": "https://vraisdeals.fr/d/garmin-vivoactive-5-montre-xijux9lti"
   },
   {
     "addedAt": "2026-12-27",
