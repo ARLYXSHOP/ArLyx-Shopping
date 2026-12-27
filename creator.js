@@ -181,23 +181,33 @@
      const rate=Number(settings.data?.commission_rate??8),currency=settings.data?.currency||"USD";
      $("creatorCommission").textContent=rate.toFixed(2)+" %";
      $("creatorShare").textContent=(100-rate).toFixed(2)+" %";
+     const formatDate=value=>{if(!value)return "—";const date=new Date(value);return Number.isNaN(date.getTime())?"—":date.toLocaleString("fr-FR",{dateStyle:"medium",timeStyle:"short"})};
+     const entryLabels={sale_credit:"Vente confirmée",sale_refund:"Remboursement",withdrawal:"Retrait",withdrawal_paid:"Retrait payé",adjustment:"Ajustement",commission:"Commission"};
      root.replaceChildren();
-     if(!ledger.data?.length){root.textContent="Aucun mouvement financier enregistré pour le moment."; }
+     if(!ledger.data?.length){const empty=document.createElement("p");empty.className="muted finance-empty";empty.textContent="Aucun mouvement financier enregistré pour le moment. Les mouvements apparaîtront ici lorsqu'ils seront réellement inscrits dans le registre.";root.append(empty);}
      else ledger.data.forEach(item=>{
-       const row=document.createElement("div");row.style.cssText="border-top:1px solid #e5ebf3;padding:11px 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap";
+       const row=document.createElement("article");row.className="finance-row";
        const info=document.createElement("div"),title=document.createElement("strong"),desc=document.createElement("div"),date=document.createElement("div");
-       title.textContent=item.description||item.entry_type||"Mouvement";desc.className="muted";desc.textContent="Type : "+(item.entry_type||"—")+(item.commission_rate!=null?" · Commission appliquée : "+Number(item.commission_rate).toFixed(2)+" %":"");date.className="muted";date.textContent=item.created_at?new Date(item.created_at).toLocaleString("fr-FR"):"";
-       const amount=document.createElement("strong");amount.textContent=Number(item.amount_usd).toFixed(2)+" "+currency;info.append(title,desc,date);row.append(info,amount);root.append(row);
+       title.textContent=item.description||entryLabels[item.entry_type]||item.entry_type||"Mouvement";
+       desc.className="muted";desc.textContent=(entryLabels[item.entry_type]||item.entry_type||"Mouvement")+(item.commission_rate!=null?" · Commission appliquée : "+Number(item.commission_rate).toFixed(2)+" %":"");
+       date.className="muted";date.textContent="Enregistré le "+formatDate(item.created_at);
+       const amount=document.createElement("strong");amount.className="finance-amount";amount.textContent=Number(item.amount_usd||0).toFixed(2)+" "+currency;
+       info.append(title,desc,date);row.append(info,amount);root.append(row);
      });
      withdrawals.replaceChildren();
-     if(!requests.data?.length){withdrawals.textContent="Aucune demande de retrait enregistrée."; }
+     const withdrawalLabels={pending:"En attente",approved:"Approuvée",rejected:"Refusée",processing:"En cours de traitement",paid:"Payée",cancelled:"Annulée"};
+     if(!requests.data?.length){const empty=document.createElement("p");empty.className="muted finance-empty";empty.textContent="Aucune demande de retrait enregistrée.";withdrawals.append(empty);}
      else requests.data.forEach(item=>{
-       const row=document.createElement("div");row.style.cssText="border-top:1px solid #e5ebf3;padding:11px 0";
-       const title=document.createElement("strong"),meta=document.createElement("div"),note=document.createElement("div");
-       title.textContent=Number(item.amount_usd).toFixed(2)+" "+currency+" · "+(item.status||"Statut inconnu");
-       meta.className="muted";meta.textContent=(item.payout_method||"Méthode non précisée")+" · Demande : "+(item.requested_at?new Date(item.requested_at).toLocaleDateString("fr-FR"):"—");
-       row.append(title,meta);
-       if(item.admin_note){note.className="muted";note.textContent="Note de l'administration : "+item.admin_note;row.append(note)}
+       const row=document.createElement("article");row.className="withdrawal-row";
+       const head=document.createElement("div");head.className="withdrawal-head";
+       const title=document.createElement("strong");title.textContent=Number(item.amount_usd||0).toFixed(2)+" "+currency;
+       const badge=document.createElement("span");badge.className="finance-status";badge.textContent=withdrawalLabels[item.status]||item.status||"Statut inconnu";
+       head.append(title,badge);row.append(head);
+       const meta=document.createElement("div");meta.className="muted";meta.textContent="Méthode : "+(item.payout_method||"Non précisée")+" · Demande : "+formatDate(item.requested_at);row.append(meta);
+       if(item.reviewed_at){const reviewed=document.createElement("div");reviewed.className="muted";reviewed.textContent="Examinée le : "+formatDate(item.reviewed_at);row.append(reviewed)}
+       if(item.paid_at){const paid=document.createElement("div");paid.className="muted";paid.textContent="Paiement enregistré le : "+formatDate(item.paid_at);row.append(paid)}
+       if(item.creator_note){const note=document.createElement("div");note.className="muted finance-note";note.textContent="Ton message : "+item.creator_note;row.append(note)}
+       if(item.admin_note){const note=document.createElement("div");note.className="muted finance-note";note.textContent="Note de l'administration : "+item.admin_note;row.append(note)}
        if(item.payment_reference){const ref=document.createElement("div");ref.className="muted";ref.textContent="Référence de paiement : "+item.payment_reference;row.append(ref)}
        withdrawals.append(row);
      });
