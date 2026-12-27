@@ -17,7 +17,8 @@ for (const p of products) {
   const url = base + 'product-pages/' + encodeURIComponent(slug) + '.html';
   const title = esc(p.title + ' | ARLYX SHOPPING');
   const description = esc((p.description || 'Découvrez ce produit sur ARLYX SHOPPING.') + (p.price ? ' Prix affiché : ' + p.price + ' ' + (p.priceCurrency || 'EUR') + '.' : ''));
-  const image = esc(p.image || base + 'assets/log.png');
+  const imageValue = String(p.image || 'assets/log.png');
+  const image = esc(/^https?:\/\//i.test(imageValue) ? imageValue : base + imageValue.replace(/^\.\//, ''));
   const price = Number(p.price);
   const currency = esc(p.priceCurrency || p.currency || 'EUR');
   const priceMeta = Number.isFinite(price) && price > 0 ? '<meta property="product:price:amount" content="' + price + '"><meta property="product:price:currency" content="' + currency + '">' : '';
