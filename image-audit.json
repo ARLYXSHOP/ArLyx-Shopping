@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-27T18:56:46.386Z",
+  "checkedAt": "2026-12-27T18:59:50.161Z",
   "total": 254,
   "counts": {
-    "ok": 254
+    "ok-local": 254
   },
   "unavailable": [],
   "blocked": [],
@@ -10,2288 +10,1780 @@
     {
       "index": 1,
       "title": "JBL Tune 530BT — casque Bluetooth noir",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/png",
-      "finalUrl": "https://pl.jbl.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4f738fd7/01.LS_JBL_Tune_530BT_Product-Image_Hero_Black.png?sfrm=png&sw=537",
-      "image": "https://pl.jbl.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw4f738fd7/01.LS_JBL_Tune_530BT_Product-Image_Hero_Black.png?sfrm=png&sw=537"
+      "status": "ok-local",
+      "bytes": 203081,
+      "image": "./assets/product-images/001-jbl-tune-530bt-casque-bluetooth-noir.png"
     },
     {
       "index": 2,
       "title": "Anker 511 Nano 3 — chargeur USB-C 30 W",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx21gb8wl68pb7",
-      "image": "https://down-vn.img.susercontent.com/file/vn-11134207-7r98o-lx21gb8wl68pb7"
+      "status": "ok-local",
+      "bytes": 301831,
+      "image": "./assets/product-images/002-anker-511-nano-3-chargeur-usb-c-30-w.jpg"
     },
     {
       "index": 3,
       "title": "Anker Power Bank 20 000 mAh",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://file.hstatic.net/1000153276/file/pin_du_phong_anker_325_20000_15w_-_a1286_8_78f45d6ccb58440c849df4fdc71cee01_grande.png",
-      "image": "https://file.hstatic.net/1000153276/file/pin_du_phong_anker_325_20000_15w_-_a1286_8_78f45d6ccb58440c849df4fdc71cee01_grande.png"
+      "status": "ok-local",
+      "bytes": 11600,
+      "image": "./assets/product-images/003-anker-power-bank-20-000-mah.webp"
     },
     {
       "index": 4,
       "title": "Ninja Air Fryer MAX PRO 6,2 L",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://res.cloudinary.com/sharkninja/image/upload/f_auto%2Cq_auto/v1707837236/Spain/Ninja/Products/AF180EU/AF180EU_ES_00.jpg",
-      "image": "https://res.cloudinary.com/sharkninja/image/upload/f_auto%2Cq_auto/v1707837236/Spain/Ninja/Products/AF180EU/AF180EU_ES_00.jpg"
+      "status": "ok-local",
+      "bytes": 18441,
+      "image": "./assets/product-images/004-ninja-air-fryer-max-pro-6-2-l.avif"
     },
     {
       "index": 5,
       "title": "Roborock Q5 Pro — aspirateur robot",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://media2.nbb-cdn.de/images/products/Roborock-Q5-Pro-Front_2d09.jpg",
-      "image": "https://media2.nbb-cdn.de/images/products/Roborock-Q5-Pro-Front_2d09.jpg"
+      "status": "ok-local",
+      "bytes": 434442,
+      "image": "./assets/product-images/005-roborock-q5-pro-aspirateur-robot.jpg"
     },
     {
       "index": 6,
       "title": "Amazon Kindle 2024 — 16 Go",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://assets.target.com.au/transform/bd9e62aa-1619-4cae-85d1-84d72811de89/43526758-1?io=transform%3Afit%2Cwidth%3A1400%2Cheight%3A1600&output=webp&quality=90",
-      "image": "https://assets.target.com.au/transform/bd9e62aa-1619-4cae-85d1-84d72811de89/43526758-1?io=transform%3Afit%2Cwidth%3A1400%2Cheight%3A1600&output=webp&quality=90"
+      "status": "ok-local",
+      "bytes": 73924,
+      "image": "./assets/product-images/006-amazon-kindle-2024-16-go.avif"
     },
     {
       "index": 7,
       "title": "Nintendo Switch 2 — console hybride",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://store.nintendo.co.za/cdn/shop/files/NintendoSwitch2-HW-331_1400x1400.png?v=1747115653",
-      "image": "https://store.nintendo.co.za/cdn/shop/files/NintendoSwitch2-HW-331_1400x1400.png?v=1747115653"
+      "status": "ok-local",
+      "bytes": 49751,
+      "image": "./assets/product-images/007-nintendo-switch-2-console-hybride.avif"
     },
     {
       "index": 8,
       "title": "Apple AirTag — localiseur Bluetooth",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://www.switch.sg/cdn/shop/files/AirTag_PDP_Image_Position-3__WWEN_424b9a25-2cd4-4592-aae3-1df5cce8d747.jpg?v=1736274166&width=1445",
-      "image": "https://www.switch.sg/cdn/shop/files/AirTag_PDP_Image_Position-3__WWEN_424b9a25-2cd4-4592-aae3-1df5cce8d747.jpg?v=1736274166&width=1445"
+      "status": "ok-local",
+      "bytes": 22137,
+      "image": "./assets/product-images/008-apple-airtag-localiseur-bluetooth.avif"
     },
     {
       "index": 9,
       "title": "LEGO Botanicals — Orchidée (10311)",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://i5.walmartimages.com/asr/5d1e0c1e-2c69-4337-9453-e610dffe6ba8.92906a0d3adf53541a652d2f5ff94420.jpeg",
-      "image": "https://i5.walmartimages.com/asr/5d1e0c1e-2c69-4337-9453-e610dffe6ba8.92906a0d3adf53541a652d2f5ff94420.jpeg"
+      "status": "ok-local",
+      "bytes": 242051,
+      "image": "./assets/product-images/009-lego-botanicals-orchidee-10311.avif"
     },
     {
       "index": 10,
       "title": "LEGO Speed Champions — Ferrari SF-24 F1 (77242)",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://www.kroger.com/product/images/xlarge/front/0067341940527",
-      "image": "https://www.kroger.com/product/images/xlarge/front/0067341940527"
+      "status": "ok-local",
+      "bytes": 170685,
+      "image": "./assets/product-images/010-lego-speed-champions-ferrari-sf-24-f1-77242.jpg"
     },
     {
       "index": 11,
       "title": "Philips OneBlade 360 QP2824/31 — visage et corps",
-      "status": "ok",
-      "httpStatus": 200,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://a.allegroimg.com/original/11065b/b446a52945b99f47545f92db800f/Philips-OneBlade-360-QP2824-31-Hybrydowa-Golarka-do-Twarzy-i-Ciala",
-      "image": "https://a.allegroimg.com/original/11065b/b446a52945b99f47545f92db800f/Philips-OneBlade-360-QP2824-31-Hybrydowa-Golarka-do-Twarzy-i-Ciala"
+      "status": "ok-local",
+      "bytes": 573582,
+      "image": "./assets/product-images/011-philips-oneblade-360-qp2824-31-visage-et-corps.jpg"
     },
     {
       "index": 12,
       "title": "Apple AirPods 4",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://www.macnificent.co.za/cdn/shop/files/Apple_AirPods_4_1_f0741b21-a148-452d-a13b-8a591c887ead_1200x1200.jpg?v=1729240044",
-      "image": "https://www.macnificent.co.za/cdn/shop/files/Apple_AirPods_4_1_f0741b21-a148-452d-a13b-8a591c887ead_1200x1200.jpg?v=1729240044"
+      "status": "ok-local",
+      "bytes": 10568,
+      "image": "./assets/product-images/012-apple-airpods-4.avif"
     },
     {
       "index": 13,
       "title": "JBL Go 5",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://www.worldwidestereo.com/cdn/shop/files/JBL-Go-5-Waterproof-Portable-Bluetooth-Speaker-Teal-Blue-Image-01.jpg?v=1777176232",
-      "image": "https://www.worldwidestereo.com/cdn/shop/files/JBL-Go-5-Waterproof-Portable-Bluetooth-Speaker-Teal-Blue-Image-01.jpg?v=1777176232"
+      "status": "ok-local",
+      "bytes": 175968,
+      "image": "./assets/product-images/013-jbl-go-5.avif"
     },
     {
       "index": 14,
       "title": "Soundcore Q20i",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://i5.walmartimages.com/asr/21e5298e-fe33-4680-8c21-31eaba12c910.69a005ad978c9ea32a7b8db13b45db4a.jpeg?odnBg=FFFFFF&odnHeight=612&odnWidth=612",
-      "image": "https://i5.walmartimages.com/asr/21e5298e-fe33-4680-8c21-31eaba12c910.69a005ad978c9ea32a7b8db13b45db4a.jpeg?odnBg=FFFFFF&odnHeight=612&odnWidth=612"
+      "status": "ok-local",
+      "bytes": 12501,
+      "image": "./assets/product-images/014-soundcore-q20i.avif"
     },
     {
       "index": 15,
       "title": "INIU Batterie externe 20 000 mAh",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://www.nfm.com/on/demandware.static/-/Sites-nfm-master-catalog/default/dw8f085593/images/068/70/68702133-1.jpg",
-      "image": "https://www.nfm.com/on/demandware.static/-/Sites-nfm-master-catalog/default/dw8f085593/images/068/70/68702133-1.jpg"
+      "status": "ok-local",
+      "bytes": 48094,
+      "image": "./assets/product-images/015-iniu-batterie-externe-20-000-mah.avif"
     },
     {
       "index": 16,
       "title": "Samsung Galaxy SmartTag2",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/png",
-      "finalUrl": "https://shop.samsung.com/ie/images/products/29410/29629/2000x2000/EI-T5600BWEGEU.png",
-      "image": "https://shop.samsung.com/ie/images/products/29410/29629/2000x2000/EI-T5600BWEGEU.png"
+      "status": "ok-local",
+      "bytes": 726873,
+      "image": "./assets/product-images/016-samsung-galaxy-smarttag2.png"
     },
     {
       "index": 17,
       "title": "SanDisk Ultra microSD 256 Go",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/png",
-      "finalUrl": "https://cdn.cs.1worldsync.com/syndication/feeds/sandisk/inline-content/99/B222EA70775988964E69DC5B20D6BA360681B801_SANDISKULTRALITEUHSIMICROSD256GB_gallery.png",
-      "image": "https://cdn.cs.1worldsync.com/syndication/feeds/sandisk/inline-content/99/B222EA70775988964E69DC5B20D6BA360681B801_SANDISKULTRALITEUHSIMICROSD256GB_gallery.png"
+      "status": "ok-local",
+      "bytes": 801520,
+      "image": "./assets/product-images/017-sandisk-ultra-microsd-256-go.png"
     },
     {
       "index": 18,
       "title": "Samsung T7 SSD externe 1 To",
-      "status": "ok",
-      "httpStatus": 200,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://productimages.hepsiburada.net/s/51/1500/11073771733042.jpg",
-      "image": "https://productimages.hepsiburada.net/s/51/1500/11073771733042.jpg"
+      "status": "ok-local",
+      "bytes": 316784,
+      "image": "./assets/product-images/018-samsung-t7-ssd-externe-1-to.jpg"
     },
     {
       "index": 19,
       "title": "Logitech MX Master 3S",
-      "status": "ok",
-      "httpStatus": 200,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://ddtech.mx/assets/uploads/b3f4b2749f69c870e1957d4577a97bdd.jpg",
-      "image": "https://ddtech.mx/assets/uploads/b3f4b2749f69c870e1957d4577a97bdd.jpg"
+      "status": "ok-local",
+      "bytes": 170753,
+      "image": "./assets/product-images/019-logitech-mx-master-3s.jpg"
     },
     {
       "index": 20,
       "title": "Logitech K380 clavier Bluetooth",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://assistive.co.nz/wp-content/uploads/2021/08/k380-black.jpg",
-      "image": "https://assistive.co.nz/wp-content/uploads/2021/08/k380-black.jpg"
+      "status": "ok-local",
+      "bytes": 196225,
+      "image": "./assets/product-images/020-logitech-k380-clavier-bluetooth.jpg"
     },
     {
       "index": 21,
       "title": "Amazon Fire TV Stick HD 2026 — lecteur streaming",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://deals.smartcanucks.ca/images/offers/814004/amazon-fire-tv-stick-hd-newest-model-free-live-tv-alexa-voice-remote-powered-by-the-tv-effortless-setup-1-max.jpg",
-      "image": "https://deals.smartcanucks.ca/images/offers/814004/amazon-fire-tv-stick-hd-newest-model-free-live-tv-alexa-voice-remote-powered-by-the-tv-effortless-setup-1-max.jpg"
+      "status": "ok-local",
+      "bytes": 44739,
+      "image": "./assets/product-images/021-amazon-fire-tv-stick-hd-2026-lecteur-streaming.jpg"
     },
     {
       "index": 22,
       "title": "Philips Hue White — ampoule connectée E27",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://www.assets.signify.com/is/image/Signify/8719514288232-929002469202-Hue_W-A60-E27-EUR-on-TRN",
-      "image": "https://www.assets.signify.com/is/image/Signify/8719514288232-929002469202-Hue_W-A60-E27-EUR-on-TRN"
+      "status": "ok-local",
+      "bytes": 30176,
+      "image": "./assets/product-images/022-philips-hue-white-ampoule-connectee-e27.webp"
     },
     {
       "index": 23,
       "title": "TP-Link Tapo C200 — caméra Wi-Fi",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/png",
-      "finalUrl": "https://static.tp-link.com/Tapo-C200EU101908English01large_1625728548791X.png",
-      "image": "https://static.tp-link.com/Tapo-C200EU101908English01large_1625728548791X.png"
+      "status": "ok-local",
+      "bytes": 281604,
+      "image": "./assets/product-images/023-tp-link-tapo-c200-camera-wi-fi.png"
     },
     {
       "index": 24,
       "title": "Ninja Creami",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://assets.sharkninja.com/image/upload/dpr_1.0%2Cf_auto%2Cq_60/v1/Spain/PDP/Ninja/Ice%20Cream%20NC302EU/01.%20Parent%20NC302EU/Highlights/Ninja-NC300EU-ES-Creami-3-tarrinas-incluidas2?_i=AH",
-      "image": "https://assets.sharkninja.com/image/upload/dpr_1.0%2Cf_auto%2Cq_60/v1/Spain/PDP/Ninja/Ice%20Cream%20NC302EU/01.%20Parent%20NC302EU/Highlights/Ninja-NC300EU-ES-Creami-3-tarrinas-incluidas2?_i=AH"
+      "status": "ok-local",
+      "bytes": 30322,
+      "image": "./assets/product-images/024-ninja-creami.avif"
     },
     {
       "index": 25,
       "title": "Moulinex Easy Fry Max 5 L",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://media.s-bol.com/Pk7rmE84JzLW/lYNgAxl/550x673.jpg",
-      "image": "https://media.s-bol.com/Pk7rmE84JzLW/lYNgAxl/550x673.jpg"
+      "status": "ok-local",
+      "bytes": 29778,
+      "image": "./assets/product-images/025-moulinex-easy-fry-max-5-l.jpg"
     },
     {
       "index": 26,
       "title": "De’Longhi Dedica EC685 — machine espresso",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://cdn11.bigcommerce.com/s-sp9oc95xrw/products/41968/images/109249/dl1-1__91105.1753079026.386.513.png?c=2",
-      "image": "https://cdn11.bigcommerce.com/s-sp9oc95xrw/products/41968/images/109249/dl1-1__91105.1753079026.386.513.png?c=2"
+      "status": "ok-local",
+      "bytes": 36148,
+      "image": "./assets/product-images/026-de-longhi-dedica-ec685-machine-espresso.webp"
     },
     {
       "index": 27,
       "title": "BRITA Marella — carafe filtrante",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://media3.bsh-group.com/Product_Shots/MCSA02439943_00576666_marella_blanca021_def.webp",
-      "image": "https://media3.bsh-group.com/Product_Shots/MCSA02439943_00576666_marella_blanca021_def.webp"
+      "status": "ok-local",
+      "bytes": 70256,
+      "image": "./assets/product-images/027-brita-marella-carafe-filtrante.webp"
     },
     {
       "index": 28,
       "title": "Stanley Quencher H2.0 — gobelet isotherme 1,18 L",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://static.ftshp.digital/img/p/1/2/1/4/5/0/9/1214509-full_product.jpg",
-      "image": "https://static.ftshp.digital/img/p/1/2/1/4/5/0/9/1214509-full_product.jpg"
+      "status": "ok-local",
+      "bytes": 9108,
+      "image": "./assets/product-images/028-stanley-quencher-h2-0-gobelet-isotherme-1-18-l.webp"
     },
     {
       "index": 29,
       "title": "VASAGLE — bibliothèque industrielle 14 étagères",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://images.cdn.inspogroup.net/YIyi5vyVQfvqtuh88czwir5Bgo4dKU2AeintclKkGkM/czM6L/y9zdH/lsaWdodC1pbWctcHJvY2Vzc2luZy9waG90b2JveC9hODdhODhmMTBhMDk5Y2M0MTdlNDdlN2RiNjI3NjU4Yi5qcGc",
-      "image": "https://images.cdn.inspogroup.net/YIyi5vyVQfvqtuh88czwir5Bgo4dKU2AeintclKkGkM/czM6L/y9zdH/lsaWdodC1pbWctcHJvY2Vzc2luZy9waG90b2JveC9hODdhODhmMTBhMDk5Y2M0MTdlNDdlN2RiNjI3NjU4Yi5qcGc"
+      "status": "ok-local",
+      "bytes": 40302,
+      "image": "./assets/product-images/029-vasagle-bibliotheque-industrielle-14-etageres.webp"
     },
     {
       "index": 30,
       "title": "SONGMICS — penderie portable de rangement",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://songmicshome.co.uk/cdn/shop/files/UKRYG094G02-1_1000x1000.jpg?v=1780556847",
-      "image": "https://songmicshome.co.uk/cdn/shop/files/UKRYG094G02-1_1000x1000.jpg?v=1780556847"
+      "status": "ok-local",
+      "bytes": 25689,
+      "image": "./assets/product-images/030-songmics-penderie-portable-de-rangement.avif"
     },
     {
       "index": 31,
       "title": "LEGO Botanicals Bambou de la chance 10344",
-      "status": "ok",
-      "httpStatus": 200,
-      "contentType": "image/webp",
-      "finalUrl": "https://vedes-15178.kxcdn.com/media/getproductmainimage/zoom/38542079/38542079_5702017814650_H_10344_boxprod.jpg",
-      "image": "https://vedes-15178.kxcdn.com/media/getproductmainimage/zoom/38542079/38542079_5702017814650_H_10344_boxprod.jpg"
+      "status": "ok-local",
+      "bytes": 48914,
+      "image": "./assets/product-images/031-lego-botanicals-bambou-de-la-chance-10344.webp"
     },
     {
       "index": 32,
       "title": "LEGO Speed Champions Mercedes F1 77244",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://api.lego.me/medias/-original-77244-1.jpg-convert-360x240?context=bWFzdGVyfGF6dXJlaW1hZ2VzfDE1MzA5fGltYWdlL2pwZWd8YURVekwyZ3pNQzh4TWpVek9UQXdPVGc1TWpNNE1pOHZiM0pwWjJsdVlXd3ZOemN5TkRSZk1TNXFjR2RmWTI5dWRtVnlkQzB6TmpCNE1qUXd8MGU0MWE1NzYyMjIxNDM4ZTQzNjcyZmY3NmViNmIwYzhmYTZkMDQ1N2Q0YzgwMDMxZDFkZjE1ZDAwNzI5NzU2ZA",
-      "image": "https://api.lego.me/medias/-original-77244-1.jpg-convert-360x240?context=bWFzdGVyfGF6dXJlaW1hZ2VzfDE1MzA5fGltYWdlL2pwZWd8YURVekwyZ3pNQzh4TWpVek9UQXdPVGc1TWpNNE1pOHZiM0pwWjJsdVlXd3ZOemN5TkRSZk1TNXFjR2RmWTI5dWRtVnlkQzB6TmpCNE1qUXd8MGU0MWE1NzYyMjIxNDM4ZTQzNjcyZmY3NmViNmIwYzhmYTZkMDQ1N2Q0YzgwMDMxZDFkZjE1ZDAwNzI5NzU2ZA"
+      "status": "ok-local",
+      "bytes": 12088,
+      "image": "./assets/product-images/032-lego-speed-champions-mercedes-f1-77244.webp"
     },
     {
       "index": 33,
       "title": "UNO Mattel — jeu de cartes classique",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://shop.mattel.com.au/cdn/shop/files/w2087.png?v=1688900884&width=1445",
-      "image": "https://shop.mattel.com.au/cdn/shop/files/w2087.png?v=1688900884&width=1445"
+      "status": "ok-local",
+      "bytes": 98582,
+      "image": "./assets/product-images/033-uno-mattel-jeu-de-cartes-classique.avif"
     },
     {
       "index": 34,
       "title": "Flip 7 — jeu de cartes",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://static.wixstatic.com/media/ff795b_3836abb041ba4677a4ef64ee22665521~mv2.jpg/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/ff795b_3836abb041ba4677a4ef64ee22665521~mv2.jpg",
-      "image": "https://static.wixstatic.com/media/ff795b_3836abb041ba4677a4ef64ee22665521~mv2.jpg/v1/fill/w_980%2Ch_980%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/ff795b_3836abb041ba4677a4ef64ee22665521~mv2.jpg"
+      "status": "ok-local",
+      "bytes": 82429,
+      "image": "./assets/product-images/034-flip-7-jeu-de-cartes.avif"
     },
     {
       "index": 35,
       "title": "Crayola Creative Art Box — kit créatif 125 pièces",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://www.crayola.com/images/default-source/product-images/art-kits-and-easels/04-1420-0-200_creative-art-box_f2.jpg?sfvrsn=a4d1fd2e_1",
-      "image": "https://www.crayola.com/images/default-source/product-images/art-kits-and-easels/04-1420-0-200_creative-art-box_f2.jpg?sfvrsn=a4d1fd2e_1"
+      "status": "ok-local",
+      "bytes": 62919,
+      "image": "./assets/product-images/035-crayola-creative-art-box-kit-creatif-125-pieces.jpg"
     },
     {
       "index": 36,
       "title": "VTech Peek & Turn — livre interactif d’éveil",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://cdn.vtech-store.com/cdn/10997/2026/05/02/main-VTech-Baby-Peek-and-Turn-Discovery-Book-7759085-1070.jpg",
-      "image": "https://cdn.vtech-store.com/cdn/10997/2026/05/02/main-VTech-Baby-Peek-and-Turn-Discovery-Book-7759085-1070.jpg"
+      "status": "ok-local",
+      "bytes": 101958,
+      "image": "./assets/product-images/036-vtech-peek-turn-livre-interactif-d-eveil.jpg"
     },
     {
       "index": 37,
       "title": "The Ordinary Niacinamide 10% + Zinc 1% — sérum 30 ml",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://down-my.img.susercontent.com/file/sg-11134207-7reoh-m2h0w083p9t6c5",
-      "image": "https://down-my.img.susercontent.com/file/sg-11134207-7reoh-m2h0w083p9t6c5"
+      "status": "ok-local",
+      "bytes": 128498,
+      "image": "./assets/product-images/037-the-ordinary-niacinamide-10-zinc-1-serum-30-ml.jpg"
     },
     {
       "index": 38,
       "title": "CeraVe — crème hydratante 454 g",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://healtsy.com/cdn/shop/products/3429.jpg?v=1699276413",
-      "image": "https://healtsy.com/cdn/shop/products/3429.jpg?v=1699276413"
+      "status": "ok-local",
+      "bytes": 38069,
+      "image": "./assets/product-images/038-cerave-creme-hydratante-454-g.avif"
     },
     {
       "index": 39,
       "title": "La Roche-Posay Anthelios UVMune 400 SPF50+",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m908a8sxpr9549",
-      "image": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m908a8sxpr9549"
+      "status": "ok-local",
+      "bytes": 207921,
+      "image": "./assets/product-images/039-la-roche-posay-anthelios-uvmune-400-spf50.jpg"
     },
     {
       "index": 40,
       "title": "Philips Series 5000 BT5502/13 — tondeuse barbe",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://m.media-amazon.com/images/I/71ZM7O6uswL._AC_UF1000%2C1000_QL80_.jpg",
-      "image": "https://m.media-amazon.com/images/I/71ZM7O6uswL._AC_UF1000%2C1000_QL80_.jpg"
+      "status": "ok-local",
+      "bytes": 75361,
+      "image": "./assets/product-images/040-philips-series-5000-bt5502-13-tondeuse-barbe.jpg"
     },
     {
       "index": 41,
       "title": "L’Oréal Paris Elseve Total Repair 5 — shampooing",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://gomagcdn.ro/domains/greenonline.ro/files/product/large/Sampon-L%27Oreal-Paris-Elseve-Total-Repair-400ml-261-9257.jpg",
-      "image": "https://gomagcdn.ro/domains/greenonline.ro/files/product/large/Sampon-L%27Oreal-Paris-Elseve-Total-Repair-400ml-261-9257.jpg"
+      "status": "ok-local",
+      "bytes": 21166,
+      "image": "./assets/product-images/041-l-oreal-paris-elseve-total-repair-5-shampooing.webp"
     },
     {
       "index": 42,
       "title": "Nike Brasilia — sac de sport",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d%2Cc_scale%2Cfl_relative%2Cw_1.0%2Ch_1.0%2Cfl_layer_apply/43705a32-e9a3-48bb-9dc7-5fc6a80f6320/NK%2BBRSLA%2BM%2BDUFF%2B-%2BX.png",
-      "image": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d%2Cc_scale%2Cfl_relative%2Cw_1.0%2Ch_1.0%2Cfl_layer_apply/43705a32-e9a3-48bb-9dc7-5fc6a80f6320/NK%2BBRSLA%2BM%2BDUFF%2B-%2BX.png"
+      "status": "ok-local",
+      "bytes": 44670,
+      "image": "./assets/product-images/042-nike-brasilia-sac-de-sport.avif"
     },
     {
       "index": 43,
       "title": "adidas Aero — tapis de fitness 8 mm",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://vasukifitness.com/cdn/shop/files/adyg-10100bk_adidas_yoga-mat---8mm---black_product-03_25363264187.jpg?v=1718004995",
-      "image": "https://vasukifitness.com/cdn/shop/files/adyg-10100bk_adidas_yoga-mat---8mm---black_product-03_25363264187.jpg?v=1718004995"
+      "status": "ok-local",
+      "bytes": 34220,
+      "image": "./assets/product-images/043-adidas-aero-tapis-de-fitness-8-mm.avif"
     },
     {
       "index": 44,
       "title": "PUMA Sport Crew — lot de 3 paires de chaussettes",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images.puma.com/image/upload/f_auto%2Cq_auto%2Cb_rgb%3Afafafa%2Cw_2000%2Ch_2000/global/907940/03/fnd/EEA/fmt/png/Calcetines-unisex-ligeros-PUMA-Sport-Crew%2C-pack-de-3-pares",
-      "image": "https://images.puma.com/image/upload/f_auto%2Cq_auto%2Cb_rgb%3Afafafa%2Cw_2000%2Ch_2000/global/907940/03/fnd/EEA/fmt/png/Calcetines-unisex-ligeros-PUMA-Sport-Crew%2C-pack-de-3-pares"
+      "status": "ok-local",
+      "bytes": 213715,
+      "image": "./assets/product-images/044-puma-sport-crew-lot-de-3-paires-de-chaussettes.jpg"
     },
     {
       "index": 45,
       "title": "Eastpak Padded Pak’r — sac à dos noir",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://www.martellimoda.com/sync/foto/126---eastpak---EK0006200081_1_P.JPG",
-      "image": "https://www.martellimoda.com/sync/foto/126---eastpak---EK0006200081_1_P.JPG"
+      "status": "ok-local",
+      "bytes": 259832,
+      "image": "./assets/product-images/045-eastpak-padded-pak-r-sac-a-dos-noir.jpg"
     },
     {
       "index": 46,
       "title": "Amazon Basics — lot de 12 piles AAA rechargeables",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/gif",
-      "finalUrl": "https://images-na.ssl-images-amazon.com/images/P/B007B9NXAC.01.LZZZZZZZ.jpg",
-      "image": "https://images-na.ssl-images-amazon.com/images/P/B007B9NXAC.01.LZZZZZZZ.jpg"
+      "status": "ok-local",
+      "bytes": 43,
+      "image": "./assets/product-images/046-amazon-basics-lot-de-12-piles-aaa-rechargeables.gif"
     },
     {
       "index": 47,
       "title": "Duracell — lot de 12 piles AA",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://prod-spinneys-cdn-new.azureedge.net/media/images/products/2025/05/5000394132559.jpg",
-      "image": "https://prod-spinneys-cdn-new.azureedge.net/media/images/products/2025/05/5000394132559.jpg"
+      "status": "ok-local",
+      "bytes": 136577,
+      "image": "./assets/product-images/047-duracell-lot-de-12-piles-aa.jpg"
     },
     {
       "index": 48,
       "title": "Catsan — litière agglomérante pour chat 10 L",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://www.petloverscentre.com.my/Files/Images/Ecom/Products/Large/73190.jpg",
-      "image": "https://www.petloverscentre.com.my/Files/Images/Ecom/Products/Large/73190.jpg"
+      "status": "ok-local",
+      "bytes": 251180,
+      "image": "./assets/product-images/048-catsan-litiere-agglomerante-pour-chat-10-l.jpg"
     },
     {
       "index": 49,
       "title": "Felix Party Mix Original — friandises pour chat",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://i.moyo.ua/img/products/5361/84_1500.jpg",
-      "image": "https://i.moyo.ua/img/products/5361/84_1500.jpg"
+      "status": "ok-local",
+      "bytes": 175809,
+      "image": "./assets/product-images/049-felix-party-mix-original-friandises-pour-chat.jpg"
     },
     {
       "index": 50,
       "title": "KONG Classic — jouet en caoutchouc pour chien",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://cdn11.bigcommerce.com/s-k3kxaf4rop/images/stencil/1280x1280/products/2003/20932/64f823df-65a6-4bd8-a484-31ef1345db3d_large__82133.1798366266.386.513.jpg?c=1",
-      "image": "https://cdn11.bigcommerce.com/s-k3kxaf4rop/images/stencil/1280x1280/products/2003/20932/64f823df-65a6-4bd8-a484-31ef1345db3d_large__82133.1798366266.386.513.jpg?c=1"
+      "status": "ok-local",
+      "bytes": 92323,
+      "image": "./assets/product-images/050-kong-classic-jouet-en-caoutchouc-pour-chien.jpg"
     },
     {
       "index": 51,
       "title": "FURminator — brosse anti-mue pour chien",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://www.maxizoo.dk/cdn/shop/files/142748_1_base_thumbnail_small_ea98dc8c-2ae3-4d3c-96eb-086a3e151005.jpg?v=1772449977&width=460",
-      "image": "https://www.maxizoo.dk/cdn/shop/files/142748_1_base_thumbnail_small_ea98dc8c-2ae3-4d3c-96eb-086a3e151005.jpg?v=1772449977&width=460"
+      "status": "ok-local",
+      "bytes": 10611,
+      "image": "./assets/product-images/051-furminator-brosse-anti-mue-pour-chien.avif"
     },
     {
       "index": 52,
       "title": "Moleskine Classic — carnet noir couverture rigide",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://cld-assets.dick-blick.com/image/upload/f_auto/q_auto/v1748374693/11800-2022-M-4ww.jpg",
-      "image": "https://cld-assets.dick-blick.com/image/upload/f_auto/q_auto/v1748374693/11800-2022-M-4ww.jpg"
+      "status": "ok-local",
+      "bytes": 284850,
+      "image": "./assets/product-images/052-moleskine-classic-carnet-noir-couverture-rigide.avif"
     },
     {
       "index": 53,
       "title": "Pilot FriXion Ball — lot de 12 stylos effaçables",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://media.cdn.kaufland.de/product-images/1024x1024/ab2502078e58d07d2222377fc77d81a9.jpg",
-      "image": "https://media.cdn.kaufland.de/product-images/1024x1024/ab2502078e58d07d2222377fc77d81a9.jpg"
+      "status": "ok-local",
+      "bytes": 187025,
+      "image": "./assets/product-images/053-pilot-frixion-ball-lot-de-12-stylos-effacables.jpg"
     },
     {
       "index": 54,
       "title": "Samsonite Upscape — valise cabine",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://c.cdnmp.net/722917884/p/m/6/samsonite-upscape-kofer-kabinski~148026.jpg",
-      "image": "https://c.cdnmp.net/722917884/p/m/6/samsonite-upscape-kofer-kabinski~148026.jpg"
+      "status": "ok-local",
+      "bytes": 30463,
+      "image": "./assets/product-images/054-samsonite-upscape-valise-cabine.jpg"
     },
     {
       "index": 55,
       "title": "Anker PowerExtend — adaptateur de voyage 30 W",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://discountstore.pk/cdn/shop/files/sg-11134201-7qvea-lgkgo43ceg3y28.webp?v=1726825507",
-      "image": "https://discountstore.pk/cdn/shop/files/sg-11134201-7qvea-lgkgo43ceg3y28.webp?v=1726825507"
+      "status": "ok-local",
+      "bytes": 7414,
+      "image": "./assets/product-images/055-anker-powerextend-adaptateur-de-voyage-30-w.webp"
     },
     {
       "index": 56,
       "title": "Revlon One-Step Volumiser — brosse soufflante",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://cdn.shop-apotheke.com/images/mp/prod/aad2a788d7184152ad07cfd646d5561c",
-      "image": "https://cdn.shop-apotheke.com/images/mp/prod/aad2a788d7184152ad07cfd646d5561c"
+      "status": "ok-local",
+      "bytes": 135560,
+      "image": "./assets/product-images/056-revlon-one-step-volumiser-brosse-soufflante.jpg"
     },
     {
       "index": 57,
       "title": "Xiaomi Smart Band 10 — bracelet connecté",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://mobilestore.ec/wp-content/uploads/2025/07/Xiaomi-Smart-Band-10-Negro-Mobile-Store-Ecuador.jpg",
-      "image": "https://mobilestore.ec/wp-content/uploads/2025/07/Xiaomi-Smart-Band-10-Negro-Mobile-Store-Ecuador.jpg"
+      "status": "ok-local",
+      "bytes": 25698,
+      "image": "./assets/product-images/057-xiaomi-smart-band-10-bracelet-connecte.webp"
     },
     {
       "index": 58,
       "title": "Amazon Kindle Paperwhite 2024 — liseuse 16 Go",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/png",
-      "finalUrl": "https://c0.lestechnophiles.com/images.frandroid.com/wp-content/uploads/2024/10/amazon-kindle-paperwhite-2024-frandroid-2024-300x300.png?key=3fc84bac&resize=290%2C290",
-      "image": "https://c0.lestechnophiles.com/images.frandroid.com/wp-content/uploads/2024/10/amazon-kindle-paperwhite-2024-frandroid-2024-300x300.png?key=3fc84bac&resize=290%2C290"
+      "status": "ok-local",
+      "bytes": 20404,
+      "image": "./assets/product-images/058-amazon-kindle-paperwhite-2024-liseuse-16-go.png"
     },
     {
       "index": 59,
       "title": "Ravensburger Premium — puzzle paysage lavande 1000 pièces",
-      "status": "ok",
-      "httpStatus": 200,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://prod-api.mediaexpert.pl/api/images/gallery/thumbnails/images/28/2886593/RAVENSBURGER-Premium-Sielski-krajobraz-1000-elementow-pudelko-skos.jpg",
-      "image": "https://prod-api.mediaexpert.pl/api/images/gallery/thumbnails/images/28/2886593/RAVENSBURGER-Premium-Sielski-krajobraz-1000-elementow-pudelko-skos.jpg"
+      "status": "ok-local",
+      "bytes": 549807,
+      "image": "./assets/product-images/059-ravensburger-premium-puzzle-paysage-lavande-1000-pieces.jpg"
     },
     {
       "index": 60,
       "title": "Oral-B iO Series 5 — brosse à dents électrique",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://i5.walmartimages.com/seo/Oral-B-iO-Series-5-Electric-Toothbrush-with-1-Brush-Head-Rechargeable-White-for-Adults-and-Children-3_df88d029-2ff1-4385-bd4b-feae400c02a1.f535ccce3f76aa3692ca95818d0f5ea1.jpeg",
-      "image": "https://i5.walmartimages.com/seo/Oral-B-iO-Series-5-Electric-Toothbrush-with-1-Brush-Head-Rechargeable-White-for-Adults-and-Children-3_df88d029-2ff1-4385-bd4b-feae400c02a1.f535ccce3f76aa3692ca95818d0f5ea1.jpeg"
+      "status": "ok-local",
+      "bytes": 135291,
+      "image": "./assets/product-images/060-oral-b-io-series-5-brosse-a-dents-electrique.avif"
     },
     {
       "index": 61,
       "title": "Tefal Ingenio — batterie de cuisine 11 pièces",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://cdn5.elipso.hr/elipsowebmedia/images/xbig/164940.jpg",
-      "image": "https://cdn5.elipso.hr/elipsowebmedia/images/xbig/164940.jpg"
+      "status": "ok-local",
+      "bytes": 42959,
+      "image": "./assets/product-images/061-tefal-ingenio-batterie-de-cuisine-11-pieces.jpg"
     },
     {
       "index": 62,
       "title": "Apple AirPods 5 — écouteurs sans fil",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://cdn.tmobile.com/content/dam/t-mobile/en-p/accessories/195951378978/195951378978-rightimage.png",
-      "image": "https://cdn.tmobile.com/content/dam/t-mobile/en-p/accessories/195951378978/195951378978-rightimage.png"
+      "status": "ok-local",
+      "bytes": 11024,
+      "image": "./assets/product-images/062-apple-airpods-5-ecouteurs-sans-fil.avif"
     },
     {
       "index": 63,
       "title": "LEGO Botanicals — Petites plantes souriantes 10349",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://static.alipson.fr/m878/p2809878/p1_FULL.jpg",
-      "image": "https://static.alipson.fr/m878/p2809878/p1_FULL.jpg"
+      "status": "ok-local",
+      "bytes": 147316,
+      "image": "./assets/product-images/063-lego-botanicals-petites-plantes-souriantes-10349.jpg"
     },
     {
       "index": 64,
       "title": "Speedbac — jeu de société",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://www.variantes.com/43589-large_default/speed-bac.jpg",
-      "image": "https://www.variantes.com/43589-large_default/speed-bac.jpg"
+      "status": "ok-local",
+      "bytes": 132575,
+      "image": "./assets/product-images/064-speedbac-jeu-de-societe.jpg"
     },
     {
       "index": 65,
       "title": "Mouton Mouton — jeu de société",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://imaginaire.com/docs/PIX1897.JPG",
-      "image": "https://imaginaire.com/docs/PIX1897.JPG"
+      "status": "ok-local",
+      "bytes": 63502,
+      "image": "./assets/product-images/065-mouton-mouton-jeu-de-societe.jpg"
     },
     {
       "index": 66,
       "title": "Clementoni Pen Creator Studio — K-Pop Demon Hunters",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://dam.elcorteingles.es/producto/www-001097631067598-00.jpg",
-      "image": "https://dam.elcorteingles.es/producto/www-001097631067598-00.jpg"
+      "status": "ok-local",
+      "bytes": 150137,
+      "image": "./assets/product-images/066-clementoni-pen-creator-studio-k-pop-demon-hunters.avif"
     },
     {
       "index": 67,
       "title": "Pili Pili — jeu de cartes",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://atmgaming.de/cdn/shop/files/3770011991860_PiliPili_OnlineShop1_e0e4dd21-eea3-4433-947e-5abaf52c76ea.png?v=1759783341&width=700",
-      "image": "https://atmgaming.de/cdn/shop/files/3770011991860_PiliPili_OnlineShop1_e0e4dd21-eea3-4433-947e-5abaf52c76ea.png?v=1759783341&width=700"
+      "status": "ok-local",
+      "bytes": 50803,
+      "image": "./assets/product-images/067-pili-pili-jeu-de-cartes.avif"
     },
     {
       "index": 68,
       "title": "JBL Tune 730BT — casque Bluetooth noir",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://uk.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw10c4b4df/01.LS_JBL_Tune_730BT_Product_Image_Hero_Black.png?sh=680&sw=680",
-      "image": "https://uk.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw10c4b4df/01.LS_JBL_Tune_730BT_Product_Image_Hero_Black.png?sh=680&sw=680"
+      "status": "ok-local",
+      "bytes": 32690,
+      "image": "./assets/product-images/068-jbl-tune-730bt-casque-bluetooth-noir.webp"
     },
     {
       "index": 69,
       "title": "LEGO Game Boy 72046 — modèle de collection",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://juguetibici.com/cdn/shop/files/72046_Box2_v39_1024x1024.jpg?v=1753389581",
-      "image": "https://juguetibici.com/cdn/shop/files/72046_Box2_v39_1024x1024.jpg?v=1753389581"
+      "status": "ok-local",
+      "bytes": 50589,
+      "image": "./assets/product-images/069-lego-game-boy-72046-modele-de-collection.avif"
     },
     {
       "index": 70,
       "title": "Pokémon JCC — Elite Trainer Box 30th Celebration",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://i.ebayimg.com/thumbs/images/g/604AAeSw2WlqsZaz/s-l500.jpg",
-      "image": "https://i.ebayimg.com/thumbs/images/g/604AAeSw2WlqsZaz/s-l500.jpg"
+      "status": "ok-local",
+      "bytes": 54317,
+      "image": "./assets/product-images/070-pokemon-jcc-elite-trainer-box-30th-celebration.jpg"
     },
     {
       "index": 71,
       "title": "Fujifilm Instax Mini 13 — appareil photo instantané",
-      "status": "ok",
-      "httpStatus": 200,
-      "contentType": "image/png",
-      "finalUrl": "https://images-us-prod.cms.commerce.dynamics.com/cms/api/hbzzfqllpg/imageFileData/search?fileName=%2FProducts%2FV171FUJ080_000_001.png",
-      "image": "https://images-us-prod.cms.commerce.dynamics.com/cms/api/hbzzfqllpg/imageFileData/search?fileName=%2FProducts%2FV171FUJ080_000_001.png"
+      "status": "ok-local",
+      "bytes": 1166346,
+      "image": "./assets/product-images/071-fujifilm-instax-mini-13-appareil-photo-instantane.png"
     },
     {
       "index": 72,
       "title": "Nespresso Vertuo — assortiment de 40 capsules",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://i5.walmartimages.com/seo/Nespresso-Capsules-Vertuo-Medium-Dark-Roast-Coffee-Variety-Pack-Melozio-Stormio-Altissio-Double-Espresso-Chiaro-40-Count-Coffee-Espresso-Pods-Brews-7_3f5c4fb6-a89d-41e0-b253-310036b4cb74.22bb27ef5c1c6949678974ab87134e98.jpeg?odnBg=FFFFFF&odnHeight=768&odnWidth=768",
-      "image": "https://i5.walmartimages.com/seo/Nespresso-Capsules-Vertuo-Medium-Dark-Roast-Coffee-Variety-Pack-Melozio-Stormio-Altissio-Double-Espresso-Chiaro-40-Count-Coffee-Espresso-Pods-Brews-7_3f5c4fb6-a89d-41e0-b253-310036b4cb74.22bb27ef5c1c6949678974ab87134e98.jpeg?odnBg=FFFFFF&odnHeight=768&odnWidth=768"
+      "status": "ok-local",
+      "bytes": 22253,
+      "image": "./assets/product-images/072-nespresso-vertuo-assortiment-de-40-capsules.avif"
     },
     {
       "index": 73,
       "title": "Bosch IXO 7 — visseuse sans fil",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://adwatmisr.com/cdn/shop/files/IXO7_2.jpg?v=1694695688",
-      "image": "https://adwatmisr.com/cdn/shop/files/IXO7_2.jpg?v=1694695688"
+      "status": "ok-local",
+      "bytes": 20588,
+      "image": "./assets/product-images/073-bosch-ixo-7-visseuse-sans-fil.avif"
     },
     {
       "index": 74,
       "title": "TP-Link Tapo P110 — prise connectée Wi-Fi",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://re.now/cdn/shop/files/OPM1615_TP-Link_TapoP110-alypistorasia_null_image2.png?v=1766823033&width=1000",
-      "image": "https://re.now/cdn/shop/files/OPM1615_TP-Link_TapoP110-alypistorasia_null_image2.png?v=1766823033&width=1000"
+      "status": "ok-local",
+      "bytes": 30790,
+      "image": "./assets/product-images/074-tp-link-tapo-p110-prise-connectee-wi-fi.avif"
     },
     {
       "index": 75,
       "title": "Sony WH-CH720N — casque Bluetooth à réduction de bruit",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://ee-emma.s3.us-east-1.amazonaws.com/ebay/WHCH720NB/207858.jpg",
-      "image": "https://ee-emma.s3.us-east-1.amazonaws.com/ebay/WHCH720NB/207858.jpg"
+      "status": "ok-local",
+      "bytes": 31300,
+      "image": "./assets/product-images/075-sony-wh-ch720n-casque-bluetooth-a-reduction-de-bruit.jpg"
     },
     {
       "index": 76,
       "title": "JBL Flip 7 — enceinte Bluetooth portable rose",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://mm.jbl.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0951f0fa/JBL_FLIP_7_HERO_PINK_068_x1.jpg?sw=1200&sh=1200&sm=fit&sfrm=png",
-      "image": "https://mm.jbl.com/dw/image/v2/AAUJ_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw0951f0fa/JBL_FLIP_7_HERO_PINK_068_x1.jpg?sw=1200&sh=1200&sm=fit&sfrm=png"
+      "status": "ok-local",
+      "bytes": 161402,
+      "image": "./assets/product-images/076-jbl-flip-7-enceinte-bluetooth-portable-rose.jpg"
     },
     {
       "index": 77,
       "title": "Garmin vívoactive 5 — montre connectée",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://cdn11.bigcommerce.com/s-8ek7z3h3jn/images/stencil/1280x1280/products/10603/64063/garmin-vivoactive-5-smartwatch-slate-or-010-02862-10__88429.1741947187.jpg?c=1%3Fimbypass%3Don",
-      "image": "https://cdn11.bigcommerce.com/s-8ek7z3h3jn/images/stencil/1280x1280/products/10603/64063/garmin-vivoactive-5-smartwatch-slate-or-010-02862-10__88429.1741947187.jpg?c=1%3Fimbypass%3Don"
+      "status": "ok-local",
+      "bytes": 28964,
+      "image": "./assets/product-images/077-garmin-vivoactive-5-montre-connectee.webp"
     },
     {
       "index": 78,
       "title": "Shokz OpenRun Pro 2 — casque à conduction osseuse",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://enjoyyourbike.imgbolt.de/media/image/34/ec/e0/94235270_01.jpg",
-      "image": "https://enjoyyourbike.imgbolt.de/media/image/34/ec/e0/94235270_01.jpg"
+      "status": "ok-local",
+      "bytes": 26860,
+      "image": "./assets/product-images/078-shokz-openrun-pro-2-casque-a-conduction-osseuse.avif"
     },
     {
       "index": 79,
       "title": "TP-Link Tapo C210 — caméra intérieure 2K",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://static.tp-link.com/upload/image-line/01_normal_20230524004739b.jpg",
-      "image": "https://static.tp-link.com/upload/image-line/01_normal_20230524004739b.jpg"
+      "status": "ok-local",
+      "bytes": 82821,
+      "image": "./assets/product-images/079-tp-link-tapo-c210-camera-interieure-2k.jpg"
     },
     {
       "index": 80,
       "title": "Bosch EasyDrill 18V-40 — perceuse-visseuse sans fil",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://www.bosch-diy.com/imagestorage/fr-fr/easydrill-18v-40-53207-hires-png-rgb-oneux-368938_w_1600_h_800.png?imgHeight=800&imgWidth=1600",
-      "image": "https://www.bosch-diy.com/imagestorage/fr-fr/easydrill-18v-40-53207-hires-png-rgb-oneux-368938_w_1600_h_800.png?imgHeight=800&imgWidth=1600"
+      "status": "ok-local",
+      "bytes": 72644,
+      "image": "./assets/product-images/080-bosch-easydrill-18v-40-perceuse-visseuse-sans-fil.webp"
     },
     {
       "index": 81,
       "title": "Kärcher WD 2 Plus — aspirateur eau et poussières",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://dietrich-baustoffe.com/media/mdb_gallery/1628000_hero_02_300_dpi_jpg.jpg",
-      "image": "https://dietrich-baustoffe.com/media/mdb_gallery/1628000_hero_02_300_dpi_jpg.jpg"
+      "status": "ok-local",
+      "bytes": 1579758,
+      "image": "./assets/product-images/081-karcher-wd-2-plus-aspirateur-eau-et-poussieres.jpg"
     },
     {
       "index": 82,
       "title": "Nespresso Inissia EN 80.B — machine à café",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://kaffek.pt/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/n/e/nespresso-inissia-en-80b-0002.jpg",
-      "image": "https://kaffek.pt/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/n/e/nespresso-inissia-en-80b-0002.jpg"
+      "status": "ok-local",
+      "bytes": 1692,
+      "image": "./assets/product-images/082-nespresso-inissia-en-80-b-machine-a-cafe.jpg"
     },
     {
       "index": 83,
       "title": "Moulinex Easy Fry Dual XXL — friteuse sans huile",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/png",
-      "finalUrl": "https://www.facilitea.com/on/demandware.static/-/Sites-promocaixa-m-catalog/default/dwdb90c2a0/hogar/pequenoelectrodomesticos/121-4007912/121-4007912_02.png",
-      "image": "https://www.facilitea.com/on/demandware.static/-/Sites-promocaixa-m-catalog/default/dwdb90c2a0/hogar/pequenoelectrodomesticos/121-4007912/121-4007912_02.png"
+      "status": "ok-local",
+      "bytes": 184484,
+      "image": "./assets/product-images/083-moulinex-easy-fry-dual-xxl-friteuse-sans-huile.png"
     },
     {
       "index": 84,
       "title": "Oral-B Vitality Pro — brosse à dents électrique",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://shop15101.sfstatic.io/upload_dir/shop/_thumbs/1-4599.w1200.jpg",
-      "image": "https://shop15101.sfstatic.io/upload_dir/shop/_thumbs/1-4599.w1200.jpg"
+      "status": "ok-local",
+      "bytes": 65462,
+      "image": "./assets/product-images/084-oral-b-vitality-pro-brosse-a-dents-electrique.webp"
     },
     {
       "index": 85,
       "title": "Fisher-Price Ma Loutre Câlins Bonne Nuit",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://static.alipson.fr/m162/p381162/p2_FULL.jpg",
-      "image": "https://static.alipson.fr/m162/p381162/p2_FULL.jpg"
+      "status": "ok-local",
+      "bytes": 135420,
+      "image": "./assets/product-images/085-fisher-price-ma-loutre-calins-bonne-nuit.jpg"
     },
     {
       "index": 86,
       "title": "WaterWipes — lingettes bébé peau sensible",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://i5.walmartimages.com/seo/WaterWipes-Original-99-9-Water-Based-Baby-Wipes-Unscented-1-Resealable-Pack-60-Wipes-Pack-of-4_a68259e5-0f68-471a-b95d-8928d162fd53.a9a453194b5caecc89f8c4fa7b7ee9c9.jpeg?odnBg=FFFFFF&odnHeight=640&odnWidth=640",
-      "image": "https://i5.walmartimages.com/seo/WaterWipes-Original-99-9-Water-Based-Baby-Wipes-Unscented-1-Resealable-Pack-60-Wipes-Pack-of-4_a68259e5-0f68-471a-b95d-8928d162fd53.a9a453194b5caecc89f8c4fa7b7ee9c9.jpeg?odnBg=FFFFFF&odnHeight=640&odnWidth=640"
+      "status": "ok-local",
+      "bytes": 19171,
+      "image": "./assets/product-images/086-waterwipes-lingettes-bebe-peau-sensible.avif"
     },
     {
       "index": 87,
       "title": "Hitster — jeu musical",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://www.groencentrumwitmarsum.nl/files/images/webshop/hitster-original-1100x1100-673f045b4f48b_src.webp",
-      "image": "https://www.groencentrumwitmarsum.nl/files/images/webshop/hitster-original-1100x1100-673f045b4f48b_src.webp"
+      "status": "ok-local",
+      "bytes": 46078,
+      "image": "./assets/product-images/087-hitster-jeu-musical.webp"
     },
     {
       "index": 88,
       "title": "Playmobil — Grand château de princesse",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://luksusbaby.kr/cdn/shop/files/888209.jpg?v=1775547400&width=1000",
-      "image": "https://luksusbaby.kr/cdn/shop/files/888209.jpg?v=1775547400&width=1000"
+      "status": "ok-local",
+      "bytes": 81639,
+      "image": "./assets/product-images/088-playmobil-grand-chateau-de-princesse.avif"
     },
     {
       "index": 89,
       "title": "LEGO Botanicals — Les fleurs de prunier (10369)",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://media-www.canadiantire.ca/product/seasonal-gardening/toys/preschool-toys-activities/1501307/lego-tbd-extra-botanicals-icons-2-2024-327-pieces--57206069-71eb-4bf4-98ea-317b65512056-jpgrendition.jpg",
-      "image": "https://media-www.canadiantire.ca/product/seasonal-gardening/toys/preschool-toys-activities/1501307/lego-tbd-extra-botanicals-icons-2-2024-327-pieces--57206069-71eb-4bf4-98ea-317b65512056-jpgrendition.jpg"
+      "status": "ok-local",
+      "bytes": 266078,
+      "image": "./assets/product-images/089-lego-botanicals-les-fleurs-de-prunier-10369.avif"
     },
     {
       "index": 90,
       "title": "LEGO Classic — Boîte de briques créatives deluxe (10698)",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://medias.oas.io/medias/2018/04/30/21/2fee6abec30c46b9d813777a4098b6d3-o.jpg",
-      "image": "https://medias.oas.io/medias/2018/04/30/21/2fee6abec30c46b9d813777a4098b6d3-o.jpg"
+      "status": "ok-local",
+      "bytes": 461300,
+      "image": "./assets/product-images/090-lego-classic-boite-de-briques-creatives-deluxe-10698.jpg"
     },
     {
       "index": 91,
       "title": "Aquabeads — Atelier d’initiation",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://cdn.auchan.fr/media/9aab277c-d7db-4836-b47d-4ef389fdfcc5_2048x2048/B2CD/?height=1200&width=1200",
-      "image": "https://cdn.auchan.fr/media/9aab277c-d7db-4836-b47d-4ef389fdfcc5_2048x2048/B2CD/?height=1200&width=1200"
+      "status": "ok-local",
+      "bytes": 403461,
+      "image": "./assets/product-images/091-aquabeads-atelier-d-initiation.jpg"
     },
     {
       "index": 92,
       "title": "Hasbro — Docteur Maboul",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://lagranderecre-lagranderecre-fr-storage.omn.proximis.com/Imagestorage/images/5000/5000/607efd169cac0_B21764470_5010994964542_pkg_15.jpg",
-      "image": "https://lagranderecre-lagranderecre-fr-storage.omn.proximis.com/Imagestorage/images/0/0/607efd169cac0_B21764470_5010994964542_pkg_15.jpg"
+      "status": "ok-local",
+      "bytes": 131902,
+      "image": "./assets/product-images/092-hasbro-docteur-maboul.webp"
     },
     {
       "index": 93,
       "title": "Anycubic Kobra S1 Max Combo — imprimante 3D grand format",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://www.anycubic.au/cdn/shop/files/S1MC_eecb5724-12d7-4db1-bf90-5dab8db873b0.jpg?v=1775640057",
-      "image": "https://www.anycubic.au/cdn/shop/files/S1MC_eecb5724-12d7-4db1-bf90-5dab8db873b0.jpg?v=1775640057"
+      "status": "ok-local",
+      "bytes": 63184,
+      "image": "./assets/product-images/093-anycubic-kobra-s1-max-combo-imprimante-3d-grand-format.avif"
     },
     {
       "index": 94,
       "title": "Legrand — Multiprise parafoudre 5 prises avec USB",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://media.adeo.com/media/1592414/media.jpg?fit=bounds&format=jpg&height=3000&quality=80&width=3000",
-      "image": "https://media.adeo.com/media/1592414/media.jpg?fit=bounds&format=jpg&height=3000&quality=80&width=3000"
+      "status": "ok-local",
+      "bytes": 107340,
+      "image": "./assets/product-images/094-legrand-multiprise-parafoudre-5-prises-avec-usb.webp"
     },
     {
       "index": 95,
       "title": "X-Sense XS01-WX — détecteur de fumée connecté Wi-Fi",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://cdn.shopifycdn.net/s/files/1/0115/9223/7122/files/2_323e3f12-0044-4040-a9f7-f05b7756ded5.png?v=1612505171",
-      "image": "https://cdn.shopifycdn.net/s/files/1/0115/9223/7122/files/2_323e3f12-0044-4040-a9f7-f05b7756ded5.png?v=1612505171"
+      "status": "ok-local",
+      "bytes": 52547,
+      "image": "./assets/product-images/095-x-sense-xs01-wx-detecteur-de-fumee-connecte-wi-fi.avif"
     },
     {
       "index": 96,
       "title": "Bambu Lab A1 Combo — imprimante 3D multicolore",
-      "status": "ok",
-      "httpStatus": 200,
-      "contentType": "image/png",
-      "finalUrl": "https://cdn-reichelt.de/bilder/web/xxl_ws/I200/BAMBU_LAB_A1_COMBO_01.png?type=ProductXxl",
-      "image": "https://cdn-reichelt.de/bilder/web/xxl_ws/I200/BAMBU_LAB_A1_COMBO_01.png?type=ProductXxl"
+      "status": "ok-local",
+      "bytes": 864400,
+      "image": "./assets/product-images/096-bambu-lab-a1-combo-imprimante-3d-multicolore.png"
     },
     {
       "index": 97,
       "title": "Bambu Lab P1S Combo — imprimante 3D fermée",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/png",
-      "finalUrl": "https://asset.dynamism.com/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/b/a/bambu_lab_p1s_combo.png",
-      "image": "https://asset.dynamism.com/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/b/a/bambu_lab_p1s_combo.png"
+      "status": "ok-local",
+      "bytes": 220345,
+      "image": "./assets/product-images/097-bambu-lab-p1s-combo-imprimante-3d-fermee.png"
     },
     {
       "index": 98,
       "title": "ELEGOO PLA 1,75 mm — filament blanc 1 kg",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://fr.elegoo.com/cdn/shop/files/PLA-1KG-_-1.jpg?v=1768964647",
-      "image": "https://fr.elegoo.com/cdn/shop/files/PLA-1KG-_-1.jpg?v=1768964647"
+      "status": "ok-local",
+      "bytes": 61437,
+      "image": "./assets/product-images/098-elegoo-pla-1-75-mm-filament-blanc-1-kg.avif"
     },
     {
       "index": 99,
       "title": "UGREEN Nexode — chargeur USB-C 65 W",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://m.magazineluiza.com.br/a-static/420x420/carregador-ugreen-nexode-65w-gan-usb-c-power-delivery-pd-3-0-quick-charge-4-0-fast-charging/deandreonline/4d5011daf6da11ee8d9d4201ac185034/d63adac4c5a916c22c016c0f540db4fc.jpeg",
-      "image": "https://m.magazineluiza.com.br/a-static/420x420/carregador-ugreen-nexode-65w-gan-usb-c-power-delivery-pd-3-0-quick-charge-4-0-fast-charging/deandreonline/4d5011daf6da11ee8d9d4201ac185034/d63adac4c5a916c22c016c0f540db4fc.jpeg"
+      "status": "ok-local",
+      "bytes": 13373,
+      "image": "./assets/product-images/099-ugreen-nexode-chargeur-usb-c-65-w.jpg"
     },
     {
       "index": 100,
       "title": "UGREEN — câble USB-C vers USB-C 100 W",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://cdn.store-assets.com/s/629537/i/79066308.jpg",
-      "image": "https://cdn.store-assets.com/s/629537/i/79066308.jpg"
+      "status": "ok-local",
+      "bytes": 51132,
+      "image": "./assets/product-images/100-ugreen-cable-usb-c-vers-usb-c-100-w.webp"
     },
     {
       "index": 101,
       "title": "Samsung EVO Select microSD 512 Go",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://images.samsung.com/is/image/samsung/p6pim/us/mb-me512sa-am/gallery/us--mb-me512sa-am-550282062?$product-details-jpg$=",
-      "image": "https://images.samsung.com/is/image/samsung/p6pim/us/mb-me512sa-am/gallery/us--mb-me512sa-am-550282062?$product-details-jpg$="
+      "status": "ok-local",
+      "bytes": 29274,
+      "image": "./assets/product-images/101-samsung-evo-select-microsd-512-go.webp"
     },
     {
       "index": 102,
       "title": "Crucial X9 — SSD externe portable 1 To",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://cdn.leroymerlin.com.br/products/ssd_externo_1tb_usb_c_3_2_1050mb_s_leit_x9_series_ct1000x9ssd_1572098311_cf3e_600x600.jpg",
-      "image": "https://cdn.leroymerlin.com.br/products/ssd_externo_1tb_usb_c_3_2_1050mb_s_leit_x9_series_ct1000x9ssd_1572098311_cf3e_600x600.jpg"
+      "status": "ok-local",
+      "bytes": 9740,
+      "image": "./assets/product-images/102-crucial-x9-ssd-externe-portable-1-to.webp"
     },
     {
       "index": 103,
       "title": "Logitech G305 LIGHTSPEED — souris gaming",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/png",
-      "finalUrl": "https://resource.logitechg.com/w_544%2Ch_466%2Car_7%3A6%2Cc_pad%2Cq_auto%2Cf_auto%2Cdpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g305/2025-update/g305-lightspeed-mouse-top-angle-white-gallery-1.png",
-      "image": "https://resource.logitechg.com/w_544%2Ch_466%2Car_7%3A6%2Cc_pad%2Cq_auto%2Cf_auto%2Cdpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g305/2025-update/g305-lightspeed-mouse-top-angle-white-gallery-1.png"
+      "status": "ok-local",
+      "bytes": 19335,
+      "image": "./assets/product-images/103-logitech-g305-lightspeed-souris-gaming.png"
     },
     {
       "index": 104,
       "title": "Sony DualSense — manette sans fil PS5",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://gmedia.playstation.com/is/image/SIEPDC/dualsense-techno-red-screenshot-01-en-07jan26?$100px$=",
-      "image": "https://gmedia.playstation.com/is/image/SIEPDC/dualsense-techno-red-screenshot-01-en-07jan26?$100px$="
+      "status": "ok-local",
+      "bytes": 1610,
+      "image": "./assets/product-images/104-sony-dualsense-manette-sans-fil-ps5.webp"
     },
     {
       "index": 105,
       "title": "SteelSeries Arctis Nova 1 — casque gaming",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://i5.walmartimages.com/asr/66c18fcf-4bc4-456d-a8ba-34860dd15165.22c0296f4fda31e6fe5c1e54f4847b47.jpeg",
-      "image": "https://i5.walmartimages.com/asr/66c18fcf-4bc4-456d-a8ba-34860dd15165.22c0296f4fda31e6fe5c1e54f4847b47.jpeg"
+      "status": "ok-local",
+      "bytes": 10594,
+      "image": "./assets/product-images/105-steelseries-arctis-nova-1-casque-gaming.avif"
     },
     {
       "index": 106,
       "title": "TP-Link Tapo P100 — mini prise connectée Wi-Fi",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://static.tp-link.com/upload/image-line/01_1-pack_normal_20240928023319m.jpg",
-      "image": "https://static.tp-link.com/upload/image-line/01_1-pack_normal_20240928023319m.jpg"
+      "status": "ok-local",
+      "bytes": 68108,
+      "image": "./assets/product-images/106-tp-link-tapo-p100-mini-prise-connectee-wi-fi.jpg"
     },
     {
       "index": 107,
       "title": "Philips Hue White and Color Ambiance — ampoule E27",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://www.istorm.gr/cdn/shop/files/929002468801_01.jpg?v=1720449920",
-      "image": "https://www.istorm.gr/cdn/shop/files/929002468801_01.jpg?v=1720449920"
+      "status": "ok-local",
+      "bytes": 18900,
+      "image": "./assets/product-images/107-philips-hue-white-and-color-ambiance-ampoule-e27.avif"
     },
     {
       "index": 108,
       "title": "Xiaomi Robot Vacuum S20 — aspirateur robot",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/png",
-      "finalUrl": "https://i02.appmifile.com/553_item_ae/06/06/2025/b8276b4c05248d7d0dc020328d0a77c1.png?q=85&thumb=1",
-      "image": "https://i02.appmifile.com/553_item_ae/06/06/2025/b8276b4c05248d7d0dc020328d0a77c1.png?q=85&thumb=1"
+      "status": "ok-local",
+      "bytes": 724181,
+      "image": "./assets/product-images/108-xiaomi-robot-vacuum-s20-aspirateur-robot.png"
     },
     {
       "index": 109,
       "title": "Dyson V8 — aspirateur sans fil",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://cdn.mos.cms.futurecdn.net/UqJ3SogmHC8bJ5haKUeTXG.jpg",
-      "image": "https://cdn.mos.cms.futurecdn.net/UqJ3SogmHC8bJ5haKUeTXG.jpg"
+      "status": "ok-local",
+      "bytes": 117654,
+      "image": "./assets/product-images/109-dyson-v8-aspirateur-sans-fil.jpg"
     },
     {
       "index": 110,
       "title": "Tefal KO2508 — bouilloire électrique",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/gif",
-      "finalUrl": "https://skuponi.si/Slike/Img_00496308.gif",
-      "image": "https://skuponi.si/Slike/Img_00496308.gif"
+      "status": "ok-local",
+      "bytes": 95592,
+      "image": "./assets/product-images/110-tefal-ko2508-bouilloire-electrique.gif"
     },
     {
       "index": 111,
       "title": "Moulinex Blendforce — blender",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://www.saracomercial.com/storage/sku/moulinex-licuadoras-licuadora-moulinex-lm435-2v-175l-800w-vaso-vidrio-blanco-1-1-1731508770.jpg",
-      "image": "https://www.saracomercial.com/storage/sku/moulinex-licuadoras-licuadora-moulinex-lm435-2v-175l-800w-vaso-vidrio-blanco-1-1-1731508770.jpg"
+      "status": "ok-local",
+      "bytes": 45283,
+      "image": "./assets/product-images/111-moulinex-blendforce-blender.jpg"
     },
     {
       "index": 112,
       "title": "Ninja Foodi MAX — multicuiseur",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://media.power-cdn.net/images/h-d4be88836ad9fad6c43ca0a68af96648/products/1472918/1472918_25_1200x1200_w_g.jpg",
-      "image": "https://media.power-cdn.net/images/h-d4be88836ad9fad6c43ca0a68af96648/products/1472918/1472918_25_1200x1200_w_g.jpg"
+      "status": "ok-local",
+      "bytes": 249273,
+      "image": "./assets/product-images/112-ninja-foodi-max-multicuiseur.jpg"
     },
     {
       "index": 113,
       "title": "Rowenta X-Force Flex 9.60 — aspirateur balai",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://images4.joy-sourcing.com/product/jfsintlpro-000-product/t1/4294967296/7012352/620737110580/234162/69f894f7E752fde40/42b10752b5083d5e.png.webp",
-      "image": "https://images4.joy-sourcing.com/product/jfsintlpro-000-product/t1/4294967296/7012352/620737110580/234162/69f894f7E752fde40/42b10752b5083d5e.png.webp"
+      "status": "ok-local",
+      "bytes": 47856,
+      "image": "./assets/product-images/113-rowenta-x-force-flex-9-60-aspirateur-balai.webp"
     },
     {
       "index": 114,
       "title": "Vileda Turbo — système de nettoyage à pédale",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://www.vileda.sk/medias/AMZ-ATF-TURBO-TS-FFP-main.jpg?context=bWFzdGVyfHJvb3R8NjczNDc2fGltYWdlL2pwZWd8YURkaEwyaGtNeTh4TURJd09ESTBOamd5TkRrNU1DOUJUVm90UVZSR1gxUlZVa0pQWDFSVFgwWkdVRjl0WVdsdUxtcHdad3w5Mzk4MzY0ZDI4ZmQ3YWMwNjkzOGI5Nzg5NzlmMjllNGY5YWEwOGE5ZTc4Njg1YjJkZGQyNjRjOGE3MmE2ZTc5",
-      "image": "https://www.vileda.sk/medias/AMZ-ATF-TURBO-TS-FFP-main.jpg?context=bWFzdGVyfHJvb3R8NjczNDc2fGltYWdlL2pwZWd8YURkaEwyaGtNeTh4TURJd09ESTBOamd5TkRrNU1DOUJUVm90UVZSR1gxUlZVa0pQWDFSVFgwWkdVRjl0WVdsdUxtcHdad3w5Mzk4MzY0ZDI4ZmQ3YWMwNjkzOGI5Nzg5NzlmMjllNGY5YWEwOGE5ZTc4Njg1YjJkZGQyNjRjOGE3MmE2ZTc5"
+      "status": "ok-local",
+      "bytes": 673476,
+      "image": "./assets/product-images/114-vileda-turbo-systeme-de-nettoyage-a-pedale.jpg"
     },
     {
       "index": 115,
       "title": "SONGMICS — arbre à chat avec griffoirs",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://www.songmics.com/cdn/shop/files/UPCT143W01-1.jpg?v=1781761960&width=1946",
-      "image": "https://www.songmics.com/cdn/shop/files/UPCT143W01-1.jpg?v=1781761960&width=1946"
+      "status": "ok-local",
+      "bytes": 28130,
+      "image": "./assets/product-images/115-songmics-arbre-a-chat-avec-griffoirs.avif"
     },
     {
       "index": 116,
       "title": "Trixie — sac de transport avion Plane 28904",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://bo.fafezoo.com/FileUploads/Produtos/fafezoo-tx28904_2.jpg",
-      "image": "https://bo.fafezoo.com/FileUploads/Produtos/fafezoo-tx28904_2.jpg"
+      "status": "ok-local",
+      "bytes": 65363,
+      "image": "./assets/product-images/116-trixie-sac-de-transport-avion-plane-28904.jpg"
     },
     {
       "index": 117,
       "title": "FURminator — outil de toilettage pour chat",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/png",
-      "finalUrl": "https://cobasi.vteximg.com.br/arquivos/ids/1050036/Furminator-Medio-e-Grande-para-Gatos-de-Pelo-Curto-Principal.png?v=638723716641500000",
-      "image": "https://cobasi.vteximg.com.br/arquivos/ids/1050036/Furminator-Medio-e-Grande-para-Gatos-de-Pelo-Curto-Principal.png?v=638723716641500000"
+      "status": "ok-local",
+      "bytes": 190321,
+      "image": "./assets/product-images/117-furminator-outil-de-toilettage-pour-chat.png"
     },
     {
       "index": 118,
       "title": "PawHut — parc pliable pour chiot",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://img.aosomcdn.com/100/product/2025/01/24/1Rb0201949730bb16.jpg",
-      "image": "https://img.aosomcdn.com/100/product/2025/01/24/1Rb0201949730bb16.jpg"
+      "status": "ok-local",
+      "bytes": 393116,
+      "image": "./assets/product-images/118-pawhut-parc-pliable-pour-chiot.jpg"
     },
     {
       "index": 119,
       "title": "Pampers Premium Protection — couches bébé",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://cdn.auchan.fr/media/S01000000041D3UPRIMARY_2048x2048/B2CD/",
-      "image": "https://cdn.auchan.fr/media/S01000000041D3UPRIMARY_2048x2048/B2CD/"
+      "status": "ok-local",
+      "bytes": 380697,
+      "image": "./assets/product-images/119-pampers-premium-protection-couches-bebe.jpg"
     },
     {
       "index": 120,
       "title": "Philips Avent Natural Response — biberon",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://www.shop.philips.lt/cdn/shop/files/28f2a97c788e4590bbd4aca90144e0d2_8931d3ee-7f16-41b8-b98e-2bf7abeb2494.jpg?v=1718877756&width=1946",
-      "image": "https://www.shop.philips.lt/cdn/shop/files/28f2a97c788e4590bbd4aca90144e0d2_8931d3ee-7f16-41b8-b98e-2bf7abeb2494.jpg?v=1718877756&width=1946"
+      "status": "ok-local",
+      "bytes": 34998,
+      "image": "./assets/product-images/120-philips-avent-natural-response-biberon.avif"
     },
     {
       "index": 121,
       "title": "LEGO Super Mario — Game Boy (72046)",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/png",
-      "finalUrl": "https://www.lego.com/cdn/cs/set/assets/blte2259c5ff48881fc/72046_boxprod_v39_en-gb.png",
-      "image": "https://www.lego.com/cdn/cs/set/assets/blte2259c5ff48881fc/72046_boxprod_v39_en-gb.png"
+      "status": "ok-local",
+      "bytes": 2590708,
+      "image": "./assets/product-images/121-lego-super-mario-game-boy-72046.png"
     },
     {
       "index": 122,
       "title": "Asmodee — Trio jeu de cartes",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://cdn.svc.asmodee.net/production-asmodeefrv2/uploads/image-converter/2024/06/CGTRIO01_BPX3Dbis_20221124.webp",
-      "image": "https://cdn.svc.asmodee.net/production-asmodeefrv2/uploads/image-converter/2024/06/CGTRIO01_BPX3Dbis_20221124.webp"
+      "status": "ok-local",
+      "bytes": 198412,
+      "image": "./assets/product-images/122-asmodee-trio-jeu-de-cartes.webp"
     },
     {
       "index": 123,
       "title": "Murdoku — jeu de logique et de réflexion",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://http2.mlstatic.com/D_Q_NP_2X_694389-MLA111803178176_062026-E.webp",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_694389-MLA111803178176_062026-E.webp"
+      "status": "ok-local",
+      "bytes": 44798,
+      "image": "./assets/product-images/123-murdoku-jeu-de-logique-et-de-reflexion.webp"
     },
     {
       "index": 124,
       "title": "EA Sports FC 27 — jeu Nintendo Switch",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://assets.kmart.com.au/transform/374718ee-2abb-4776-8bd6-20f9faafe4ca/55618731-1?io=transform%3Aextend%2Cwidth%3A1100%2Cheight%3A1375&quality=90",
-      "image": "https://assets.kmart.com.au/transform/374718ee-2abb-4776-8bd6-20f9faafe4ca/55618731-1?io=transform%3Aextend%2Cwidth%3A1100%2Cheight%3A1375&quality=90"
+      "status": "ok-local",
+      "bytes": 195669,
+      "image": "./assets/product-images/124-ea-sports-fc-27-jeu-nintendo-switch.avif"
     },
     {
       "index": 125,
       "title": "Legami — stylos gel effaçables",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://pensplus.co.uk/cdn/shop/files/il_1140xN.5072428703_9t7b_1200x1200.jpg?v=1720957808",
-      "image": "https://pensplus.co.uk/cdn/shop/files/il_1140xN.5072428703_9t7b_1200x1200.jpg?v=1720957808"
+      "status": "ok-local",
+      "bytes": 98676,
+      "image": "./assets/product-images/125-legami-stylos-gel-effacables.avif"
     },
     {
       "index": 126,
       "title": "Maped Creativ — coffret loisirs créatifs enfant",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://www.artmania.fr/239146-large_default/coffret-crayons-couleurs-feutres-coloriage-maped-50-pieces-enfant.jpg",
-      "image": "https://www.artmania.fr/239146-large_default/coffret-crayons-couleurs-feutres-coloriage-maped-50-pieces-enfant.jpg"
+      "status": "ok-local",
+      "bytes": 122771,
+      "image": "./assets/product-images/126-maped-creativ-coffret-loisirs-creatifs-enfant.jpg"
     },
     {
       "index": 127,
       "title": "Stanley Quencher H2.0 — gobelet isotherme 0,89 L",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://paragonsports.com/cdn/shop/files/70638-6560-10-12551-MEADOW_1.jpg?v=1754682077&width=1000",
-      "image": "https://paragonsports.com/cdn/shop/files/70638-6560-10-12551-MEADOW_1.jpg?v=1754682077&width=1000"
+      "status": "ok-local",
+      "bytes": 12208,
+      "image": "./assets/product-images/127-stanley-quencher-h2-0-gobelet-isotherme-0-89-l.avif"
     },
     {
       "index": 128,
       "title": "ThermoFlask — lot de bouteilles isothermes",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://www.instacart.com/assets/domains/product-image/file/large_58d1829b-4761-4498-b3c0-f9c28c6833ac.jpeg",
-      "image": "https://www.instacart.com/assets/domains/product-image/file/large_58d1829b-4761-4498-b3c0-f9c28c6833ac.jpeg"
+      "status": "ok-local",
+      "bytes": 104222,
+      "image": "./assets/product-images/128-thermoflask-lot-de-bouteilles-isothermes.jpg"
     },
     {
       "index": 129,
       "title": "Decathlon — tapis de yoga 8 mm",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://contents.mediadecathlon.com/p2939785/k%2484ca93a383ab82ea901a517640dc2590/image_pixl.png?format=auto",
-      "image": "https://contents.mediadecathlon.com/p2939785/k%2484ca93a383ab82ea901a517640dc2590/image_pixl.png?format=auto"
+      "status": "ok-local",
+      "bytes": 308586,
+      "image": "./assets/product-images/129-decathlon-tapis-de-yoga-8-mm.avif"
     },
     {
       "index": 130,
       "title": "adidas Essentials — sac à dos",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://mall.iopenmall.tw/website/uploads_product/website_61297/P6129713167000_1_123623349.jpeg?hash=42400",
-      "image": "https://mall.iopenmall.tw/website/uploads_product/website_61297/P6129713167000_1_123623349.jpeg?hash=42400"
+      "status": "ok-local",
+      "bytes": 91092,
+      "image": "./assets/product-images/130-adidas-essentials-sac-a-dos.jpg"
     },
     {
       "index": 131,
       "title": "Eastpak Springer — sac banane",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://dam.elcorteingles.es/producto/www-0198265538205-00.jpg",
-      "image": "https://dam.elcorteingles.es/producto/www-0198265538205-00.jpg"
+      "status": "ok-local",
+      "bytes": 446089,
+      "image": "./assets/product-images/131-eastpak-springer-sac-banane.avif"
     },
     {
       "index": 132,
       "title": "Oral-B Pro 3 — brosse à dents électrique",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://jo-cell.com/cdn/shop/files/71bXW2TFC1L._AC_SL1500_-copy-min-920x920.jpg?v=1709980281",
-      "image": "https://jo-cell.com/cdn/shop/files/71bXW2TFC1L._AC_SL1500_-copy-min-920x920.jpg?v=1709980281"
+      "status": "ok-local",
+      "bytes": 42341,
+      "image": "./assets/product-images/132-oral-b-pro-3-brosse-a-dents-electrique.avif"
     },
     {
       "index": 133,
       "title": "CeraVe — nettoyant moussant visage",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://cdn.terrywhitechemmart.com.au/product/1217750/f_2d.jpg",
-      "image": "https://cdn.terrywhitechemmart.com.au/product/1217750/f_2d.jpg"
+      "status": "ok-local",
+      "bytes": 22279,
+      "image": "./assets/product-images/133-cerave-nettoyant-moussant-visage.jpg"
     },
     {
       "index": 134,
       "title": "La Roche-Posay Effaclar — gel moussant",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://cgn-mig.farmaline.be/images/F00/000/809/F00000809-p1.jpg",
-      "image": "https://cgn-mig.farmaline.be/images/F00/000/809/F00000809-p1.jpg"
+      "status": "ok-local",
+      "bytes": 41279,
+      "image": "./assets/product-images/134-la-roche-posay-effaclar-gel-moussant.jpg"
     },
     {
       "index": 135,
       "title": "Garnier Fructis — shampooing Hair Food",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://aptekabg.com/image/cache/catalog/product/garnier_fructis_hair_food_shampoos_1-1100x1100.jpg",
-      "image": "https://aptekabg.com/image/cache/catalog/product/garnier_fructis_hair_food_shampoos_1-1100x1100.jpg"
+      "status": "ok-local",
+      "bytes": 156473,
+      "image": "./assets/product-images/135-garnier-fructis-shampooing-hair-food.jpg"
     },
     {
       "index": 136,
       "title": "Philips Sonicare 3100 — brosse à dents électrique",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://britishessentials.com/cdn/shop/files/May092309_x700.jpg?v=1683596077",
-      "image": "https://britishessentials.com/cdn/shop/files/May092309_x700.jpg?v=1683596077"
+      "status": "ok-local",
+      "bytes": 25443,
+      "image": "./assets/product-images/136-philips-sonicare-3100-brosse-a-dents-electrique.avif"
     },
     {
       "index": 137,
       "title": "Bosch UniversalImpact 18V — perceuse-visseuse",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://bilder.obi.de/f32561e0-c39f-409a-9221-b2c9758c9388",
-      "image": "https://bilder.obi.de/596bf95f-1552-46a2-a326-a271ce3ba87c/prZZK/image.jpeg"
+      "status": "ok-local",
+      "bytes": 878,
+      "image": "./assets/product-images/137-bosch-universalimpact-18v-perceuse-visseuse.webp"
     },
     {
       "index": 138,
       "title": "Kärcher K2 — nettoyeur haute pression",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://i.ebayimg.com/images/g/LSEAAOSwBP1cTPab/s-l1200.jpg",
-      "image": "https://i.ebayimg.com/images/g/LSEAAOSwBP1cTPab/s-l1200.jpg"
+      "status": "ok-local",
+      "bytes": 96184,
+      "image": "./assets/product-images/138-karcher-k2-nettoyeur-haute-pression.jpg"
     },
     {
       "index": 139,
       "title": "BLACK+DECKER — taille-haies électrique",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://kywiec.vtexassets.com/arquivos/ids/155543-800-auto?aspect=true&height=auto&v=638380016981170000&width=800",
-      "image": "https://kywiec.vtexassets.com/arquivos/ids/155543-800-auto?aspect=true&height=auto&v=638380016981170000&width=800"
+      "status": "ok-local",
+      "bytes": 16008,
+      "image": "./assets/product-images/139-black-decker-taille-haies-electrique.webp"
     },
     {
       "index": 140,
       "title": "Michelin — compresseur portable 12 V",
-      "status": "ok",
-      "httpStatus": 200,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://cdn.autodoc.de/thumb?id=14741492&lng=en&m=0&n=2&rev=94077992",
-      "image": "https://cdn.autodoc.de/thumb?id=14741492&lng=en&m=0&n=2&rev=94077992"
+      "status": "ok-local",
+      "bytes": 115712,
+      "image": "./assets/product-images/140-michelin-compresseur-portable-12-v.jpg"
     },
     {
       "index": 141,
       "title": "OSRAM Night Breaker — ampoules automobiles",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://s1.medias-norauto.pt/images_produits/4062172399555_1/900x900/2-lampadas-h4-osram-night-breaker--2784167.jpg",
-      "image": "https://s1.medias-norauto.pt/images_produits/4062172399555_1/900x900/2-lampadas-h4-osram-night-breaker--2784167.jpg"
+      "status": "ok-local",
+      "bytes": 101198,
+      "image": "./assets/product-images/141-osram-night-breaker-ampoules-automobiles.jpg"
     },
     {
       "index": 142,
       "title": "Baseus — support voiture magnétique pour smartphone",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://eu.baseus.com/cdn/shop/files/Baseus_PrimeTrip_C03s_Magnetic_Car_Mount_1_1200x.jpg?v=1749608353",
-      "image": "https://eu.baseus.com/cdn/shop/files/Baseus_PrimeTrip_C03s_Magnetic_Car_Mount_1_1200x.jpg?v=1749608353"
+      "status": "ok-local",
+      "bytes": 23038,
+      "image": "./assets/product-images/142-baseus-support-voiture-magnetique-pour-smartphone.avif"
     },
     {
       "index": 143,
       "title": "Anker Soundcore Space One — casque Bluetooth",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://cdn.mafrservices.com/sys-master-root/h47/h12/52319994773534/2140610_main.jpg",
-      "image": "https://cdn.mafrservices.com/sys-master-root/h47/h12/52319994773534/2140610_main.jpg"
+      "status": "ok-local",
+      "bytes": 23366,
+      "image": "./assets/product-images/143-anker-soundcore-space-one-casque-bluetooth.avif"
     },
     {
       "index": 144,
       "title": "Razer DeathAdder Essential — souris gaming",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://www.mipcparquecentral.com/cdn/shop/files/MouseRazerDeathadderESSENTIAL_1800x.jpg?v=1712582198",
-      "image": "https://www.mipcparquecentral.com/cdn/shop/files/MouseRazerDeathadderESSENTIAL_1800x.jpg?v=1712582198"
+      "status": "ok-local",
+      "bytes": 115272,
+      "image": "./assets/product-images/144-razer-deathadder-essential-souris-gaming.avif"
     },
     {
       "index": 145,
       "title": "Amazon Basics — support réglable pour ordinateur portable",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://media-assets.wired.it/photos/671a38b5d72ec9c98360a7b7/4%3A3/w_640%2Cc_limit/Supporto%2520per%2520pc%2520portatile%2520Amazon%2520Basics%2520%25E2%2580%258EDS-ALS001.jpg",
-      "image": "https://media-assets.wired.it/photos/671a38b5d72ec9c98360a7b7/4%3A3/w_640%2Cc_limit/Supporto%2520per%2520pc%2520portatile%2520Amazon%2520Basics%2520%25E2%2580%258EDS-ALS001.jpg"
+      "status": "ok-local",
+      "bytes": 8024,
+      "image": "./assets/product-images/145-amazon-basics-support-reglable-pour-ordinateur-portable.webp"
     },
     {
       "index": 146,
       "title": "Tombow Mono — correcteur ruban",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://tombow.co.uk/cdn/shop/files/CTYT4.jpg?v=1743493684",
-      "image": "https://tombow.co.uk/cdn/shop/files/CTYT4.jpg?v=1743493684"
+      "status": "ok-local",
+      "bytes": 129778,
+      "image": "./assets/product-images/146-tombow-mono-correcteur-ruban.avif"
     },
     {
       "index": 147,
       "title": "Samsonite Guardit 2.0 — sac ordinateur portable",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://eu.wardow.com/cdn/shop/files/5414847909283_G01_a01bb031-5e47-4edc-8646-0a25bddd3605.jpg?v=1769775836&width=1024",
-      "image": "https://eu.wardow.com/cdn/shop/files/5414847909283_G01_a01bb031-5e47-4edc-8646-0a25bddd3605.jpg?v=1769775836&width=1024"
+      "status": "ok-local",
+      "bytes": 78910,
+      "image": "./assets/product-images/147-samsonite-guardit-2-0-sac-ordinateur-portable.avif"
     },
     {
       "index": 148,
       "title": "Cabin Max — sac de voyage cabine",
-      "status": "ok",
-      "httpStatus": 200,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://cdn.cashcow.co.il/images/49253a85-853f-49ab-8594-3b6019d44193.jpg",
-      "image": "https://cdn.cashcow.co.il/images/49253a85-853f-49ab-8594-3b6019d44193.jpg"
+      "status": "ok-local",
+      "bytes": 137035,
+      "image": "./assets/product-images/148-cabin-max-sac-de-voyage-cabine.jpg"
     },
     {
       "index": 149,
       "title": "Philips OneBlade — lames de rechange",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://cdn.leroymerlin.com.br/products/lamina_philips_oneblade_qp210_50_1566834405_2e5d_600x600.jpg",
-      "image": "https://cdn.leroymerlin.com.br/products/lamina_philips_oneblade_qp210_50_1566834405_2e5d_600x600.jpg"
+      "status": "ok-local",
+      "bytes": 19780,
+      "image": "./assets/product-images/149-philips-oneblade-lames-de-rechange.webp"
     },
     {
       "index": 150,
       "title": "NIVEA Sun Protect & Moisture — protection solaire SPF 50+",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://lanceek.com/wp-content/uploads/2016/09/nivea-sun-moisturizing-lotion-spf-50-2.jpg",
-      "image": "https://www.makeupandbeautyhome.com/wp-content/uploads/2016/09/nivea-sun-moisturizing-lotion-spf-50-2.jpg"
+      "status": "ok-local",
+      "bytes": 230701,
+      "image": "./assets/product-images/150-nivea-sun-protect-moisture-protection-solaire-spf-50.jpg"
     },
     {
       "index": 151,
       "title": "JBL Charge 6 — enceinte Bluetooth portable noire",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw49d7fd18/LS_JBL_CHARGE_6_BLACK_HERO_071_x1.png?sh=1200&sw=1200",
-      "image": "https://global.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw49d7fd18/LS_JBL_CHARGE_6_BLACK_HERO_071_x1.png?sh=1200&sw=1200"
+      "status": "ok-local",
+      "bytes": 129249,
+      "image": "./assets/product-images/151-jbl-charge-6-enceinte-bluetooth-portable-noire.avif"
     },
     {
       "index": 152,
       "title": "Sony DualSense — station de recharge officielle PS5",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://gmedia.playstation.com/is/image/SIEPDC/dualsense-charging-station-image-block-01-en-22jul20?$100px--t$=",
-      "image": "https://gmedia.playstation.com/is/image/SIEPDC/dualsense-charging-station-image-block-01-en-22jul20?$100px--t$="
+      "status": "ok-local",
+      "bytes": 4140,
+      "image": "./assets/product-images/152-sony-dualsense-station-de-recharge-officielle-ps5.webp"
     },
     {
       "index": 153,
       "title": "LEGO Creator 3-en-1 — Animaux sauvages : le toucan tropical (31173)",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://retiredsets.co.uk/cdn/shop/files/31173_boxprod_v39.jpg?v=1764600338&width=2048",
-      "image": "https://retiredsets.co.uk/cdn/shop/files/31173_boxprod_v39.jpg?v=1764600338&width=2048"
+      "status": "ok-local",
+      "bytes": 264934,
+      "image": "./assets/product-images/153-lego-creator-3-en-1-animaux-sauvages-le-toucan-tropical-31173.avif"
     },
     {
       "index": 154,
       "title": "LEGO Creator 3-en-1 — La tortue et la fleur de nénuphar (31377)",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/194/19447/19447438.jpg",
-      "image": "https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/194/19447/19447438.jpg"
+      "status": "ok-local",
+      "bytes": 298807,
+      "image": "./assets/product-images/154-lego-creator-3-en-1-la-tortue-et-la-fleur-de-nenuphar-31377.jpg"
     },
     {
       "index": 155,
       "title": "LEGO Botanicals — Le bonsaï (10281)",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://banbatoys.ie/cdn/shop/products/10281_boxprod_v29.jpg?v=1694102693",
-      "image": "https://banbatoys.ie/cdn/shop/products/10281_boxprod_v29.jpg?v=1694102693"
+      "status": "ok-local",
+      "bytes": 420174,
+      "image": "./assets/product-images/155-lego-botanicals-le-bonsai-10281.avif"
     },
     {
       "index": 156,
       "title": "Perplexus Epic — labyrinthe 3D",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://www.gamesweb.dk/cdn/shop/products/19041a_1800x1800.jpg?v=1669744315",
-      "image": "https://www.gamesweb.dk/cdn/shop/products/19041a_1800x1800.jpg?v=1669744315"
+      "status": "ok-local",
+      "bytes": 155424,
+      "image": "./assets/product-images/156-perplexus-epic-labyrinthe-3d.avif"
     },
     {
       "index": 157,
       "title": "Crack List — jeu de cartes français",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://laboiteludik.com/1832-large_default/crack-list.jpg",
-      "image": "https://laboiteludik.com/1832-large_default/crack-list.jpg"
+      "status": "ok-local",
+      "bytes": 260964,
+      "image": "./assets/product-images/157-crack-list-jeu-de-cartes-francais.jpg"
     },
     {
       "index": 158,
       "title": "MOOOV 477407 — lecteur CD/MP3 enfant licorne",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://media.ldlc.com/r1600/mktp/product/productImage/240115/55/f246bee855af4a419ecd6bf1625d9557.webp",
-      "image": "https://media.ldlc.com/r1600/mktp/product/productImage/240115/55/f246bee855af4a419ecd6bf1625d9557.webp"
+      "status": "ok-local",
+      "bytes": 230229,
+      "image": "./assets/product-images/158-mooov-477407-lecteur-cd-mp3-enfant-licorne.webp"
     },
     {
       "index": 159,
       "title": "VTech Pat’ Patrouille — Stella interactive Mission sauvetage",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://www.rossy.ca/media/A2W/products/vtech-pat-patrouille-stella-interactive-mission-securite-edition-francaise-83244-1.jpg",
-      "image": "https://www.rossy.ca/media/A2W/products/vtech-pat-patrouille-stella-interactive-mission-securite-edition-francaise-83244-1.jpg"
+      "status": "ok-local",
+      "bytes": 543402,
+      "image": "./assets/product-images/159-vtech-pat-patrouille-stella-interactive-mission-sauvetage.jpg"
     },
     {
       "index": 160,
       "title": "LEGO Creator 3-en-1 — Le magnifique cheval (31166)",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://cdn.media.amplience.net/i/frasersdev/70502305_o.jpg?v=20250701093454",
-      "image": "https://cdn.media.amplience.net/i/frasersdev/70502305_o.jpg?v=20250701093454"
+      "status": "ok-local",
+      "bytes": 684799,
+      "image": "./assets/product-images/160-lego-creator-3-en-1-le-magnifique-cheval-31166.jpg"
     },
     {
       "index": 161,
       "title": "LEGO Creator 3-en-1 — La console de jeu rétro (31380)",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://images4.joy-sourcing.com/product/jfsintlpro-000-product/t1/4294967296/6881280/61098360176445/284350/69a59dc7E04f7bc3f/42b10752b5083d5e.jpg%21q70.webp",
-      "image": "https://images4.joy-sourcing.com/product/jfsintlpro-000-product/t1/4294967296/6881280/61098360176445/284350/69a59dc7E04f7bc3f/42b10752b5083d5e.jpg%21q70.webp"
+      "status": "ok-local",
+      "bytes": 97722,
+      "image": "./assets/product-images/161-lego-creator-3-en-1-la-console-de-jeu-retro-31380.webp"
     },
     {
       "index": 162,
       "title": "LEGO Editions — Cristiano Ronaldo Soccer Highlights (43012)",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://www.mastermindtoys.com/cdn/shop/files/lego-editions-cristiano-ronaldo-soccer-highlights-43012-253730-6215980.jpg?v=1780749793&width=1920",
-      "image": "https://www.mastermindtoys.com/cdn/shop/files/lego-editions-cristiano-ronaldo-soccer-highlights-43012-253730-6215980.jpg?v=1780749793&width=1920"
+      "status": "ok-local",
+      "bytes": 209612,
+      "image": "./assets/product-images/162-lego-editions-cristiano-ronaldo-soccer-highlights-43012.avif"
     },
     {
       "index": 163,
       "title": "Speed Bac Kids — jeu de cartes pour enfants",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://kiple.shop/cdn/shop/files/jeu-enfant-speed-bac-kids-2.webp?v=1739626126&width=1946",
-      "image": "https://kiple.shop/cdn/shop/files/jeu-enfant-speed-bac-kids-2.webp?v=1739626126&width=1946"
+      "status": "ok-local",
+      "bytes": 65729,
+      "image": "./assets/product-images/163-speed-bac-kids-jeu-de-cartes-pour-enfants.avif"
     },
     {
       "index": 164,
       "title": "LEGO Botanicals — Le joli bouquet de fleurs roses (10342)",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://www.toys-shop.gr/296773-thickbox_default/botanicals-the-botanical-collection-pretty-pink-flower-bouquet.jpg",
-      "image": "https://www.toys-shop.gr/296773-thickbox_default/botanicals-the-botanical-collection-pretty-pink-flower-bouquet.jpg"
+      "status": "ok-local",
+      "bytes": 84948,
+      "image": "./assets/product-images/164-lego-botanicals-le-joli-bouquet-de-fleurs-roses-10342.avif"
     },
     {
       "index": 165,
       "title": "3Doodler Start+ — stylo d’impression 3D créatif",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://myplay.ua/tmp/cache/images/d8/df0/341439new-1jpg-1000x1000-f.webp",
-      "image": "https://myplay.ua/tmp/cache/images/d8/df0/341439new-1jpg-1000x1000-f.webp"
+      "status": "ok-local",
+      "bytes": 84830,
+      "image": "./assets/product-images/165-3doodler-start-stylo-d-impression-3d-creatif.webp"
     },
     {
       "index": 166,
       "title": "Goliath — Cuisto Dingo",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://www.leclercjouetcarvin.fr/4049-large_default/cuisto-dingo1p.jpg",
-      "image": "https://www.leclercjouetcarvin.fr/4049-large_default/cuisto-dingo1p.jpg"
+      "status": "ok-local",
+      "bytes": 165087,
+      "image": "./assets/product-images/166-goliath-cuisto-dingo.jpg"
     },
     {
       "index": 167,
       "title": "HEX BOTS — Gecko interactif télécommandé",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://www.iperbimbo.it/cdn/shop/files/Spin-Master-Hex-Gioco-Interattivo-Copia1-Iperbimbo_0f51f653-20d2-4f7f-8315-9812cc6687b6.jpg?v=1770629000&width=1024",
-      "image": "https://www.iperbimbo.it/cdn/shop/files/Spin-Master-Hex-Gioco-Interattivo-Copia1-Iperbimbo_0f51f653-20d2-4f7f-8315-9812cc6687b6.jpg?v=1770629000&width=1024"
+      "status": "ok-local",
+      "bytes": 40900,
+      "image": "./assets/product-images/167-hex-bots-gecko-interactif-telecommande.avif"
     },
     {
       "index": 168,
       "title": "LEGO Editions 43014 — casque Scuderia Ferrari HP Charles Leclerc",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://www.chowrentoys.com/assets/images/Product%20Images/Editions/Chowrentoys.com-LEGO-Editions-43014-1-Front-Box.jpg",
-      "image": "https://www.chowrentoys.com/assets/images/Product%20Images/Editions/Chowrentoys.com-LEGO-Editions-43014-1-Front-Box.jpg"
+      "status": "ok-local",
+      "bytes": 255026,
+      "image": "./assets/product-images/168-lego-editions-43014-casque-scuderia-ferrari-hp-charles-leclerc.jpg"
     },
     {
       "index": 169,
       "title": "LEGO Creator 3-en-1 31137 — adorables chiens",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://api.lego.me/medias/convert-1920x1280-31137-alt7.jpg?context=bWFzdGVyfGF6dXJlaW1hZ2VzfDMyMDU0OHxpbWFnZS9qcGVnfGFEQXlMMmhoT1M4eE1ERXlOamc0TkRrMk1qTXpOQzlqYjI1MlpYSjBMVEU1TWpCNE1USTRNRjh6TVRFek4xOWhiSFEzTG1wd1p3fGQ0OTcxYjU0NDYwMGZjNzgwYjY4ZDhlMTYyY2RkNGExZDkyMjdlZWViNTIyZTM2ODFiODJlNDFmZmY2ODA2Njg",
-      "image": "https://api.lego.me/medias/convert-1920x1280-31137-alt7.jpg?context=bWFzdGVyfGF6dXJlaW1hZ2VzfDMyMDU0OHxpbWFnZS9qcGVnfGFEQXlMMmhoT1M4eE1ERXlOamc0TkRrMk1qTXpOQzlqYjI1MlpYSjBMVEU1TWpCNE1USTRNRjh6TVRFek4xOWhiSFEzTG1wd1p3fGQ0OTcxYjU0NDYwMGZjNzgwYjY4ZDhlMTYyY2RkNGExZDkyMjdlZWViNTIyZTM2ODFiODJlNDFmZmY2ODA2Njg"
+      "status": "ok-local",
+      "bytes": 207333,
+      "image": "./assets/product-images/169-lego-creator-3-en-1-31137-adorables-chiens.avif"
     },
     {
       "index": 170,
       "title": "Mattel KPop Demon Hunters — poupée Rumi HUNTR/X",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://shop.mattel.com/cdn/shop/files/9d1b0e30eff8746f09d3c47fd1ceb10174afbb86_a21e4833-56af-44cf-97fc-8d22f53b6958.jpg?v=1782942454",
-      "image": "https://shop.mattel.com/cdn/shop/files/9d1b0e30eff8746f09d3c47fd1ceb10174afbb86_a21e4833-56af-44cf-97fc-8d22f53b6958.jpg?v=1782942454"
+      "status": "ok-local",
+      "bytes": 522471,
+      "image": "./assets/product-images/170-mattel-kpop-demon-hunters-poupee-rumi-huntr-x.avif"
     },
     {
       "index": 171,
       "title": "Trio — jeu de cartes de déduction Asmodee",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://www.ludijeux.fr/cdn/shop/products/trio_1024x1024.jpg?v=1680538495",
-      "image": "https://www.ludijeux.fr/cdn/shop/products/trio_1024x1024.jpg?v=1680538495"
+      "status": "ok-local",
+      "bytes": 187194,
+      "image": "./assets/product-images/171-trio-jeu-de-cartes-de-deduction-asmodee.avif"
     },
     {
       "index": 172,
       "title": "Asmodee — Dobble KPop Demon Hunters",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://www.ludum.fr/48761-product_default/dobble-kpop-demon-hunters.jpg",
-      "image": "https://www.ludum.fr/48761-product_default/dobble-kpop-demon-hunters.jpg"
+      "status": "ok-local",
+      "bytes": 64444,
+      "image": "./assets/product-images/172-asmodee-dobble-kpop-demon-hunters.jpg"
     },
     {
       "index": 173,
       "title": "LEGO Classic 11045 — briques créatives colorées",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://img.myshopline.com/image/store/1677548916720/11045-Box1-v29.jpg?h=1000&w=1000",
-      "image": "https://img.myshopline.com/image/store/1677548916720/11045-Box1-v29.jpg?h=1000&w=1000"
+      "status": "ok-local",
+      "bytes": 118926,
+      "image": "./assets/product-images/173-lego-classic-11045-briques-creatives-colorees.webp"
     },
     {
       "index": 174,
       "title": "Playmobil Astérix 71827 — le festin du village",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://www.bdaddik.com/31106-large_default/playmobil-coleccion-asterix-y-obelix-el-banquete-de-la-aldea-71827.jpg",
-      "image": "https://www.bdaddik.com/31106-large_default/playmobil-coleccion-asterix-y-obelix-el-banquete-de-la-aldea-71827.jpg"
+      "status": "ok-local",
+      "bytes": 424900,
+      "image": "./assets/product-images/174-playmobil-asterix-71827-le-festin-du-village.jpg"
     },
     {
       "index": 175,
       "title": "Speed Bac — jeu d’ambiance et de lettres",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://www.lavantgardiste.com/cdn/shop/files/speedbac-jeu-d-ambiance-rapide-et-dejante-1.jpg?v=1693906040",
-      "image": "https://www.lavantgardiste.com/cdn/shop/files/speedbac-jeu-d-ambiance-rapide-et-dejante-1.jpg?v=1693906040"
+      "status": "ok-local",
+      "bytes": 31827,
+      "image": "./assets/product-images/175-speed-bac-jeu-d-ambiance-et-de-lettres.avif"
     },
     {
       "index": 176,
       "title": "Mouton Mouton — jeu d’ambiance",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://imaginaire.com/docs/PIX1897.JPG",
-      "image": "https://imaginaire.com/docs/PIX1897.JPG"
+      "status": "ok-local",
+      "bytes": 63502,
+      "image": "./assets/product-images/176-mouton-mouton-jeu-d-ambiance.jpg"
     },
     {
       "index": 177,
       "title": "LEGO Botanicals 10311 — orchidée",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://assets.target.com.au/transform/43977884-8141-4fb1-afaf-9d01cab7abdb/66054078-IMG-001?io=transform%3Afit%2Cwidth%3A1400%2Cheight%3A1600&output=webp&quality=90",
-      "image": "https://assets.target.com.au/transform/43977884-8141-4fb1-afaf-9d01cab7abdb/66054078-IMG-001?io=transform%3Afit%2Cwidth%3A1400%2Cheight%3A1600&output=webp&quality=90"
+      "status": "ok-local",
+      "bytes": 121370,
+      "image": "./assets/product-images/177-lego-botanicals-10311-orchidee.avif"
     },
     {
       "index": 178,
       "title": "LEGO Speed Champions 77242 — Ferrari SF-24",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://lego.bravostore.bg/cdn/shop/files/lego-speed-champions-77242-02.jpg?v=1763453404",
-      "image": "https://lego.bravostore.bg/cdn/shop/files/lego-speed-champions-77242-02.jpg?v=1763453404"
+      "status": "ok-local",
+      "bytes": 141829,
+      "image": "./assets/product-images/178-lego-speed-champions-77242-ferrari-sf-24.avif"
     },
     {
       "index": 179,
       "title": "Apple AirTag — pack de 4 traceurs",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://cdn.awsli.com.br/2500x2500/2642/2642824/produto/367718850/airtag-kit-1111-xjmutic5jy.jpg",
-      "image": "https://cdn.awsli.com.br/2500x2500/2642/2642824/produto/367718850/airtag-kit-1111-xjmutic5jy.jpg"
+      "status": "ok-local",
+      "bytes": 21832,
+      "image": "./assets/product-images/179-apple-airtag-pack-de-4-traceurs.webp"
     },
     {
       "index": 180,
       "title": "Anker Zolo A1689 — batterie externe 20 000 mAh 30 W",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://level-up.gg/cdn/shop/files/b1565707ec5df4f4f728493bdfa3e929_23a7b20f-2bb1-4cc4-ac34-e7061adda88e_grande.jpg?v=1735114726",
-      "image": "https://level-up.gg/cdn/shop/files/b1565707ec5df4f4f728493bdfa3e929_23a7b20f-2bb1-4cc4-ac34-e7061adda88e_grande.jpg?v=1735114726"
+      "status": "ok-local",
+      "bytes": 12510,
+      "image": "./assets/product-images/180-anker-zolo-a1689-batterie-externe-20-000-mah-30-w.avif"
     },
     {
       "index": 181,
       "title": "LEGO Creator 3-en-1 — Le dinosaure féroce (31379)",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://api.lego.me/medias/-original-31379-1.jpg-convert-360x240?context=bWFzdGVyfGF6dXJlaW1hZ2VzfDE0OTgxfGltYWdlL2pwZWd8YURFMkwyZ3dZaTh4TXpRMk9EYzBPREU0TlRZek1DOHZiM0pwWjJsdVlXd3ZNekV6TnpsZk1TNXFjR2RmWTI5dWRtVnlkQzB6TmpCNE1qUXd8MDQ1YzM2MmU4ZDJlMzliYzQwMjJmOGE0NzExYjI3NmQzN2MxODAwZDVmYjc0MjBjNTE2MmYwMmNhNWI5NzdiYg",
-      "image": "https://api.lego.me/medias/-original-31379-1.jpg-convert-360x240?context=bWFzdGVyfGF6dXJlaW1hZ2VzfDE0OTgxfGltYWdlL2pwZWd8YURFMkwyZ3dZaTh4TXpRMk9EYzBPREU0TlRZek1DOHZiM0pwWjJsdVlXd3ZNekV6TnpsZk1TNXFjR2RmWTI5dWRtVnlkQzB6TmpCNE1qUXd8MDQ1YzM2MmU4ZDJlMzliYzQwMjJmOGE0NzExYjI3NmQzN2MxODAwZDVmYjc0MjBjNTE2MmYwMmNhNWI5NzdiYg"
+      "status": "ok-local",
+      "bytes": 8990,
+      "image": "./assets/product-images/181-lego-creator-3-en-1-le-dinosaure-feroce-31379.webp"
     },
     {
       "index": 182,
       "title": "LEGO Creator 3-en-1 — Tableau floral (31390)",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/png",
-      "finalUrl": "https://www.lego.com/cdn/cs/set/assets/bltc1202339743b945b/blt53b23092155d2118-31390_boxprod_v39_en-us.png?dpr=1&fit=crop&height=800&quality=80&width=800",
-      "image": "https://www.lego.com/cdn/cs/set/assets/bltc1202339743b945b/blt53b23092155d2118-31390_boxprod_v39_en-us.png?dpr=1&fit=crop&height=800&quality=80&width=800"
+      "status": "ok-local",
+      "bytes": 149827,
+      "image": "./assets/product-images/182-lego-creator-3-en-1-tableau-floral-31390.png"
     },
     {
       "index": 183,
       "title": "LEGO Creator 3-en-1 — Flacon de parfum au décor floral (31383)",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/png",
-      "finalUrl": "https://www.lego.com/cdn/cs/set/assets/bltaf8ca7f83b8ee650/bltae9e52e993836261-31383_boxprod_v29.png",
-      "image": "https://www.lego.com/cdn/cs/set/assets/bltaf8ca7f83b8ee650/bltae9e52e993836261-31383_boxprod_v29.png"
+      "status": "ok-local",
+      "bytes": 3763973,
+      "image": "./assets/product-images/183-lego-creator-3-en-1-flacon-de-parfum-au-decor-floral-31383.png"
     },
     {
       "index": 184,
       "title": "LEGO Creator 3-en-1 — Sac fashion avec rangement (31391)",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/png",
-      "finalUrl": "https://www.lego.com/cdn/cs/set/assets/blt727d6d9fc2fad5c9/blt2a21d3800a5cad38-31391_boxprod_v39_en-us.png?dpr=1&fit=crop&height=800&quality=80&width=800",
-      "image": "https://www.lego.com/cdn/cs/set/assets/blt727d6d9fc2fad5c9/blt2a21d3800a5cad38-31391_boxprod_v39_en-us.png?dpr=1&fit=crop&height=800&quality=80&width=800"
+      "status": "ok-local",
+      "bytes": 135954,
+      "image": "./assets/product-images/184-lego-creator-3-en-1-sac-fashion-avec-rangement-31391.png"
     },
     {
       "index": 185,
       "title": "LEGO Creator 3-en-1 — L’adorable hamster et la fleur (31376)",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
-      "finalUrl": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw8b9609ec/images/col/865/8654067-esquerdo.png?sh=2000&sw=2000",
-      "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw8b9609ec/images/col/865/8654067-esquerdo.png?sh=2000&sw=2000"
+      "status": "ok-local",
+      "bytes": 5084096,
+      "image": "./assets/product-images/185-lego-creator-3-en-1-l-adorable-hamster-et-la-fleur-31376.webp"
     },
     {
       "index": 186,
       "title": "LEGO Creator 3-en-1 — Les adorables animaux : le chiot joueur (31382)",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://i5.walmartimages.cl/asr/d68eec61-a35a-48a8-b835-1428b577fd5f.d511963c8bf9619d03482860b5d97b94.jpeg",
-      "image": "https://i5.walmartimages.cl/asr/d68eec61-a35a-48a8-b835-1428b577fd5f.d511963c8bf9619d03482860b5d97b94.jpeg"
+      "status": "ok-local",
+      "bytes": 212867,
+      "image": "./assets/product-images/186-lego-creator-3-en-1-les-adorables-animaux-le-chiot-joueur-31382.avif"
     },
     {
       "index": 187,
       "title": "LEGO Creator 3-en-1 — Animaux sauvages : le colibri coloré (31384)",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
-      "finalUrl": "https://i5.walmartimages.cl/asr/7b20cfc9-2492-4d47-9406-d72e69f88f0e.b6b84d206430135abf7f5a41851bf9a1.jpeg",
-      "image": "https://i5.walmartimages.cl/asr/7b20cfc9-2492-4d47-9406-d72e69f88f0e.b6b84d206430135abf7f5a41851bf9a1.jpeg"
+      "status": "ok-local",
+      "bytes": 256372,
+      "image": "./assets/product-images/187-lego-creator-3-en-1-animaux-sauvages-le-colibri-colore-31384.avif"
     },
     {
       "index": 188,
       "title": "LEGO Speed Champions — Voiture F1 Visa Cash App RB VCARB 01",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://www.lego.com/cdn/cs/set/assets/blt0a45cbfbac56a36b/77246_Prod_en-gb.png?dpr=1&fit=bounds&format=jpg&height=1500&quality=80&width=1500",
-      "image": "https://www.lego.com/cdn/cs/set/assets/blt0a45cbfbac56a36b/77246_Prod_en-gb.png?dpr=1&fit=bounds&format=jpg&height=1500&quality=80&width=1500"
+      "status": "ok-local",
+      "bytes": 142923,
+      "image": "./assets/product-images/188-lego-speed-champions-voiture-f1-visa-cash-app-rb-vcarb-01.jpg"
     },
     {
       "index": 189,
       "title": "LEGO Creator 3-en-1 — Animaux sauvages : le flamant rose (31170)",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://m.media-amazon.com/images/I/414VaRL62gL._AC_SL500_.jpg",
-      "image": "https://m.media-amazon.com/images/I/414VaRL62gL._AC_SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 28906,
+      "image": "./assets/product-images/189-lego-creator-3-en-1-animaux-sauvages-le-flamant-rose-31170.jpg"
     },
     {
       "index": 190,
       "title": "Ludi — Cube de manipulation bébé",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/71EcxE70ImL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/71EcxE70ImL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 22292,
+      "image": "./assets/product-images/190-ludi-cube-de-manipulation-bebe.jpg"
     },
     {
       "index": 191,
       "title": "Bright Starts — Oball Classic",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/71BFqKPjRBL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/71BFqKPjRBL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 27758,
+      "image": "./assets/product-images/191-bright-starts-oball-classic.jpg"
     },
     {
       "index": 192,
       "title": "Nuby — Pieuvre flottante jouet de bain",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/71y1qzGBTdL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/71y1qzGBTdL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 33560,
+      "image": "./assets/product-images/192-nuby-pieuvre-flottante-jouet-de-bain.jpg"
     },
     {
       "index": 193,
       "title": "VTech LumiZen — peluche musicale phoque beige",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/610BOhTePTL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/610BOhTePTL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 12751,
+      "image": "./assets/product-images/193-vtech-lumizen-peluche-musicale-phoque-beige.jpg"
     },
     {
       "index": 194,
       "title": "Yitical — jeu Montessori pêche à la ligne",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/81equ3RQYqL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/81equ3RQYqL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 58449,
+      "image": "./assets/product-images/194-yitical-jeu-montessori-peche-a-la-ligne.jpg"
     },
     {
       "index": 195,
       "title": "VTech — Mon imagier bilingue 100 premiers mots",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/61T+SoBXH9L._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/61T+SoBXH9L._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 33224,
+      "image": "./assets/product-images/195-vtech-mon-imagier-bilingue-100-premiers-mots.jpg"
     },
     {
       "index": 196,
       "title": "VTech — Mon premier ordinateur éducatif",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/61fUO+U9mcL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/61fUO+U9mcL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 31798,
+      "image": "./assets/product-images/196-vtech-mon-premier-ordinateur-educatif.jpg"
     },
     {
       "index": 197,
       "title": "Jouet Montessori — empilage et tri de formes",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/717WlD0CVHL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/717WlD0CVHL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 21475,
+      "image": "./assets/product-images/197-jouet-montessori-empilage-et-tri-de-formes.jpg"
     },
     {
       "index": 198,
       "title": "Joyreal — Busy Board Montessori lumineux",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/717dMKpKWDL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/717dMKpKWDL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 40950,
+      "image": "./assets/product-images/198-joyreal-busy-board-montessori-lumineux.jpg"
     },
     {
       "index": 199,
       "title": "LUDI — Baby Hand Spinners à ventouses",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/719gDXLdIBL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/719gDXLdIBL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 27402,
+      "image": "./assets/product-images/199-ludi-baby-hand-spinners-a-ventouses.jpg"
     },
     {
       "index": 200,
       "title": "VTech — Croc’ Croc Axolotl hochet de dentition",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/61zxuaT-oML._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/61zxuaT-oML._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 16718,
+      "image": "./assets/product-images/200-vtech-croc-croc-axolotl-hochet-de-dentition.jpg"
     },
     {
       "index": 201,
       "title": "URMYWO — livre bébé pliable avec miroir",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/714Pa71iRgL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/714Pa71iRgL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 51818,
+      "image": "./assets/product-images/201-urmywo-livre-bebe-pliable-avec-miroir.jpg"
     },
     {
       "index": 202,
       "title": "VTech Tut Tut Bolides — coffret trio secours",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/61C4kPcnSWL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/61C4kPcnSWL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 42301,
+      "image": "./assets/product-images/202-vtech-tut-tut-bolides-coffret-trio-secours.jpg"
     },
     {
       "index": 203,
       "title": "VTech Music’Kid — baladeur musical",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/61HDusfS6lL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/61HDusfS6lL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 27529,
+      "image": "./assets/product-images/203-vtech-music-kid-baladeur-musical.jpg"
     },
     {
       "index": 204,
       "title": "Star Wars — peluche Grogu 28 cm",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/91L4dFv58HL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/91L4dFv58HL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 35199,
+      "image": "./assets/product-images/204-star-wars-peluche-grogu-28-cm.jpg"
     },
     {
       "index": 205,
       "title": "VTech — Allô Bébé Messages Magiques bleu",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/51zp1iOxMyL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/51zp1iOxMyL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 24796,
+      "image": "./assets/product-images/205-vtech-allo-bebe-messages-magiques-bleu.jpg"
     },
     {
       "index": 206,
       "title": "Joyreal — Arche de Noé Montessori",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/71SvJc1Jy4L._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/71SvJc1Jy4L._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 35414,
+      "image": "./assets/product-images/206-joyreal-arche-de-noe-montessori.jpg"
     },
     {
       "index": 207,
       "title": "Uping — jeu Montessori à empiler en bois",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/719+HoBiYNL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/719+HoBiYNL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 31070,
+      "image": "./assets/product-images/207-uping-jeu-montessori-a-empiler-en-bois.jpg"
     },
     {
       "index": 208,
       "title": "hahaland — crabe musical interactif",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/71cHiFjtLqL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/71cHiFjtLqL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 36592,
+      "image": "./assets/product-images/208-hahaland-crabe-musical-interactif.jpg"
     },
     {
       "index": 209,
       "title": "VTech — maxi coffret de bain multi-activité",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/61lfI6cWKPL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/61lfI6cWKPL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 41666,
+      "image": "./assets/product-images/209-vtech-maxi-coffret-de-bain-multi-activite.jpg"
     },
     {
       "index": 210,
       "title": "Sheba Mini Filets — volaille, lot de 40 × 85 g",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/51yJqXwMXJL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/51yJqXwMXJL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 19690,
+      "image": "./assets/product-images/210-sheba-mini-filets-volaille-lot-de-40-85-g.jpg"
     },
     {
       "index": 211,
       "title": "Amazon Basics — tapis éducateurs absorbants pour chien, lot de 50",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/71hU8UqntLL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/71hU8UqntLL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 15488,
+      "image": "./assets/product-images/211-amazon-basics-tapis-educateurs-absorbants-pour-chien-lot-de-50.jpg"
     },
     {
       "index": 212,
       "title": "Vitakraft Liquid Snack — friandises liquides pour chat, 48 × 15 g",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/81Lwj0YlbIL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/81Lwj0YlbIL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 46433,
+      "image": "./assets/product-images/212-vitakraft-liquid-snack-friandises-liquides-pour-chat-48-15-g.jpg"
     },
     {
       "index": 213,
       "title": "Amazon Basics — sacs à déjections canines avec distributeur",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/71RhBxKwOWL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/71RhBxKwOWL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 23205,
+      "image": "./assets/product-images/213-amazon-basics-sacs-a-dejections-canines-avec-distributeur.jpg"
     },
     {
       "index": 214,
       "title": "Nettoyant enzymatique — spray anti-odeurs 750 ml",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/71QoUb8ccCL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/71QoUb8ccCL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 25443,
+      "image": "./assets/product-images/214-nettoyant-enzymatique-spray-anti-odeurs-750-ml.jpg"
     },
     {
       "index": 215,
       "title": "Felix Tendres Effilés — pâtée pour chat, lot de 44 × 85 g",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/710UoiCHv3L._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/710UoiCHv3L._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 27078,
+      "image": "./assets/product-images/215-felix-tendres-effiles-patee-pour-chat-lot-de-44-85-g.jpg"
     },
     {
       "index": 216,
       "title": "by Amazon — croquettes complètes pour chats adultes, poulet et dinde 3 kg",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/71sbqZfXXqL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/71sbqZfXXqL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 26511,
+      "image": "./assets/product-images/216-by-amazon-croquettes-completes-pour-chats-adultes-poulet-et-dinde-3-kg.jpg"
     },
     {
       "index": 217,
       "title": "Purina ONE Bifensis — croquettes chat adulte stérilisé 7,5 kg",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/81Me7vh8DxL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/81Me7vh8DxL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 33783,
+      "image": "./assets/product-images/217-purina-one-bifensis-croquettes-chat-adulte-sterilise-7-5-kg.jpg"
     },
     {
       "index": 218,
       "title": "Felix Délicieux Duos — pâtée pour chat, lot de 44 × 85 g",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/81dGQlf4osL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/81dGQlf4osL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 38569,
+      "image": "./assets/product-images/218-felix-delicieux-duos-patee-pour-chat-lot-de-44-85-g.jpg"
     },
     {
       "index": 219,
       "title": "Riga Rigalit Crystal — litière absorbante au gel de silice",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/711sfVPVW3L._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/711sfVPVW3L._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 27120,
+      "image": "./assets/product-images/219-riga-rigalit-crystal-litiere-absorbante-au-gel-de-silice.jpg"
     },
     {
       "index": 220,
       "title": "Trixie Wild Cat — griffoir en carton pour chat",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/613-eNoY5cL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/613-eNoY5cL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 23316,
+      "image": "./assets/product-images/220-trixie-wild-cat-griffoir-en-carton-pour-chat.jpg"
     },
     {
       "index": 221,
       "title": "by Amazon — croquettes pour chats adultes stérilisés sans céréales",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/71YuSmQXK7L._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/71YuSmQXK7L._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 24898,
+      "image": "./assets/product-images/221-by-amazon-croquettes-pour-chats-adultes-sterilises-sans-cereales.jpg"
     },
     {
       "index": 222,
       "title": "Migipaws — souris électrique interactive pour chat",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/71I6c2XsjyL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/71I6c2XsjyL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 29589,
+      "image": "./assets/product-images/222-migipaws-souris-electrique-interactive-pour-chat.jpg"
     },
     {
       "index": 223,
       "title": "Calvin Klein — boxers homme, lot de 3",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/719cpXjWBKL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/719cpXjWBKL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 19088,
+      "image": "./assets/product-images/223-calvin-klein-boxers-homme-lot-de-3.jpg"
     },
     {
       "index": 224,
       "title": "Crocs Classic — sabot enfant blanc",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/61Cev2aFG5L._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/61Cev2aFG5L._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 10391,
+      "image": "./assets/product-images/224-crocs-classic-sabot-enfant-blanc.jpg"
     },
     {
       "index": 225,
       "title": "Levi’s — T-shirt homme Original Housemark",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/51whI2zHIsL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/51whI2zHIsL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 13855,
+      "image": "./assets/product-images/225-levi-s-t-shirt-homme-original-housemark.jpg"
     },
     {
       "index": 226,
       "title": "FM London — lot de 3 T-shirts homme coton",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/51GPoqiuBSL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/51GPoqiuBSL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 5544,
+      "image": "./assets/product-images/226-fm-london-lot-de-3-t-shirts-homme-coton.jpg"
     },
     {
       "index": 227,
       "title": "Skechers Summits — baskets homme bleu marine",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/81c0SMBp7NL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/81c0SMBp7NL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 30611,
+      "image": "./assets/product-images/227-skechers-summits-baskets-homme-bleu-marine.jpg"
     },
     {
       "index": 228,
       "title": "Baranne — imperméabilisant cuir et chaussures",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/81SP1oCVfuL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/81SP1oCVfuL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 49658,
+      "image": "./assets/product-images/228-baranne-impermeabilisant-cuir-et-chaussures.jpg"
     },
     {
       "index": 229,
       "title": "Misolin — chaussons chauds doublés homme/femme",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/71GvHpOV1eL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/71GvHpOV1eL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 46100,
+      "image": "./assets/product-images/229-misolin-chaussons-chauds-doubles-homme-femme.jpg"
     },
     {
       "index": 230,
       "title": "DIM — chaussettes homme Ecodim",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/61CazS-s+8L._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/61CazS-s+8L._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 10414,
+      "image": "./assets/product-images/230-dim-chaussettes-homme-ecodim.jpg"
     },
     {
       "index": 231,
       "title": "QINCAO — boxers homme coton, lot de 6",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/813T5SmhQcL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/813T5SmhQcL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 29450,
+      "image": "./assets/product-images/231-qincao-boxers-homme-coton-lot-de-6.jpg"
     },
     {
       "index": 232,
       "title": "Blukar — lampe frontale LED rechargeable 2000 lm",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/71cEdbO4RdL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/71cEdbO4RdL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 26952,
+      "image": "./assets/product-images/232-blukar-lampe-frontale-led-rechargeable-2000-lm.jpg"
     },
     {
       "index": 233,
       "title": "Fitgriff — sangles de tirage musculation",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/81P-YfWCq0L._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/81P-YfWCq0L._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 30413,
+      "image": "./assets/product-images/233-fitgriff-sangles-de-tirage-musculation.jpg"
     },
     {
       "index": 234,
       "title": "SWEETFULL — lot de 2 chauffe-mains rechargeables",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/71nejTm7YfL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/71nejTm7YfL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 32440,
+      "image": "./assets/product-images/234-sweetfull-lot-de-2-chauffe-mains-rechargeables.jpg"
     },
     {
       "index": 235,
       "title": "Amazon Basics — paire d’haltères néoprène",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/81NlaW85aBL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/81NlaW85aBL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 19963,
+      "image": "./assets/product-images/235-amazon-basics-paire-d-halteres-neoprene.jpg"
     },
     {
       "index": 236,
       "title": "WalkingPad — tapis de marche pliable électrique",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/61Y6lK8Et1L._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/61Y6lK8Et1L._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 26895,
+      "image": "./assets/product-images/236-walkingpad-tapis-de-marche-pliable-electrique.jpg"
     },
     {
       "index": 237,
       "title": "TempPro TP16 — thermomètre numérique à sonde",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/712-tGlbS2L._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/712-tGlbS2L._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 23742,
+      "image": "./assets/product-images/237-temppro-tp16-thermometre-numerique-a-sonde.jpg"
     },
     {
       "index": 238,
       "title": "LOLBOX — machine de boxe musicale LED Bluetooth",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/81QHTIdH9YL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/81QHTIdH9YL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 42990,
+      "image": "./assets/product-images/238-lolbox-machine-de-boxe-musicale-led-bluetooth.jpg"
     },
     {
       "index": 239,
       "title": "Fitgriff — sangles de cheville musculation V3",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/81Rijiic9DL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/81Rijiic9DL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 34174,
+      "image": "./assets/product-images/239-fitgriff-sangles-de-cheville-musculation-v3.jpg"
     },
     {
       "index": 240,
       "title": "CyeeLife — lot de 18 fléchettes à pointe plastique",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/91ydtaUDxWL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/91ydtaUDxWL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 63159,
+      "image": "./assets/product-images/240-cyeelife-lot-de-18-flechettes-a-pointe-plastique.jpg"
     },
     {
       "index": 241,
       "title": "DDKJ — chauffe-mains rechargeable USB 7000 mAh",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/71t9fxWFDwL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/71t9fxWFDwL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 36366,
+      "image": "./assets/product-images/241-ddkj-chauffe-mains-rechargeable-usb-7000-mah.jpg"
     },
     {
       "index": 242,
       "title": "Levi’s 501 Original — jean homme coupe droite",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/61OnHn3sagL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/61OnHn3sagL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 11147,
+      "image": "./assets/product-images/242-levi-s-501-original-jean-homme-coupe-droite.jpg"
     },
     {
       "index": 243,
       "title": "Levi’s 511 — jean slim homme",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/61mrFvyZY9L._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/61mrFvyZY9L._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 10019,
+      "image": "./assets/product-images/243-levi-s-511-jean-slim-homme.jpg"
     },
     {
       "index": 244,
       "title": "Calvin Klein — trunks homme lot de 3",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/71ILLglnkXL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/71ILLglnkXL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 16782,
+      "image": "./assets/product-images/244-calvin-klein-trunks-homme-lot-de-3.jpg"
     },
     {
       "index": 245,
       "title": "Levi’s New Duncan — ceinture mixte",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/61rXRQWK7NL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/61rXRQWK7NL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 18554,
+      "image": "./assets/product-images/245-levi-s-new-duncan-ceinture-mixte.jpg"
     },
     {
       "index": 246,
       "title": "Pull en maille — coupe classique unisexe",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/71+bJ1kb93L._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/71+bJ1kb93L._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 9066,
+      "image": "./assets/product-images/246-pull-en-maille-coupe-classique-unisexe.jpg"
     },
     {
       "index": 247,
       "title": "SINOPHANT — legging femme taille haute",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/51d9ig35lVS._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/51d9ig35lVS._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 8458,
+      "image": "./assets/product-images/247-sinophant-legging-femme-taille-haute.jpg"
     },
     {
       "index": 248,
       "title": "ROCKBROS — cagoule moto polaire",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/51f2XqHUTML._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/51f2XqHUTML._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 21378,
+      "image": "./assets/product-images/248-rockbros-cagoule-moto-polaire.jpg"
     },
     {
       "index": 249,
       "title": "VSUDO — lacets plats pour baskets",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/61UVrZ5COZL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/61UVrZ5COZL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 19983,
+      "image": "./assets/product-images/249-vsudo-lacets-plats-pour-baskets.jpg"
     },
     {
       "index": 250,
       "title": "Misolin — chaussons hiver à mémoire de forme",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://m.media-amazon.com/images/I/51bTHj2M7lL.jpg",
-      "image": "https://m.media-amazon.com/images/I/51bTHj2M7lL.jpg"
+      "status": "ok-local",
+      "bytes": 56010,
+      "image": "./assets/product-images/250-misolin-chaussons-hiver-a-memoire-de-forme.jpg"
     },
     {
       "index": 251,
       "title": "PROIRON — tapis de sport antidérapant 10 mm",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/614QOsP52pL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/614QOsP52pL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 17228,
+      "image": "./assets/product-images/251-proiron-tapis-de-sport-antiderapant-10-mm.jpg"
     },
     {
       "index": 252,
       "title": "air up — gourde Twist Pro Lavender 600 ml",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/51HryKPVPYL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/51HryKPVPYL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 19190,
+      "image": "./assets/product-images/252-air-up-gourde-twist-pro-lavender-600-ml.jpg"
     },
     {
       "index": 253,
       "title": "WINMAU Blade — cible de fléchettes professionnelle",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/81OxR08QU+L._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/81OxR08QU+L._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 50960,
+      "image": "./assets/product-images/253-winmau-blade-cible-de-flechettes-professionnelle.jpg"
     },
     {
       "index": 254,
       "title": "GRIFEMA — bandes élastiques musculation 5 niveaux",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/jpeg",
-      "finalUrl": "https://images-eu.ssl-images-amazon.com/images/I/61CVSsHYbUL._SL500_.jpg",
-      "image": "https://images-eu.ssl-images-amazon.com/images/I/61CVSsHYbUL._SL500_.jpg"
+      "status": "ok-local",
+      "bytes": 25215,
+      "image": "./assets/product-images/254-grifema-bandes-elastiques-musculation-5-niveaux.jpg"
     }
   ]
 }
