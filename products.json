@@ -1320,13 +1320,14 @@
     "subcategory": "oral-care",
     "subcategoryLabel": "Hygiène bucco-dentaire",
     "department": "Beauté & soins",
-    "price": null,
+    "price": 100,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-02",
+    "priceSource": "Prix Amazon.fr relevé dans une offre du 02/12/2026 pour Oral-B iO 5 noire; prix ancien à recontrôler",
     "imageStatus": "product_image_matched",
     "imageSource": "https://www.walmart.com/ip/1429207301",
-    "image": "https://i5.walmartimages.com/seo/Oral-B-iO-Series-5-Electric-Toothbrush-with-1-Brush-Head-Rechargeable-White-for-Adults-and-Children-3_df88d029-2ff1-4385-bd4b-feae400c02a1.f535ccce3f76aa3692ca95818d0f5ea1.jpeg"
+    "image": "https://i5.walmartimages.com/seo/Oral-B-iO-Series-5-Electric-Toothbrush-with-1-Brush-Head-Rechargeable-White-for-Adults-and-Children-3_df88d029-2ff1-4385-bd4b-feae400c02a1.f535ccce3f76aa3692ca95818d0f5ea1.jpeg",
+    "priceSourceUrl": "https://www.lesnumeriques.com/brosse-a-dent-electrique/la-brosse-a-dents-electrique-oral-b-io-5-est-a-100-43-n269106.html"
   },
   {
     "title": "Tefal Ingenio — batterie de cuisine 11 pièces",
@@ -1369,10 +1370,10 @@
   {
     "addedAt": "2026-12-27",
     "badge": "TENDANCE FRANCE",
-    "price": null,
+    "price": 19.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et disponibilité non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Prix officiel LEGO France, vérifié le 27/12/2026",
     "imageStatus": "product_image_matched",
     "title": "LEGO Botanicals — Petites plantes souriantes 10349",
     "category": "entertainment",
@@ -1383,7 +1384,8 @@
     "model": "LEGO 10349",
     "subcategory": "toys",
     "subcategoryLabel": "Jeux & construction",
-    "department": "Divertissement"
+    "department": "Divertissement",
+    "priceSourceUrl": "https://www.lego.com/fr-fr/product/happy-plants-10349"
   },
   {
     "addedAt": "2026-12-27",
@@ -1445,10 +1447,10 @@
   {
     "addedAt": "2026-12-27",
     "badge": "TENDANCE FRANCE",
-    "price": null,
+    "price": 14.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et disponibilité non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Prix affiché par ATM Gaming France, vérifié le 27/12/2026",
     "imageStatus": "product_image_matched",
     "title": "Pili Pili — jeu de cartes",
     "category": "entertainment",
@@ -1459,15 +1461,16 @@
     "model": "Pili Pili ATM Gaming",
     "subcategory": "board-games",
     "subcategoryLabel": "Jeux de société",
-    "department": "Divertissement"
+    "department": "Divertissement",
+    "priceSourceUrl": "https://atmgaming.com/pilipili-fr-pub"
   },
   {
     "addedAt": "2026-12-27",
     "badge": "TENDANCE FRANCE",
-    "price": null,
+    "price": 41.5,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et disponibilité non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-26",
+    "priceSource": "Dernier prix Amazon.fr observé le 26/12/2026 pour JBLT730BTBLK",
     "imageStatus": "product_image_matched",
     "title": "JBL Tune 730BT — casque Bluetooth noir",
     "category": "technology",
@@ -1478,7 +1481,8 @@
     "model": "JBLT730BTBLK",
     "subcategory": "audio",
     "subcategoryLabel": "Audio",
-    "department": "Technology"
+    "department": "Technology",
+    "priceSourceUrl": "https://tenbars.com/fr-fr/produits/jbl-tune-730bt-zwart-0jtt084y9d"
   },
   {
     "addedAt": "2026-12-27",
@@ -2579,12 +2583,13 @@
     "model": null,
     "addedAt": "2026-12-27",
     "badge": "SÉLECTION ARLYX",
-    "price": null,
+    "price": 59.99,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Prix officiel LEGO France, vérifié le 27/12/2026",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": null,
+    "priceSourceUrl": "https://www.lego.com/fr-fr/product/game-boy-72046"
   },
   {
     "title": "Asmodee — Trio jeu de cartes",
@@ -4134,10 +4139,11 @@
     "asin": null,
     "addedAt": "2026-12-27",
     "badge": "TENDANCE FRANCE",
-    "price": null,
+    "price": 17.95,
     "priceCurrency": "EUR",
-    "priceCheckedAt": null,
-    "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr"
+    "priceCheckedAt": "2026-12-27",
+    "priceSource": "Prix affiché par Philibert France pour la référence ATM Gaming ATMMOU0101FR, vérifié le 27/12/2026",
+    "priceSourceUrl": "https://www.philibertnet.com/fr/atm-gaming/160260-mouton-mouton-3770037991073.html"
   },
   {
     "title": "LEGO Botanicals 10311 — orchidée",
