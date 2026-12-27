@@ -2454,9 +2454,9 @@
     "subcategory": "cat",
     "subcategoryLabel": "Chats",
     "description": "Sac de transport Trixie pour chat ou petit animal. Vérifiez les dimensions, le poids maximal et les ouvertures de ventilation. Référence fabricant illustrée : Trixie Airline Carrier Plane #28904 (vérifier que cette variante correspond à celle vendue).",
-    "image": null,
-    "imageSource": "Page officielle TRIXIE identifiée, mais aucun fichier image direct exploitable récupéré",
-    "imageStatus": "image_pending_direct_asset",
+    "image": "https://bo.fafezoo.com/FileUploads/Produtos/fafezoo-tx28904_2.jpg",
+    "imageSource": "Fafezoo — photo directe du sac TRIXIE Plane, référence TX28904 / 28904; URL image vérifiée",
+    "imageStatus": "exact_model_image_found",
     "amazonUrl": "https://www.amazon.fr/s?k=Trixie%20%20%20sac%20de%20transport%20pour%20chat&tag=noahstudio-21",
     "asin": null,
     "model": "28904",
@@ -2467,7 +2467,7 @@
     "priceCheckedAt": null,
     "priceSource": "Prix et stock non vérifiés — consulter Amazon.fr",
     "specifications": [],
-    "specificationsSource": null
+    "specificationsSource": "Fiche officielle TRIXIE France, référence 28904"
   },
   {
     "title": "FURminator — outil de toilettage pour chat",
