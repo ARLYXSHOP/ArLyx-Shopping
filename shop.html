@@ -935,7 +935,7 @@ function searchProductScore(product,rawQuery){
 const AMAZON_MARKETPLACES={US:'amazon.com',GB:'amazon.co.uk',AE:'amazon.ae',FR:'amazon.fr',DE:'amazon.de',ES:'amazon.es',CA:'amazon.ca',JP:'amazon.co.jp',IN:'amazon.in'};
 function productMarketplace(product){
  try{
-  const host=new URL(product.amazonUrl).hostname.toLowerCase().replace(/^www\\./,'');
+  const host=new URL(product.amazonUrl).hostname.toLowerCase().replace(/^www[.]/,'');
   return Object.keys(AMAZON_MARKETPLACES).find(code=>host===AMAZON_MARKETPLACES[code]||host.endsWith('.'+AMAZON_MARKETPLACES[code]))||null;
  }catch{return null}
 }
