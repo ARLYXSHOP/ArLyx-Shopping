@@ -29,6 +29,7 @@ jobs:
           {
             "host": "arlyxshop.github.io",
             "key": "59280434d2bde92d33f7a9274cbb24c6",
+            "keyLocation": "https://arlyxshop.github.io/ArLyx-Shopping/59280434d2bde92d33f7a9274cbb24c6.txt",
             "urlList": [
               "https://arlyxshop.github.io/ArLyx-Shopping/",
               "https://arlyxshop.github.io/ArLyx-Shopping/shop.html",
