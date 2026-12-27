@@ -1,8 +1,9 @@
 {
-  "checkedAt": "2026-12-27T18:20:44.361Z",
+  "checkedAt": "2026-12-27T18:21:09.999Z",
   "total": 254,
   "counts": {
-    "ok": 253,
+    "ok": 251,
+    "blocked": 2,
     "http-error": 1
   },
   "unavailable": [
@@ -16,7 +17,26 @@
       "image": "https://www.teknikproffset.fi/img/bilder/artiklar/zoom/D10311_1.jpg?m=1738647215"
     }
   ],
-  "blocked": [],
+  "blocked": [
+    {
+      "index": 14,
+      "title": "Soundcore Q20i",
+      "status": "blocked",
+      "httpStatus": 403,
+      "contentType": "text/html",
+      "finalUrl": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/20251230-142814_3840x.png?v=1767076187",
+      "image": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/20251230-142814_3840x.png?v=1767076187"
+    },
+    {
+      "index": 143,
+      "title": "Anker Soundcore Space One — casque Bluetooth",
+      "status": "blocked",
+      "httpStatus": 403,
+      "contentType": "text/html",
+      "finalUrl": "https://cdn.shopify.com/s/files/1/0609/8154/3047/files/20230907-202756.jpg?v=1721704879",
+      "image": "https://cdn.shopify.com/s/files/1/0609/8154/3047/files/20230907-202756.jpg?v=1721704879"
+    }
+  ],
   "results": [
     {
       "index": 1,
@@ -138,9 +158,9 @@
     {
       "index": 14,
       "title": "Soundcore Q20i",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
+      "status": "blocked",
+      "httpStatus": 403,
+      "contentType": "text/html",
       "finalUrl": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/20251230-142814_3840x.png?v=1767076187",
       "image": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/20251230-142814_3840x.png?v=1767076187"
     },
@@ -266,7 +286,7 @@
       "title": "Stanley Quencher H2.0 — gobelet isotherme 1,18 L",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/webp",
+      "contentType": "image/jpeg",
       "finalUrl": "https://static.ftshp.digital/img/p/1/2/1/4/5/0/9/1214509-full_product.jpg",
       "image": "https://static.ftshp.digital/img/p/1/2/1/4/5/0/9/1214509-full_product.jpg"
     },
@@ -383,7 +403,7 @@
       "title": "L’Oréal Paris Elseve Total Repair 5 — shampooing",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/jpeg",
+      "contentType": "image/webp",
       "finalUrl": "https://gomagcdn.ro/domains/greenonline.ro/files/product/large/Sampon-L%27Oreal-Paris-Elseve-Total-Repair-400ml-261-9257.jpg",
       "image": "https://gomagcdn.ro/domains/greenonline.ro/files/product/large/Sampon-L%27Oreal-Paris-Elseve-Total-Repair-400ml-261-9257.jpg"
     },
@@ -554,7 +574,7 @@
       "title": "Oral-B iO Series 5 — brosse à dents électrique",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/avif",
+      "contentType": "image/jpeg",
       "finalUrl": "https://i5.walmartimages.com/seo/Oral-B-iO-Series-5-Electric-Toothbrush-with-1-Brush-Head-Rechargeable-White-for-Adults-and-Children-3_df88d029-2ff1-4385-bd4b-feae400c02a1.f535ccce3f76aa3692ca95818d0f5ea1.jpeg",
       "image": "https://i5.walmartimages.com/seo/Oral-B-iO-Series-5-Electric-Toothbrush-with-1-Brush-Head-Rechargeable-White-for-Adults-and-Children-3_df88d029-2ff1-4385-bd4b-feae400c02a1.f535ccce3f76aa3692ca95818d0f5ea1.jpeg"
     },
@@ -905,7 +925,7 @@
       "title": "UGREEN Nexode — chargeur USB-C 65 W",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/avif",
+      "contentType": "image/jpeg",
       "finalUrl": "https://m.magazineluiza.com.br/a-static/420x420/carregador-ugreen-nexode-65w-gan-usb-c-power-delivery-pd-3-0-quick-charge-4-0-fast-charging/deandreonline/4d5011daf6da11ee8d9d4201ac185034/d63adac4c5a916c22c016c0f540db4fc.jpeg",
       "image": "https://m.magazineluiza.com.br/a-static/420x420/carregador-ugreen-nexode-65w-gan-usb-c-power-delivery-pd-3-0-quick-charge-4-0-fast-charging/deandreonline/4d5011daf6da11ee8d9d4201ac185034/d63adac4c5a916c22c016c0f540db4fc.jpeg"
     },
@@ -1299,9 +1319,9 @@
     {
       "index": 143,
       "title": "Anker Soundcore Space One — casque Bluetooth",
-      "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/avif",
+      "status": "blocked",
+      "httpStatus": 403,
+      "contentType": "text/html",
       "finalUrl": "https://cdn.shopify.com/s/files/1/0609/8154/3047/files/20230907-202756.jpg?v=1721704879",
       "image": "https://cdn.shopify.com/s/files/1/0609/8154/3047/files/20230907-202756.jpg?v=1721704879"
     },
