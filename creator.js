@@ -16,12 +16,105 @@
    $("productSection").classList.toggle("hidden",profile.seller_status!=="approved");
  }
  async function loadProducts(){
-   const {data,error}=await db.from("marketplace_products").select("id,title,category,price_usd,moderation_status,created_at,moderation_note").eq("creator_id",user.id).order("created_at",{ascending:false}).limit(100);
+   const {data,error}=await db.from("marketplace_products").select("id,title,category,subtitle,price_usd,description,features,demo_url,icon_path,preview_paths,zip_path,assets_inventory,license_type,third_party_resources,moderation_status,moderation_note,creator_visible,withdrawn_at,archive_check_status,created_at").eq("creator_id",user.id).order("created_at",{ascending:false}).limit(100);
    if(error)throw error;const root=$("myProducts");root.replaceChildren();
    if(!data?.length){root.textContent="Aucun produit soumis pour le moment.";return}
-   data.forEach(p=>{const card=document.createElement("div");card.style.cssText="border-top:1px solid #e5ebf3;padding:12px 0";
-     const title=document.createElement("strong");title.textContent=p.title;const meta=document.createElement("div");meta.className="muted";meta.textContent=p.category+" · "+Number(p.price_usd).toFixed(2)+" USD · "+p.moderation_status;
-     card.append(title,meta);if(p.moderation_note){const note=document.createElement("div");note.className="muted";note.textContent="Note : "+p.moderation_note;card.append(note)}root.append(card)});
+   data.forEach(p=>{
+     const card=document.createElement("div");card.style.cssText="border-top:1px solid #e5ebf3;padding:14px 0";
+     const title=document.createElement("strong");title.textContent=p.title;
+     const meta=document.createElement("div");meta.className="muted";
+     meta.textContent=p.category+" · "+Number(p.price_usd).toFixed(2)+" USD · "+p.moderation_status+" · "+(p.creator_visible?"Visible":"Masqué")+(p.withdrawn_at?" · Retiré définitivement":"");
+     card.append(title,meta);
+     const archive=document.createElement("div");archive.className="muted";archive.textContent="Contrôle ZIP : "+(p.archive_check_status||"en attente");card.append(archive);
+     if(p.moderation_note){const note=document.createElement("div");note.className="muted";note.textContent="Note : "+p.moderation_note;card.append(note)}
+     const actions=document.createElement("div");actions.className="row";actions.style.marginTop="10px";
+     if(!p.withdrawn_at){
+       const edit=document.createElement("button");edit.type="button";edit.className="soft";edit.textContent="Modifier";edit.onclick=()=>showProductEditor(p,card);actions.append(edit);
+       const visibility=document.createElement("button");visibility.type="button";visibility.className="soft";visibility.textContent=p.creator_visible?"Masquer":"Rendre visible";
+       visibility.disabled=p.moderation_status!=="approved"&&!p.creator_visible;
+       visibility.onclick=async()=>{visibility.disabled=true;try{const {error}=await db.from("marketplace_products").update({creator_visible:!p.creator_visible}).eq("id",p.id).eq("creator_id",user.id);if(error)throw error;await loadProducts()}catch(e){say("productStatus",fail(e),"error");visibility.disabled=false}};
+       actions.append(visibility);
+       const withdraw=document.createElement("button");withdraw.type="button";withdraw.className="danger";withdraw.textContent="Retirer définitivement";
+       withdraw.onclick=async()=>{if(!confirm("Retirer définitivement ce produit ? Il ne pourra pas être republié par ton compte. Les droits de téléchargement des acheteurs existants seront conservés."))return;withdraw.disabled=true;try{const {error}=await db.from("marketplace_products").update({withdrawn_at:new Date().toISOString(),creator_visible:false}).eq("id",p.id).eq("creator_id",user.id);if(error)throw error;await loadProducts();say("productStatus","Produit retiré définitivement. Les fichiers historiques sont conservés pour les acheteurs existants.","ok")}catch(e){say("productStatus",fail(e),"error");withdraw.disabled=false}};
+       actions.append(withdraw);
+     }
+     card.append(actions);root.append(card);
+   });
+ }
+
+ function addEditorField(form,labelText,key,value,type="text"){
+   const wrap=document.createElement("div");wrap.className="field";
+   const label=document.createElement("label");label.textContent=labelText;
+   let input;
+   if(type==="textarea"){input=document.createElement("textarea");input.value=value||""}
+   else {input=document.createElement("input");input.type=type;input.value=value??""}
+   input.name=key;input.required=["title","category","description","assets_inventory","third_party_resources","price_usd","license_type"].includes(key);
+   if(key==="price_usd"){input.min="0";input.max="1000000";input.step="0.01"}
+   if(key==="title")input.maxLength=120;if(key==="category")input.maxLength=80;
+   if(key==="subtitle")input.maxLength=180;if(key==="description")input.maxLength=10000;
+   label.append(input);wrap.append(label);form.append(wrap);return input;
+ }
+ function addEditorFile(form,labelText,key,multiple=false,accept=""){
+   const wrap=document.createElement("div");wrap.className="field";
+   const label=document.createElement("label");label.textContent=labelText;
+   const input=document.createElement("input");input.type="file";input.name=key;input.multiple=multiple;input.accept=accept;
+   label.append(input);wrap.append(label);form.append(wrap);return input;
+ }
+ function showProductEditor(p,card){
+   const existing=card.querySelector(".product-editor");if(existing){existing.remove();return}
+   const form=document.createElement("form");form.className="product-editor";form.style.cssText="margin-top:14px;padding:14px;background:#f4f7fc;border-radius:12px";
+   const heading=document.createElement("h3");heading.textContent="Modifier le produit";form.append(heading);
+   addEditorField(form,"Titre","title",p.title);
+   addEditorField(form,"Catégorie","category",p.category);
+   addEditorField(form,"Sous-titre","subtitle",p.subtitle);
+   addEditorField(form,"Prix USD","price_usd",p.price_usd,"number");
+   addEditorField(form,"Description","description",p.description,"textarea");
+   addEditorField(form,"Fonctionnalités","features",p.features,"textarea");
+   addEditorField(form,"Lien de démonstration","demo_url",p.demo_url,"url");
+   addEditorField(form,"Contenu du ZIP","assets_inventory",p.assets_inventory,"textarea");
+   addEditorField(form,"Ressources tierces / crédits","third_party_resources",p.third_party_resources,"textarea");
+   const licenseWrap=document.createElement("div");licenseWrap.className="field";const licenseLabel=document.createElement("label");licenseLabel.textContent="Licence";
+   const license=document.createElement("select");license.name="license_type";license.required=true;
+   [["personal","Usage personnel"],["commercial","Usage commercial"],["extended","Licence étendue"]].forEach(([v,t])=>{const o=document.createElement("option");o.value=v;o.textContent=t;license.append(o)});
+   license.value=p.license_type||"personal";licenseLabel.append(license);licenseWrap.append(licenseLabel);form.append(licenseWrap);
+   const zip=addEditorFile(form,"Remplacer l'archive ZIP (facultatif, 100 Mo max.)","zip",false,".zip,application/zip");
+   const icon=addEditorFile(form,"Remplacer l'icône (facultatif)","icon",false,"image/png,image/jpeg,image/webp");
+   const previews=addEditorFile(form,"Remplacer les images de présentation (facultatif, 1 à 3)","previews",true,"image/png,image/jpeg,image/webp");
+   const help=document.createElement("p");help.className="muted";help.textContent="Toute modification repasse en modération et déclenche un nouveau contrôle ZIP. Les anciennes archives sont conservées pour protéger les téléchargements déjà achetés.";form.append(help);
+   const actions=document.createElement("div");actions.className="row";
+   const save=document.createElement("button");save.type="submit";save.className="primary";save.textContent="Enregistrer et contrôler";
+   const cancel=document.createElement("button");cancel.type="button";cancel.className="soft";cancel.textContent="Annuler";cancel.onclick=()=>form.remove();
+   actions.append(save,cancel);form.append(actions);
+   form.addEventListener("submit",async e=>{
+     e.preventDefault();if(p.withdrawn_at){say("productStatus","Ce produit a été retiré définitivement.","error");return}
+     const z=zip.files[0],ic=icon.files[0],pr=[...previews.files];
+     if(z&&(ext(z)!=="zip"||z.size>100*1024*1024)){say("productStatus","Archive ZIP invalide ou supérieure à 100 Mo.","error");return}
+     if(ic&&(!allowedImage(ic)||ic.size>5*1024*1024)){say("productStatus","Icône invalide ou supérieure à 5 Mo.","error");return}
+     if(pr.length>0&&(pr.length>3||pr.some(x=>!allowedImage(x)||x.size>5*1024*1024))){say("productStatus","Choisis de 1 à 3 images valides de 5 Mo maximum chacune.","error");return}
+     save.disabled=true;say("productStatus","Enregistrement des modifications…");
+     const uploaded=[];
+     try{
+       const upload=async(bucket,file)=>{const objectPath=path(file);const {error}=await db.storage.from(bucket).upload(objectPath,file,{contentType:file.type||"application/octet-stream",upsert:false});if(error)throw error;uploaded.push({bucket,path:objectPath});return objectPath};
+       const patch={
+         title:form.elements.title.value.trim(),category:form.elements.category.value.trim(),subtitle:form.elements.subtitle.value.trim(),
+         price_usd:Number(form.elements.price_usd.value),description:form.elements.description.value.trim(),features:form.elements.features.value.trim(),
+         demo_url:form.elements.demo_url.value.trim(),assets_inventory:form.elements.assets_inventory.value.trim(),
+         third_party_resources:form.elements.third_party_resources.value.trim(),license_type:license.value
+       };
+       if(!patch.title||!patch.category||!patch.description||!patch.assets_inventory||!patch.third_party_resources||!Number.isFinite(patch.price_usd)||patch.price_usd<0)throw new Error("Vérifie les champs obligatoires.");
+       if(z)patch.zip_path=await upload("marketplace-private",z);
+       if(ic)patch.icon_path=await upload("marketplace-assets",ic);
+       if(pr.length){const paths=[];for(const file of pr)paths.push(await upload("marketplace-assets",file));patch.preview_paths=paths}
+       const {error}=await db.from("marketplace_products").update(patch).eq("id",p.id).eq("creator_id",user.id).select("id").single();if(error)throw error;
+       form.remove();await loadProducts();
+       const {data:screening,error:screenError}=await db.functions.invoke("screen-product-archive",{body:{product_id:p.id}});
+       if(screenError)throw new Error("Modifications enregistrées, mais contrôle ZIP impossible. Le produit reste en attente de modération. "+fail(screenError));
+       if(screening?.archive_check_status==="passed")say("productStatus","Modifications enregistrées. Contrôle structurel réussi ; antivirus non effectué. Le produit attend une nouvelle modération.","ok");
+       else say("productStatus","Modifications enregistrées, mais l'archive a échoué au contrôle ZIP. Produit bloqué en attente de vérification.","error");
+       await loadProducts();
+     }catch(err){if(!form.isConnected){/* DB may already be updated; retain uploaded files. */}else await Promise.all(uploaded.map(f=>db.storage.from(f.bucket).remove([f.path])));say("productStatus",fail(err),"error");save.disabled=false}
+   });
+   card.append(form);
  }
 
  async function loadFinances(){
