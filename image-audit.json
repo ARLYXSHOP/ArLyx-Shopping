@@ -1,31 +1,29 @@
 {
-  "checkedAt": "2026-12-27T18:18:59.916Z",
+  "checkedAt": "2026-12-27T18:19:50.189Z",
   "total": 254,
   "counts": {
     "ok": 252,
-    "http-error": 1,
-    "blocked": 1
+    "blocked": 2
   },
-  "unavailable": [
+  "unavailable": [],
+  "blocked": [
     {
       "index": 112,
       "title": "Ninja Foodi MAX — multicuiseur",
-      "status": "http-error",
-      "httpStatus": 404,
-      "contentType": "text/html",
-      "finalUrl": "https://teknikproffset.fi/img/bilder/artiklar/zoom/D10311_1.jpg?m=1738647215",
-      "image": "https://www.teknikproffset.fi/img/bilder/artiklar/zoom/D10311_1.jpg?m=1738647215"
-    }
-  ],
-  "blocked": [
-    {
-      "index": 126,
-      "title": "Maped Creativ — coffret loisirs créatifs enfant",
       "status": "blocked",
       "httpStatus": 403,
       "contentType": "text/html",
-      "finalUrl": "https://i.actva.cz/i/1/1/41d/5241d/710x544/lO9w05_710x543_6f431d443e74f04a.jpg",
-      "image": "https://i.actva.cz/i/1/1/41d/5241d/710x544/lO9w05_710x543_6f431d443e74f04a.jpg"
+      "finalUrl": "https://cdn.shopify.com/s/files/1/0511/5900/7386/files/op500-n-the-box-1.jpg?v=1612761256",
+      "image": "https://cdn.shopify.com/s/files/1/0511/5900/7386/files/op500-n-the-box-1.jpg?v=1612761256"
+    },
+    {
+      "index": 143,
+      "title": "Anker Soundcore Space One — casque Bluetooth",
+      "status": "blocked",
+      "httpStatus": 403,
+      "contentType": "text/html",
+      "finalUrl": "https://cdn.shopify.com/s/files/1/0743/7769/1325/files/63fa1776-8ad3-4ad3-a54f-f4c3484cfbe7_A3035Z11_Rich_image_TD01_US_V1.png?v=1778665765&width=1600",
+      "image": "https://cdn.shopify.com/s/files/1/0743/7769/1325/files/63fa1776-8ad3-4ad3-a54f-f4c3484cfbe7_A3035Z11_Rich_image_TD01_US_V1.png?v=1778665765&width=1600"
     }
   ],
   "results": [
@@ -151,7 +149,7 @@
       "title": "Soundcore Q20i",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/avif",
+      "contentType": "image/webp",
       "finalUrl": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/20251230-142814_3840x.png?v=1767076187",
       "image": "https://cdn.shopify.com/s/files/1/0516/3761/6830/files/20251230-142814_3840x.png?v=1767076187"
     },
@@ -186,7 +184,7 @@
       "index": 18,
       "title": "Samsung T7 SSD externe 1 To",
       "status": "ok",
-      "httpStatus": 200,
+      "httpStatus": 206,
       "contentType": "image/jpeg",
       "finalUrl": "https://productimages.hepsiburada.net/s/51/1500/11073771733042.jpg",
       "image": "https://productimages.hepsiburada.net/s/51/1500/11073771733042.jpg"
@@ -277,7 +275,7 @@
       "title": "Stanley Quencher H2.0 — gobelet isotherme 1,18 L",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/webp",
+      "contentType": "image/jpeg",
       "finalUrl": "https://static.ftshp.digital/img/p/1/2/1/4/5/0/9/1214509-full_product.jpg",
       "image": "https://static.ftshp.digital/img/p/1/2/1/4/5/0/9/1214509-full_product.jpg"
     },
@@ -870,8 +868,8 @@
       "index": 94,
       "title": "Legrand — Multiprise parafoudre 5 prises avec USB",
       "status": "ok",
-      "httpStatus": 206,
-      "contentType": "image/webp",
+      "httpStatus": 200,
+      "contentType": "image/jpeg",
       "finalUrl": "https://media.adeo.com/media/1592414/media.jpg?fit=bounds&format=jpg&height=3000&quality=80&width=3000",
       "image": "https://media.adeo.com/media/1592414/media.jpg?fit=bounds&format=jpg&height=3000&quality=80&width=3000"
     },
@@ -1031,17 +1029,17 @@
     {
       "index": 112,
       "title": "Ninja Foodi MAX — multicuiseur",
-      "status": "http-error",
-      "httpStatus": 404,
+      "status": "blocked",
+      "httpStatus": 403,
       "contentType": "text/html",
-      "finalUrl": "https://teknikproffset.fi/img/bilder/artiklar/zoom/D10311_1.jpg?m=1738647215",
-      "image": "https://www.teknikproffset.fi/img/bilder/artiklar/zoom/D10311_1.jpg?m=1738647215"
+      "finalUrl": "https://cdn.shopify.com/s/files/1/0511/5900/7386/files/op500-n-the-box-1.jpg?v=1612761256",
+      "image": "https://cdn.shopify.com/s/files/1/0511/5900/7386/files/op500-n-the-box-1.jpg?v=1612761256"
     },
     {
       "index": 113,
       "title": "Rowenta X-Force Flex 9.60 — aspirateur balai",
       "status": "ok",
-      "httpStatus": 200,
+      "httpStatus": 206,
       "contentType": "image/webp",
       "finalUrl": "https://images4.joy-sourcing.com/product/jfsintlpro-000-product/t1/4294967296/7012352/620737110580/234162/69f894f7E752fde40/42b10752b5083d5e.png.webp",
       "image": "https://images4.joy-sourcing.com/product/jfsintlpro-000-product/t1/4294967296/7012352/620737110580/234162/69f894f7E752fde40/42b10752b5083d5e.png.webp"
@@ -1157,11 +1155,11 @@
     {
       "index": 126,
       "title": "Maped Creativ — coffret loisirs créatifs enfant",
-      "status": "blocked",
-      "httpStatus": 403,
-      "contentType": "text/html",
-      "finalUrl": "https://i.actva.cz/i/1/1/41d/5241d/710x544/lO9w05_710x543_6f431d443e74f04a.jpg",
-      "image": "https://i.actva.cz/i/1/1/41d/5241d/710x544/lO9w05_710x543_6f431d443e74f04a.jpg"
+      "status": "ok",
+      "httpStatus": 206,
+      "contentType": "image/jpeg",
+      "finalUrl": "https://www.artmania.fr/239146-large_default/coffret-crayons-couleurs-feutres-coloriage-maped-50-pieces-enfant.jpg",
+      "image": "https://www.artmania.fr/239146-large_default/coffret-crayons-couleurs-feutres-coloriage-maped-50-pieces-enfant.jpg"
     },
     {
       "index": 127,
@@ -1310,9 +1308,9 @@
     {
       "index": 143,
       "title": "Anker Soundcore Space One — casque Bluetooth",
-      "status": "ok",
-      "httpStatus": 200,
-      "contentType": "image/avif",
+      "status": "blocked",
+      "httpStatus": 403,
+      "contentType": "text/html",
       "finalUrl": "https://cdn.shopify.com/s/files/1/0743/7769/1325/files/63fa1776-8ad3-4ad3-a54f-f4c3484cfbe7_A3035Z11_Rich_image_TD01_US_V1.png?v=1778665765&width=1600",
       "image": "https://cdn.shopify.com/s/files/1/0743/7769/1325/files/63fa1776-8ad3-4ad3-a54f-f4c3484cfbe7_A3035Z11_Rich_image_TD01_US_V1.png?v=1778665765&width=1600"
     },
@@ -1473,7 +1471,7 @@
       "index": 161,
       "title": "LEGO Creator 3-en-1 — La console de jeu rétro (31380)",
       "status": "ok",
-      "httpStatus": 200,
+      "httpStatus": 206,
       "contentType": "image/webp",
       "finalUrl": "https://images4.joy-sourcing.com/product/jfsintlpro-000-product/t1/4294967296/6881280/61098360176445/284350/69a59dc7E04f7bc3f/42b10752b5083d5e.jpg%21q70.webp",
       "image": "https://images4.joy-sourcing.com/product/jfsintlpro-000-product/t1/4294967296/6881280/61098360176445/284350/69a59dc7E04f7bc3f/42b10752b5083d5e.jpg%21q70.webp"
@@ -1690,7 +1688,7 @@
       "title": "LEGO Creator 3-en-1 — L’adorable hamster et la fleur (31376)",
       "status": "ok",
       "httpStatus": 206,
-      "contentType": "image/png",
+      "contentType": "image/webp",
       "finalUrl": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw8b9609ec/images/col/865/8654067-esquerdo.png?sh=2000&sw=2000",
       "image": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw8b9609ec/images/col/865/8654067-esquerdo.png?sh=2000&sw=2000"
     },
