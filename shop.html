@@ -364,7 +364,7 @@ header nav,header .header-actions{display:none!important}
 .detail-price-meta{font-size:11px;line-height:1.55;color:#7a8aa0;margin:0 0 14px;overflow-wrap:anywhere}
 .detail-actions #detailBuy{min-width:155px;text-align:center}
 .detail-actions #detailBuy[aria-disabled="true"]{cursor:not-allowed;filter:grayscale(1)}
-.compare-product-heading{display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-width:125px}.compare-product-heading img{width:100px;height:76px;object-fit:contain;background:#f6f8fc;border-radius:8px}.compare-product-heading strong{line-height:1.4}.compare-product-heading small{font-size:13px;font-weight:800;color:#1769e0}.compare-remove{display:block;margin-top:9px;border:0;background:transparent;color:#b04444;font-size:11px;font-weight:700;cursor:pointer;padding:4px 0}.compare-table td{min-width:145px}.compare-table th{position:sticky;left:0;background:#fff;z-index:1}</style>
+.compare-product-heading{display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-width:125px}.compare-product-heading img{width:100px;height:76px;object-fit:contain;background:#f6f8fc;border-radius:8px}.compare-product-heading strong{line-height:1.4}.compare-product-heading small{font-size:13px;font-weight:800;color:#1769e0}.compare-remove{display:block;margin-top:9px;border:0;background:transparent;color:#b04444;font-size:11px;font-weight:700;cursor:pointer;padding:4px 0}.compare-table td{min-width:145px}.compare-table th{position:sticky;left:0;background:#fff;z-index:1}.compare-table td.compare-different{background:#fff8e8}.compare-table td.compare-same{background:#f5f9ff}.compare-table td.compare-best-price{background:#e5f8ed!important;color:#116b3b;font-weight:850;box-shadow:inset 0 0 0 1px #9bd9b5}.compare-table td.compare-missing{color:#8793a5;font-style:italic}.compare-legend{margin:10px 2px 0;color:#718096;font-size:11px;line-height:1.5}</style>
 </head>
 <body>
 <header><a class="logo" href="./index.html">ARLYX<span>SHOPPING</span></a><nav><a href="./index.html">Home</a><a href="#discover">Products</a><a href="#about">About</a></nav><div class="header-actions"><select class="locale-select" id="languageSelect" aria-label="Choose language"><option value="en">🌐 English</option><option value="fr">🇫🇷 Français</option><option value="es">🇪🇸 Español</option><option value="de">🇩🇪 Deutsch</option><option value="ar">🇸🇦 العربية</option></select><button class="button" id="openDrawer" aria-controls="categoryDrawer" aria-expanded="false">☷ Categories</button></div></header>
@@ -572,18 +572,41 @@ function renderCompareTable(){
   const td=document.createElement('td'),box=document.createElement('div');box.className='compare-product-heading';
   if(p.image){const img=document.createElement('img');img.src=p.image;img.alt=p.title||'Product';img.loading='lazy';img.onerror=()=>img.remove();box.appendChild(img)}
   const name=document.createElement('strong');name.textContent=p.title||'Product';box.appendChild(name);
-  const price=document.createElement('small');price.textContent=formatProductPrice(p);box.appendChild(price);
   const remove=document.createElement('button');remove.type='button';remove.className='compare-remove';remove.textContent='Remove from comparison';remove.addEventListener('click',()=>{compareSelection.delete(productKey(p));updateCatalogue();updateCompareTray();renderCompareTable()});
   td.append(box,remove);header.appendChild(td)
  });body.appendChild(header);
- const rows=[['Category',p=>p.subcategoryLabel||categoryName(p.category)],['Model',p=>p.model||'Not specified'],['Price freshness',p=>productPriceFreshness(p)]];
- const labels=new Set(rows.map(r=>r[0].toLowerCase()));
  const specsFor=p=>Array.isArray(p.specifications)?p.specifications.map(s=>Array.isArray(s)?s:[s.label,s.value]):(p.specifications&&typeof p.specifications==='object'?Object.entries(p.specifications):[]);
+ const rows=[
+  {label:'Price',get:p=>Number.isFinite(Number(p.price))&&Number(p.price)>0?formatProductPrice(p):'Not available',raw:p=>Number(p.price),kind:'price'},
+  {label:'Category',get:p=>p.subcategoryLabel||categoryName(p.category)},
+  {label:'Model',get:p=>p.model||'Not specified'},
+  {label:'Price freshness',get:p=>productPriceFreshness(p)}
+ ];
+ const seen=new Set(rows.map(r=>r.label.toLowerCase()));
  const technicalLabels=[];
- ps.forEach(p=>specsFor(p).forEach(pair=>{if(pair&&pair.length>1&&pair[0]!==undefined&&String(pair[0]).trim()&&!labels.has(String(pair[0]).trim().toLowerCase())){const label=String(pair[0]).trim();if(!technicalLabels.some(x=>x.toLowerCase()===label.toLowerCase()))technicalLabels.push(label)}}));
- technicalLabels.forEach(label=>rows.push([label,p=>{const found=specsFor(p).find(pair=>pair&&String(pair[0]).trim().toLowerCase()===label.toLowerCase());return found&&found[1]!==undefined&&String(found[1]).trim()?String(found[1]):'Not specified'}]));
- rows.forEach(([label,get])=>{const tr=document.createElement('tr'),th=document.createElement('th');th.textContent=label;tr.appendChild(th);ps.forEach(p=>{const td=document.createElement('td');td.textContent=get(p)||'Not specified';tr.appendChild(td)});body.appendChild(tr)});
- table.appendChild(body);const scroller=document.createElement('div');scroller.className='compare-table-scroll';scroller.appendChild(table);wrap.appendChild(scroller)
+ ps.forEach(p=>specsFor(p).forEach(pair=>{if(pair&&pair.length>1&&pair[0]!==undefined&&String(pair[0]).trim()&&!seen.has(String(pair[0]).trim().toLowerCase())){const label=String(pair[0]).trim();if(!technicalLabels.some(x=>x.toLowerCase()===label.toLowerCase()))technicalLabels.push(label)}}));
+ technicalLabels.forEach(label=>rows.push({label,get:p=>{const found=specsFor(p).find(pair=>pair&&String(pair[0]).trim().toLowerCase()===label.toLowerCase());return found&&found[1]!==undefined&&String(found[1]).trim()?String(found[1]):'Not specified'}}));
+ rows.forEach(row=>{
+  const tr=document.createElement('tr'),th=document.createElement('th');th.textContent=row.label;tr.appendChild(th);
+  const values=ps.map(p=>String(row.get(p)||'Not specified').trim());
+  const normalized=values.map(v=>v.toLowerCase());
+  const different=new Set(normalized).size>1;
+  let cheapest=-1;
+  if(row.kind==='price'&&ps.every(p=>Number.isFinite(Number(p.price))&&Number(p.price)>0&&(p.priceCurrency||p.currency||'EUR')===(ps[0].priceCurrency||ps[0].currency||'EUR'))){
+   const min=Math.min(...ps.map(p=>Number(p.price)));cheapest=ps.findIndex(p=>Number(p.price)===min);
+  }
+  ps.forEach((p,index)=>{
+   const td=document.createElement('td');td.textContent=values[index];
+   if(different)td.classList.add('compare-different');
+   else td.classList.add('compare-same');
+   if(values[index]==='Not specified'||values[index]==='Not available')td.classList.add('compare-missing');
+   if(index===cheapest){td.classList.add('compare-best-price');td.setAttribute('aria-label',values[index]+' — lowest listed price')}
+   tr.appendChild(td)
+  });body.appendChild(tr)
+ });
+ table.appendChild(body);
+ const legend=document.createElement('p');legend.className='compare-legend';legend.textContent='Highlighted rows show differences. The lowest listed price is marked when currencies match; verify the final offer with the retailer.';
+ const scroller=document.createElement('div');scroller.className='compare-table-scroll';scroller.appendChild(table);wrap.append(scroller,legend)
 }
 function openShoppingHub(tab){const overlay=document.getElementById('shoppingOverlay');overlay.hidden=false;overlay.style.display='grid';document.body.classList.add('shopping-modal-open');setShoppingHubTab(tab);document.getElementById('closeShoppingHub').focus()}function closeShoppingHub(){const overlay=document.getElementById('shoppingOverlay');overlay.hidden=true;overlay.style.display='none';document.body.classList.remove('shopping-modal-open')}
 function setShoppingHubTab(tab){const compare=tab==='compare';document.getElementById('compareHubView').hidden=!compare;document.getElementById('cartHubView').hidden=compare;document.getElementById('compareTab').classList.toggle('active',compare);document.getElementById('cartTab').classList.toggle('active',!compare);document.getElementById('compareTab').setAttribute('aria-pressed',String(compare));document.getElementById('cartTab').setAttribute('aria-pressed',String(!compare));if(compare)renderCompareTable();else renderShoppingList()}
