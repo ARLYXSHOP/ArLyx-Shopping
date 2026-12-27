@@ -82,3 +82,61 @@ grant insert on public.product_review_reports to anon, authenticated;
 -- Moderation is performed by an authorized administrator in Supabase Table Editor:
 -- product_reviews.status = approved or rejected.
 -- Reports are private to administrators (no public SELECT policy).
+
+
+-- Private administrator allowlist. No public registration or self-promotion.
+create table if not exists public.review_admins (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  created_at timestamptz not null default now()
+);
+alter table public.review_admins enable row level security;
+revoke all on public.review_admins from anon, authenticated;
+grant select on public.review_admins to authenticated;
+drop policy if exists "Review admins can read their own grant" on public.review_admins;
+create policy "Review admins can read their own grant"
+  on public.review_admins for select
+  to authenticated
+  using (user_id = (select auth.uid()));
+
+-- Approved reviews remain public; authenticated administrators can also see all moderation states.
+drop policy if exists "Visitors can read approved product reviews" on public.product_reviews;
+create policy "Visitors and review admins can read reviews"
+  on public.product_reviews for select
+  to anon, authenticated
+  using (
+    status = 'approved'
+    or exists (
+      select 1 from public.review_admins a
+      where a.user_id = (select auth.uid())
+    )
+  );
+
+drop policy if exists "Review admins can moderate reviews" on public.product_reviews;
+create policy "Review admins can moderate reviews"
+  on public.product_reviews for update
+  to authenticated
+  using (exists (select 1 from public.review_admins a where a.user_id = (select auth.uid())))
+  with check (exists (select 1 from public.review_admins a where a.user_id = (select auth.uid())));
+
+drop policy if exists "Review admins can delete reviews" on public.product_reviews;
+create policy "Review admins can delete reviews"
+  on public.product_reviews for delete
+  to authenticated
+  using (exists (select 1 from public.review_admins a where a.user_id = (select auth.uid())));
+
+grant update (status) on public.product_reviews to authenticated;
+grant delete on public.product_reviews to authenticated;
+
+drop policy if exists "Review admins can read reports" on public.product_review_reports;
+create policy "Review admins can read reports"
+  on public.product_review_reports for select
+  to authenticated
+  using (exists (select 1 from public.review_admins a where a.user_id = (select auth.uid())));
+
+drop policy if exists "Review admins can delete reports" on public.product_review_reports;
+create policy "Review admins can delete reports"
+  on public.product_review_reports for delete
+  to authenticated
+  using (exists (select 1 from public.review_admins a where a.user_id = (select auth.uid())));
+
+grant select, delete on public.product_review_reports to authenticated;
