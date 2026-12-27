@@ -21,8 +21,17 @@
      head.append(left,badge(p.moderation_status));card.append(head);
      if(p.description)card.append(el("p","desc",p.description));
      if(p.moderation_note)card.append(el("div","meta","Note précédente : "+p.moderation_note));
+     if(p.archive_check_report){
+       const report=p.archive_check_report;
+       const summary=report.reason||((report.entries!==undefined?"Entrées : "+report.entries+" · Taille décompressée : "+Math.round((report.uncompressed_bytes||0)/1024)+" Ko":"Rapport disponible"));
+       card.append(el("div","meta","Contrôle ZIP : "+(p.archive_check_status||"non vérifié")+" · "+summary));
+       if(Array.isArray(report.executable_candidates)&&report.executable_candidates.length)card.append(el("div","meta","Fichiers exécutables suspects : "+report.executable_candidates.join(", ")));
+     }
      const actions=el("div","actions");
-     if(p.moderation_status!=="approved"){const b=el("button","approve","✓ Approuver");b.onclick=()=>moderate(p,"approved",b);actions.append(b)}
+     if(p.moderation_status!=="approved"){
+       if(p.archive_check_status==="passed"&&p.archive_sha256&&p.archive_checked_at){const b=el("button","approve","✓ Approuver");b.onclick=()=>moderate(p,"approved",b);actions.append(b)}
+       else actions.append(el("span","meta","Approbation bloquée : contrôle ZIP non réussi."));
+     }
      if(p.moderation_status!=="rejected"){const b=el("button","reject","Refuser");b.onclick=()=>moderate(p,"rejected",b);actions.append(b)}
      if(p.moderation_status!=="changes_requested"){const b=el("button","soft","Demander des modifications");b.onclick=()=>moderate(p,"changes_requested",b);actions.append(b)}
      card.append(actions);$("content").append(card);
@@ -89,7 +98,7 @@
    });
  }
  async function loadProducts(){
-   const {data,error}=await db.from("marketplace_products").select("id,creator_id,title,category,price_usd,description,moderation_status,moderation_note,moderation_reviewed_at,moderation_reviewed_by,archive_check_status,created_at").order("created_at",{ascending:false}).limit(500);
+   const {data,error}=await db.from("marketplace_products").select("id,creator_id,title,category,price_usd,description,moderation_status,moderation_note,moderation_reviewed_at,moderation_reviewed_by,archive_check_status,archive_check_report,archive_sha256,archive_checked_at,created_at").order("created_at",{ascending:false}).limit(500);
    if(error)throw error;products=data||[];
  }
  async function loadCustomers(){
