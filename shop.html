@@ -401,7 +401,8 @@ header nav,header .header-actions{display:none!important}
 </style>
 </head>
 <body>
-<header><a class="logo" href="./index.html" aria-label="ARLYX SHOPPING - Accueil"><img src="./assets/log.png" alt="ARLYX SHOPPING"><span>ARLYX SHOPPING</span></a><nav><a href="./index.html">Home</a><a href="#discover">Products</a><a href="#about">About</a></nav><div class="header-actions"><select class="locale-select" id="languageSelect" aria-label="Choose language"><option value="en">🌐 English</option><option value="fr">🇫🇷 Français</option><option value="es">🇪🇸 Español</option><option value="de">🇩🇪 Deutsch</option><option value="ar">🇸🇦 العربية</option></select><button class="button" id="openDrawer" aria-controls="categoryDrawer" aria-expanded="false">☷ Categories</button></div></header>
+<header><a class="logo" href="./index.html" aria-label="ARLYX SHOPPING - Accueil"><img src="./assets/log.png" alt="ARLYX SHOPPING"><span>ARLYX SHOPPING</span></a><nav><a href="./index.html">Home</a><a href="#discover">Products</a><a href="#about">About</a></nav><div class="header-actions"><select class="locale-select" id="languageSelect" aria-label="Choose language"><option value="en">🌐 English</option><option value="fr">🇫🇷 Français</option><option value="es">🇪🇸 Español</option><option value="de">🇩🇪 Deutsch</option><option value="ar">🇸🇦 العربية</option></select></div></header>
+<button type="button" class="button" id="openDrawer" aria-controls="categoryDrawer" aria-expanded="false">☷ Categories</button>
 <button type="button" id="browseToolsToggle" aria-label="Open search, filters and shopping tools" aria-controls="browseToolsPanel" aria-expanded="false">‹</button>
 <section id="browseToolsPanel" aria-label="Search and shopping filters" aria-hidden="true">
  <div class="browse-panel-head"><strong>Search &amp; filters</strong><button type="button" id="browseToolsClose" aria-label="Close">×</button></div>
@@ -891,8 +892,7 @@ const browseToggle=document.getElementById('browseToolsToggle');
 const browseClose=document.getElementById('browseToolsClose');
 const moveTo=(selector,target)=>{const node=document.querySelector(selector),dest=document.getElementById(target);if(node&&dest)dest.appendChild(node)};
 moveTo('#languageSelect','browsePanelHeaderControls');
-const categoriesButton=document.getElementById('openDrawer');
-if(categoriesButton)document.body.appendChild(categoriesButton);
+// Categories button is placed directly in the document, outside the filter panel and header.
 moveTo('.search-box','browsePanelSearchControls');
 moveTo('#resetRecommendations','browsePanelSearchControls');
 moveTo('.catalogue-tabs','browsePanelTabs');
