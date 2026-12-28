@@ -28,14 +28,37 @@
        if(Array.isArray(report.executable_candidates)&&report.executable_candidates.length)card.append(el("div","meta","Fichiers exécutables suspects : "+report.executable_candidates.join(", ")));
      }
      const actions=el("div","actions");
+     if(p.archive_check_status!=="passed" || !p.archive_sha256 || !p.archive_checked_at){
+       const scan=el("button","soft","↻ Relancer le contrôle ZIP");
+       scan.onclick=()=>rescreenArchive(p,scan);
+       actions.append(scan);
+       actions.append(el("span","meta","L'approbation sera disponible après un contrôle ZIP réussi."));
+     }
      if(p.moderation_status!=="approved"){
-       if(p.archive_check_status==="passed"&&p.archive_sha256&&p.archive_checked_at){const b=el("button","approve","✓ Approuver");b.onclick=()=>moderate(p,"approved",b);actions.append(b)}
-       else actions.append(el("span","meta","Approbation bloquée : contrôle ZIP non réussi."));
+       if(p.archive_check_status==="passed"&&p.archive_sha256&&p.archive_checked_at){const b=el("button","approve","✓ Approuver et publier");b.onclick=()=>moderate(p,"approved",b);actions.append(b)}
      }
      if(p.moderation_status!=="rejected"){const b=el("button","reject","Refuser");b.onclick=()=>moderate(p,"rejected",b);actions.append(b)}
      if(p.moderation_status!=="changes_requested"){const b=el("button","soft","Demander des modifications");b.onclick=()=>moderate(p,"changes_requested",b);actions.append(b)}
      card.append(actions);$("content").append(card);
    });
+ }
+ async function rescreenArchive(p,b){
+   if(!confirm("Relancer le contrôle de sécurité du fichier ZIP de « "+(p.title||"ce produit")+" » ?"))return;
+   b.disabled=true;msg("status","Contrôle ZIP en cours…");
+   try{
+     const {data,error}=await db.functions.invoke("screen-product-archive",{body:{product_id:p.id}});
+     if(error)throw error;
+     if(data?.archive_check_status==="passed"){
+       await loadProducts();await refreshStats();renderProducts();
+       msg("status","Contrôle ZIP réussi. Le bouton « Approuver et publier » est maintenant disponible.");
+     }else{
+       await loadProducts();await refreshStats();renderProducts();
+       msg("status","Contrôle ZIP refusé : "+(data?.report?.reason||"le fichier nécessite une vérification."),true);
+     }
+   }catch(e){
+     msg("status","Échec du contrôle ZIP : "+err(e),true);
+     b.disabled=false;
+   }
  }
  async function moderate(p,status,b){
    const labels={approved:"approuver et publier",rejected:"refuser",changes_requested:"demander des modifications"};
