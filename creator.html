@@ -143,7 +143,7 @@ button:hover{filter:brightness(.97);transform:translateY(-1px)}
 <script>
 (()=>{const button=document.getElementById("forgotPasswordBtn");const form=document.getElementById("forgotPasswordForm");const email=document.getElementById("email");const recovery=document.getElementById("recoveryEmail");if(button&&form){button.addEventListener("click",()=>{const willOpen=form.classList.contains("hidden");form.classList.toggle("hidden");if(willOpen&&email&&recovery)recovery.value=email.value.trim();});}})();
 </script>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="./reviews-config.js"></script><script src="./creator.js"></script>
+<!-- Connexion Supabase désactivée : scripts créateur retirés. -->
 
 <script>
 (()=> {
