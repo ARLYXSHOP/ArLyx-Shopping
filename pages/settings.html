@@ -358,6 +358,7 @@ async function syncSettingsRole(){
  const {data:p}=await supabase.from("arlyx_member_profiles").select("account_role").eq("user_id",session.user.id).maybeSingle();
  if(p){settings.accountRole=p.account_role;localStorage.setItem("arlyx_account_role",p.account_role);updateRoleUI();}
 }
+document.getElementById("publicProfile").addEventListener("change",async event=>{if(!currentUser)return;const {error}=await supabase.from("arlyx_member_profiles").upsert({user_id:currentUser.id,public_profile:event.target.checked,display_name:currentUser.user_metadata?.display_name||currentUser.email?.split("@")[0]||"Membre ARLYX"},{onConflict:"user_id"});if(error){event.target.checked=!event.target.checked;console.error(error);document.getElementById("toast").textContent="Impossible de modifier la visibilité.";document.getElementById("toast").style.display="block";}});
 document.getElementById("roleToggle").addEventListener("click",async()=>{
  if(!currentUser)return;
  const role=settings.accountRole;
