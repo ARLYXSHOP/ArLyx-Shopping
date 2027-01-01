@@ -441,6 +441,24 @@ input:focus, select:focus {
         </div>
     </div>
 
+
+    <section class="info-box" id="walletSupport" style="margin-top:28px">
+      <h2 class="section-title" style="margin:0 0 8px">Besoin d'aide avec votre solde ?</h2>
+      <p class="subtitle">Vous pouvez signaler un achat, un dépôt ou une opération incorrecte. L'administration examinera votre demande et pourra autoriser une restitution après vérification.</p>
+      <label for="complaintRef">Référence de transaction (facultatif)</label>
+      <input id="complaintRef" maxlength="120" placeholder="Ex. numéro de transaction ou commande">
+      <label for="complaintAmount">Montant concerné (facultatif)</label>
+      <input id="complaintAmount" type="number" min="0.01" step="0.01" placeholder="Montant à examiner">
+      <label for="complaintCurrency">Devise</label>
+      <select id="complaintCurrency"><option value="USD">USD</option><option value="MGA">MGA</option></select>
+      <label for="complaintReason">Expliquez le problème</label>
+      <textarea id="complaintReason" maxlength="3000" rows="4" placeholder="Décrivez ce qui s'est passé (10 caractères minimum)." style="width:100%;padding:14px;border-radius:10px;border:1px solid #343a52;background:#0d1220;color:white;resize:vertical"></textarea>
+      <button class="action-btn deposit" id="sendComplaint" style="width:100%;margin-top:14px">Envoyer à l'administration</button>
+      <p id="complaintMessage" class="notice" style="display:none"></p>
+      <h3 class="section-title">Mes demandes envoyées</h3>
+      <div id="complaintList" class="history-list"><div class="empty">Chargement…</div></div>
+    </section>
+
 </main>
 
 <!-- MODAL DEPOT -->
@@ -818,6 +836,56 @@ function scrollHistory() {
 
 showWallet("mobile");
 
+</script>
+
+
+<script type="module">
+import { supabase } from "../assets/js/arlyx-supabase.js";
+const sendBtn = document.getElementById("sendComplaint");
+const msg = document.getElementById("complaintMessage");
+const list = document.getElementById("complaintList");
+const statusLabels = {pending:"En attente",in_review:"En cours d'examen",approved:"Acceptée",rejected:"Refusée"};
+function showComplaintMessage(t, ok=false){msg.textContent=t;msg.style.display="block";msg.style.color=ok?"#75dba6":"#ff9a9a";}
+async function loadComplaints(){
+  const {data:{user}} = await supabase.auth.getUser();
+  if(!user){list.innerHTML='<div class="empty">Connectez-vous pour consulter ou envoyer une demande à l’administration.</div>';sendBtn.disabled=true;sendBtn.textContent="Connexion requise";return;}
+  const {data,error}=await supabase.from("marketplace_wallet_complaints").select("id,transaction_reference,requested_amount,currency,reason,status,admin_response,refunded_amount,created_at").order("created_at",{ascending:false}).limit(30);
+  if(error){list.innerHTML='<div class="empty">Impossible de charger vos demandes pour le moment.</div>';return;}
+  if(!data.length){list.innerHTML='<div class="empty">Aucune demande envoyée.</div>';return;}
+  list.innerHTML="";
+  data.forEach(row=>{
+    const el=document.createElement("article");el.className="transaction";
+    const left=document.createElement("div");left.style.minWidth="0";
+    const title=document.createElement("div");title.className="trans-name";title.textContent=row.transaction_reference||"Demande de vérification du solde";
+    const date=document.createElement("div");date.className="trans-date";date.textContent=new Date(row.created_at).toLocaleString("fr-FR");
+    const reason=document.createElement("div");reason.className="trans-date";reason.textContent=row.reason;
+    left.append(title,date,reason);
+    const right=document.createElement("div");right.style.textAlign="right";
+    const status=document.createElement("div");status.className="trans-amount";status.textContent=statusLabels[row.status]||row.status;
+    const amount=document.createElement("div");amount.className="trans-date";amount.textContent=row.refunded_amount!=null?("Restitué : "+row.refunded_amount+" "+row.currency):(row.requested_amount?row.requested_amount+" "+row.currency:"Montant à vérifier");
+    right.append(status,amount);
+    if(row.admin_response){const response=document.createElement("div");response.className="trans-date";response.textContent="Réponse : "+row.admin_response;right.append(response);}
+    el.append(left,right);list.append(el);
+  });
+}
+sendBtn.addEventListener("click",async()=>{
+  sendBtn.disabled=true;sendBtn.textContent="Envoi…";
+  const {data:{user}}=await supabase.auth.getUser();
+  const reason=document.getElementById("complaintReason").value.trim();
+  const amountRaw=document.getElementById("complaintAmount").value;
+  const amount=amountRaw?Number(amountRaw):null;
+  if(!user){showComplaintMessage("Connectez-vous avant d'envoyer une demande.");}
+  else if(reason.length<10){showComplaintMessage("Veuillez expliquer le problème en au moins 10 caractères.");}
+  else if(amountRaw&&(!Number.isFinite(amount)||amount<=0)){showComplaintMessage("Montant invalide.");}
+  else{
+    const payload={user_id:user.id,transaction_reference:document.getElementById("complaintRef").value.trim()||null,requested_amount:amount,currency:document.getElementById("complaintCurrency").value,reason};
+    const {error}=await supabase.from("marketplace_wallet_complaints").insert(payload);
+    if(error)showComplaintMessage("La demande n'a pas pu être envoyée. Réessayez après vérification de votre connexion.");
+    else{showComplaintMessage("Votre demande a été envoyée. L'administration l'examinera avant toute restitution.",true);document.getElementById("complaintRef").value="";document.getElementById("complaintAmount").value="";document.getElementById("complaintReason").value="";await loadComplaints();}
+  }
+  sendBtn.disabled=false;sendBtn.textContent="Envoyer à l'administration";
+});
+loadComplaints();
 </script>
 
 </body>
