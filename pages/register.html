@@ -310,9 +310,7 @@ input:focus {
             Créer mon compte
         </button>
 
-        <p class="message" id="message">
-            L'inscription n'est pas encore configurée.
-        </p>
+        <p class="message" id="message" role="status" aria-live="polite"></p>
 
     </form>
 
@@ -330,19 +328,29 @@ input:focus {
 <script>
 const password = document.getElementById("password");
 const toggle = document.getElementById("togglePassword");
-
-toggle.addEventListener("click", () => {
-    const hidden = password.type === "password";
-    password.type = hidden ? "text" : "password";
-    toggle.textContent = hidden ? "Masquer" : "Afficher";
-});
-
-document.getElementById("registerForm").addEventListener("submit", (e) => {
-    e.preventDefault();
-
-    document.getElementById("message").style.display = "block";
+toggle.addEventListener("click", () => { const hidden = password.type === "password"; password.type = hidden ? "text" : "password"; toggle.textContent = hidden ? "Masquer" : "Afficher"; });
+</script>
+<script type="module">
+import { supabase, showAuthMessage } from "../assets/js/arlyx-supabase.js";
+const form = document.getElementById("registerForm");
+const message = document.getElementById("message");
+form.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const button = form.querySelector("button[type=submit]");
+  button.disabled = true; button.textContent = "Création…";
+  const firstName = document.getElementById("firstName").value.trim();
+  const lastName = document.getElementById("lastName").value.trim();
+  try {
+    const { data, error } = await supabase.auth.signUp({
+      email: document.getElementById("email").value.trim(), password: password.value,
+      options: { emailRedirectTo: location.origin + location.pathname.replace("register.html", "login.html?confirmed=1"), data: { first_name: firstName, last_name: lastName, display_name: (firstName + " " + lastName).trim(), birth_date: document.getElementById("birthDate").value } }
+    });
+    if (error) throw error;
+    if (data.session) location.href = "profile.html";
+    else showAuthMessage(message, "Compte créé. Consultez votre boîte e-mail pour confirmer votre adresse, puis connectez-vous.", true);
+  } catch (error) { showAuthMessage(message, error.message || "Impossible de créer le compte."); }
+  finally { button.disabled = false; button.textContent = "Créer mon compte"; }
 });
 </script>
-
 </body>
 </html>
