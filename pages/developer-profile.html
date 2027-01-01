@@ -529,9 +529,10 @@ async function loadPublicMember(){
  const {data:{session}}=await supabase.auth.getSession();
  if(!session)return;
  let query=supabase.from("arlyx_member_profiles").select("user_id,username,first_name,last_name,display_name,bio,avatar_path,account_role,public_profile,contact_public,public_email,whatsapp,telegram,website,created_at");
- query=requested?query.eq("username",requested.replace(/^@/,"")):query.eq("user_id",session.user.id);
+ query=requested?(requested.match(/^[0-9a-f-]{36}$/i)?query.eq("user_id",requested):query.eq("username",requested.replace(/^@/,""))):query.eq("user_id",session.user.id);
  const {data:p,error}=await query.eq("public_profile",true).maybeSingle();
  if(error||!p)return;
+ await loadCreatorPosts(p.user_id);
  const name=p.display_name||[p.first_name,p.last_name].filter(Boolean).join(" ")||"Membre ARLYX";
  set("developerName",name);set("username",p.username?"@"+p.username:"@utilisateur");
  set("verification",p.account_role==="creator"?"✦ Profil créateur":"✦ Profil client");
@@ -549,6 +550,21 @@ async function loadPublicMember(){
   if(p.telegram)items.push({label:"Telegram",value:p.telegram,href:"https://t.me/"+p.telegram.replace(/^@/,"")});
  }
  if(contact)contact.innerHTML=items.length?items.map(x=>'<a class="contact-item" href="'+safe(x.href)+'" target="_blank" rel="noopener noreferrer"><strong>'+safe(x.label)+'</strong><br><span>'+safe(x.value)+'</span></a>').join(""):'<div class="empty">Aucun moyen de contact public disponible.</div>';
+}
+
+async function loadCreatorPosts(ownerId){
+ const box=document.getElementById("creatorPosts");
+ const {data:posts,error}=await supabase.from("arlyx_creator_posts").select("id,caption,created_at,creator_id,arlyx_creator_post_media(storage_path,position)").eq("creator_id",ownerId).eq("status","published").order("created_at",{ascending:false}).limit(50);
+ if(error){box.innerHTML='<div class="empty">Les publications ne sont pas disponibles actuellement.</div>';return;}
+ if(!posts?.length){box.innerHTML='<div class="empty">Aucune publication pour le moment.</div>';return;}
+ box.innerHTML="";
+ for(const post of posts){
+  const media=(post.arlyx_creator_post_media||[]).sort((a,b)=>a.position-b.position),urls=[];
+  for(const item of media){const {data}=await supabase.storage.from("arlyx-creator-posts").createSignedUrl(item.storage_path,3600);if(data?.signedUrl)urls.push(data.signedUrl);}
+  const article=document.createElement("article");article.className="post-card";
+  article.innerHTML='<p>'+safe(post.caption||"")+'</p><div class="post-gallery">'+urls.map(url=>'<img src="'+safe(url)+'" alt="Image de publication" loading="lazy">').join("")+'</div><div class="username" style="margin-top:9px">'+new Date(post.created_at).toLocaleDateString("fr-FR")+'</div>';
+  box.append(article);
+ }
 }
 loadPublicMember();
 </script>
