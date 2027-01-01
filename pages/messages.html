@@ -13,7 +13,7 @@ async function init(){
  session=active;
  if(recipient){
   panel.style.display="block";
-  const {data:p,error:e}=await supabase.from("arlyx_member_profiles").select("user_id,username,display_name,public_profile").eq("username",recipient.replace(/^@/,"")).eq("public_profile",true).maybeSingle();
+  let lookup=supabase.from("arlyx_member_profiles").select("user_id,username,display_name,public_profile");\n  lookup=/^[0-9a-f-]{36}$/i.test(recipient)?lookup.eq("user_id",recipient):lookup.eq("username",recipient.replace(/^@/,""));\n  const {data:p,error:e}=await lookup.eq("public_profile",true).maybeSingle();
   if(e)throw e;if(!p)throw new Error("Ce profil n'est pas disponible ou son propriétaire n'a pas activé son profil public.");
   if(p.user_id===session.user.id)throw new Error("Vous ne pouvez pas vous envoyer un message.");
   recipientProfile=p;document.getElementById("contactTitle").textContent="Contacter "+(p.display_name||p.username);
