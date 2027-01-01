@@ -124,5 +124,7 @@ with check (
 -- authenticated server endpoints so proposal history cannot be silently altered.
 revoke update, delete on public.arlyx_request_proposals from anon, authenticated;
 grant select, insert on public.arlyx_request_proposals to authenticated;
-grant select, insert, update on public.arlyx_client_requests to authenticated;
+revoke update on public.arlyx_client_requests from anon, authenticated;
+grant select, insert on public.arlyx_client_requests to authenticated;
+grant update (title, description, category, platform, budget_min_usd, budget_max_usd, deadline, updated_at) on public.arlyx_client_requests to authenticated;
 grant select, insert, update on public.arlyx_request_contacts to authenticated;
