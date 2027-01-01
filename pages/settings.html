@@ -254,6 +254,9 @@ h1{font-size:23px}
 <input class="switch" type="checkbox" id="showActivity">
 </div>
 </section><section class="section">
+<div class="section-title">🎭 Type de profil</div>
+<div class="setting"><div class="info"><strong id="roleTitle">Profil client</strong><small id="roleHelp">Passez en profil créateur sans créer un nouveau compte.</small></div><button class="action" id="roleToggle" type="button">Devenir créateur →</button></div>
+</section><section class="section">
 <div class="section-title">👤 Gestion du compte</div><div class="setting">
 <div class="info"><strong>Mon profil</strong><small>Modifier tes informations personnelles.</small></div>
 <button class="action" onclick="location.href='profile.html'">Ouvrir →</button>
@@ -279,7 +282,8 @@ appNotifications:true,
 walletNotifications:true,
 messageNotifications:true,
 publicProfile:true,
-showActivity:false
+showActivity:false,
+accountRole:"client"
 };
 
 let settings={...defaults};
@@ -288,6 +292,7 @@ function loadSettings(){
 try{
 const saved=JSON.parse(localStorage.getItem("arlyx_settings"));
 if(saved)settings={...defaults,...saved};
+settings.accountRole=localStorage.getItem("arlyx_account_role")||settings.accountRole;
 }catch(e){}
 
 ["language","currency","theme"].forEach(key=>{
@@ -313,6 +318,13 @@ settings[key]=element.checked;
 updateChoices();
 }
 
+function updateRoleUI(){
+const creator=settings.accountRole==="creator";
+document.getElementById("roleTitle").textContent=creator?"Profil créateur":"Profil client";
+document.getElementById("roleHelp").textContent=creator?"Votre profil présente vos créations et publications.":"Votre profil est configuré comme profil client.";
+document.getElementById("roleToggle").textContent=creator?"Revenir au profil client":"Devenir créateur →";
+}
+document.getElementById("roleToggle").addEventListener("click",()=>{settings.accountRole=settings.accountRole==="creator"?"client":"creator";localStorage.setItem("arlyx_account_role",settings.accountRole);updateRoleUI();});
 function updateChoices(){
 ["language","currency","theme"].forEach(key=>{
 document.querySelectorAll("#"+key+" [data-value]").forEach(button=>{
@@ -323,6 +335,7 @@ button.classList.toggle("active",button.dataset.value===settings[key]);
 
 function saveSettings(){
 localStorage.setItem("arlyx_settings",JSON.stringify(settings));
+localStorage.setItem("arlyx_account_role",settings.accountRole);
 const toast=document.getElementById("toast");
 toast.style.display="block";
 setTimeout(()=>toast.style.display="none",2500);
