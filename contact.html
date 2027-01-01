@@ -1,0 +1,213 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contacter ARLYX</title>
+<style>
+:root{
+--bg:#0b0b14;
+--card:#151522;
+--card2:#1d1c2d;
+--text:#f5f4ff;
+--muted:#9291a7;
+--primary:#9865ff;
+--border:#29283b;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+background:var(--bg);
+color:var(--text);
+font-family:Arial,sans-serif;
+min-height:100vh;
+}
+header{
+height:68px;padding:0 20px;
+background:#10101b;
+border-bottom:1px solid var(--border);
+display:flex;align-items:center;justify-content:space-between;
+}
+.logo{font-size:24px;font-weight:900;letter-spacing:2px}
+.logo span{color:var(--primary)}
+.back{
+color:white;text-decoration:none;
+background:var(--card2);
+padding:11px 15px;border-radius:11px;font-size:13px;
+}
+.container{max-width:750px;margin:30px auto;padding:0 16px 50px}
+.hero{
+padding:25px;
+border-radius:18px;
+border:1px solid #49336d;
+background:linear-gradient(130deg,#26183f,#151522);
+margin-bottom:20px;
+}
+.hero .icon{font-size:30px;margin-bottom:12px}
+.hero h1{font-size:25px;margin-bottom:9px}
+.hero p{font-size:13px;color:#bdb1d4;line-height:1.7}
+.card{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:17px;
+padding:22px;
+}
+.field{margin-bottom:19px}
+label{
+display:block;font-size:13px;font-weight:bold;
+margin-bottom:9px;
+}
+input,textarea{
+width:100%;
+background:var(--card2);
+color:white;
+border:1px solid var(--border);
+border-radius:11px;
+padding:13px;
+font-size:13px;
+outline:none;
+font-family:Arial,sans-serif;
+}
+input:focus,textarea:focus{border-color:var(--primary)}
+textarea{min-height:140px;resize:vertical;line-height:1.6}
+.subjects{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:9px;
+}
+.subject{
+background:var(--card2);
+border:1px solid var(--border);
+color:var(--muted);
+padding:13px 10px;
+border-radius:11px;
+text-align:left;
+cursor:pointer;
+font-size:12px;
+transition:.2s;
+}
+.subject.active{
+background:#2b2042;
+border-color:var(--primary);
+color:white;
+}
+.subject span{font-size:18px;margin-right:7px}
+.send{
+width:100%;
+background:linear-gradient(110deg,#9865ff,#5634c5);
+color:white;border:0;border-radius:12px;
+padding:15px;font-size:14px;font-weight:bold;
+cursor:pointer;margin-top:5px;
+}
+.note{
+font-size:11px;color:var(--muted);
+line-height:1.6;margin-top:14px;
+text-align:center;
+}
+.toast{
+position:fixed;bottom:20px;left:50%;
+transform:translateX(-50%);
+background:#242438;border:1px solid var(--primary);
+border-radius:11px;padding:13px 17px;
+display:none;font-size:12px;z-index:20;
+max-width:90%;text-align:center;
+}
+@media(max-width:500px){
+.container{margin:20px auto}
+.hero{padding:20px}
+.hero h1{font-size:22px}
+.card{padding:16px}
+.subjects{grid-template-columns:1fr 1fr}
+.subject{font-size:11px;padding:11px 7px}
+}
+</style>
+</head>
+<body><header>
+<div class="logo">ARLY<span>YX</span></div>
+<a href="menu.html" class="back">← Menu</a>
+</header><main class="container"><section class="hero">
+<div class="icon">💬</div>
+<h1>Contactez notre équipe</h1>
+<p>
+Une question, un problème ou une suggestion ?
+Prépare ton message pour l'assistance ARLYX.
+</p>
+</section><section class="card"><form id="contactForm"><div class="field">
+<label for="name">Ton nom</label>
+<input id="name" type="text" placeholder="Nom complet" required>
+</div><div class="field">
+<label for="email">Adresse e-mail</label>
+<input id="email" type="email" placeholder="exemple@email.com" required>
+</div><div class="field">
+<label>Quel est le sujet de ta demande ?</label><div class="subjects">
+<button type="button" class="subject active" data-value="account"><span>👤</span>Mon compte</button>
+<button type="button" class="subject" data-value="payment"><span>💳</span>Paiement / Wallet</button>
+<button type="button" class="subject" data-value="application"><span>📦</span>Application</button>
+<button type="button" class="subject" data-value="developer"><span>💻</span>Espace développeur</button>
+<button type="button" class="subject" data-value="security"><span>🛡️</span>Sécurité</button>
+<button type="button" class="subject" data-value="other"><span>💬</span>Autre demande</button>
+</div>
+</div><div class="field">
+<label for="reference">Référence de transaction ou d'application (facultatif)</label>
+<input id="reference" type="text" placeholder="Exemple : TX-123456">
+</div><div class="field">
+<label for="message">Décris ton problème</label>
+<textarea id="message" placeholder="Explique-nous ce qui s'est passé..." required minlength="10"></textarea>
+</div><button class="send" type="submit">Préparer ma demande →</button>
+
+</form><p class="note">
+Ne partage jamais ton mot de passe, ton code PIN ou tes informations confidentielles dans un message d'assistance.
+</p></section><p class="note">
+L'envoi automatique des demandes sera disponible après l'intégration du système d'assistance ARLYX.
+</p></main><div class="toast" id="toast"></div><script>
+let selectedSubject="account";
+
+document.querySelectorAll(".subject").forEach(button=>{
+button.addEventListener("click",()=>{
+document.querySelectorAll(".subject").forEach(b=>b.classList.remove("active"));
+button.classList.add("active");
+selectedSubject=button.dataset.value;
+});
+});
+
+document.getElementById("contactForm").addEventListener("submit",function(e){
+e.preventDefault();
+
+const request={
+id:"ARLYX-"+Date.now(),
+name:document.getElementById("name").value.trim(),
+email:document.getElementById("email").value.trim(),
+subject:selectedSubject,
+reference:document.getElementById("reference").value.trim(),
+message:document.getElementById("message").value.trim(),
+date:new Date().toISOString(),
+status:"draft"
+};
+
+if(request.message.length<10){
+showToast("Ton message doit contenir au moins 10 caractères.");
+return;
+}
+
+let requests=[];
+try{
+requests=JSON.parse(localStorage.getItem("arlyx_support_drafts"))||[];
+}catch(e){}
+
+requests.push(request);
+localStorage.setItem("arlyx_support_drafts",JSON.stringify(requests));
+
+showToast("Demande préparée sur cet appareil ✓");
+this.reset();
+
+document.querySelectorAll(".subject").forEach(b=>b.classList.remove("active"));
+document.querySelector('[data-value="account"]').classList.add("active");
+selectedSubject="account";
+});
+
+function showToast(message){
+const toast=document.getElementById("toast");
+toast.textContent=message;
+toast.style.display="block";
+setTimeout(()=>toast.style.display="none",3000);
+}
+</script></body>
+</html>

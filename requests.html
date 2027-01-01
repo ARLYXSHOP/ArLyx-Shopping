@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARLYX — Demandes des clients</title>
+
+<style>
+:root{
+  --bg:#090a13;
+  --card:#141625;
+  --card2:#1c1e30;
+  --text:#f5f5ff;
+  --muted:#999bb0;
+  --purple:#895cff;
+  --blue:#4285ff;
+  --border:rgba(255,255,255,.08);
+  --green:#43d6a0;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:Arial,sans-serif;
+  padding-bottom:40px;
+}
+
+button,input,textarea,select{
+  font-family:inherit;
+}
+
+/* HEADER */
+
+header{
+  height:65px;
+  padding:0 5%;
+  background:#0d0e19;
+  border-bottom:1px solid var(--border);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  position:sticky;
+  top:0;
+  z-index:20;
+}
+
+.logo{
+  font-size:25px;
+  font-weight:900;
+  letter-spacing:2px;
+  background:linear-gradient(90deg,#aa83ff,#6baaff);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+.header-actions{
+  display:flex;
+  align-items:center;
+  gap:9px;
+}
+
+.header-btn{
+  text-decoration:none;
+  color:white;
+  background:var(--card2);
+  border:1px solid var(--border);
+  padding:10px 13px;
+  border-radius:10px;
+  font-size:12px;
+}
+
+/* MAIN */
+
+.container{
+  max-width:1050px;
+  margin:30px auto;
+  padding:0 17px;
+}
+
+/* HERO */
+
+.hero{
+  padding:30px;
+  border-radius:21px;
+  background:
+    radial-gradient(circle at 90% 10%,rgba(66,133,255,.25),transparent 35%),
+    linear-gradient(120deg,#1b1532,#111a2c);
+  border:1px solid rgba(137,92,255,.18);
+  margin-bottom:25px;
+}
+
+.hero-label{
+  color:#c3aaff;
+  font-size:11px;
+  margin-bottom:13px;
+  letter-spacing:1px;
+}
+
+.hero h1{
+  font-size:29px;
+  margin-bottom:12px;
+}
+
+.hero p{
+  max-width:620px;
+  color:#b8b9ce;
+  font-size:13px;
+  line-height:1.7;
+}
+
+.hero-actions{
+  margin-top:20px;
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.btn-primary{
+  border:0;
+  color:white;
+  background:linear-gradient(120deg,var(--purple),var(--blue));
+  padding:12px 17px;
+  border-radius:11px;
+  font-size:12px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.btn-secondary{
+  text-decoration:none;
+  color:white;
+  background:rgba(255,255,255,.06);
+  border:1px solid var(--border);
+  padding:12px 17px;
+  border-radius:11px;
+  font-size:12px;
+}
+
+/* STATS */
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+  margin-bottom:25px;
+}
+
+.stat{
+  background:var(--card);
+  border:1px solid var(--border);
+  padding:16px;
+  border-radius:14px;
+}
+
+.stat strong{
+  display:block;
+  font-size:21px;
+  margin-bottom:5px;
+}
+
+.stat span{
+  color:var(--muted);
+  font-size:11px;
+}
+
+/* SECTION HEADER */
+
+.section-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin-bottom:16px;
+}
+
+.section-head h2{
+  font-size:19px;
+}
+
+/* FILTERS */
+
+.filters{
+  display:flex;
+  gap:10px;
+  margin-bottom:20px;
+  flex-wrap:wrap;
+}
+
+.search{
+  flex:1;
+  min-width:190px;
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:11px;
+  display:flex;
+  align-items:center;
+  padding:0 12px;
+}
+
+.search input{
+  width:100%;
+  border:0;
+  outline:0;
+  color:white;
+  background:transparent;
+  padding:12px 7px;
+  font-size:12px;
+}
+
+.filter-select{
+  background:var(--card);
+  color:white;
+  border:1px solid var(--border);
+  border-radius:11px;
+  padding:11px;
+  outline:none;
+  font-size:11px;
+}
+
+/* REQUEST LIST */
+
+.request-list{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px;
+}
+
+.request-card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:17px;
+  padding:17px;
+  transition:.2s;
+}
+
+.request-card:hover{
+  border-color:rgba(137,92,255,.5);
+  transform:translateY(-2px);
+}
+
+.request-top{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  margin-bottom:14px;
+}
+
+.client{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  min-width:0;
+}
+
+.client-avatar{
+  width:37px;
+  height:37px;
+  border-radius:50%;
+  background:linear-gradient(135deg,#895cff,#4285ff);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:bold;
+  flex-shrink:0;
+}
+
+.client-name{
+  font-size:12px;
+  font-weight:bold;
+  margin-bottom:4px;
+}
+
+.date{
+  color:var(--muted);
+  font-size:10px;
+}
+
+.status{
+  color:var(--green);
+  background:rgba(67,214,160,.09);
+  padding:6px 9px;
+  border-radius:20px;
+  font-size:9px;
+  white-space:nowrap;
+}
+
+.request-category{
+  display:inline-block;
+  background:rgba(137,92,255,.12);
+  color:#c3aaff;
+  border-radius:7px;
+  padding:6px 9px;
+  font-size:10px;
+  margin-bottom:11px;
+}
+
+.request-title{
+  font-size:16px;
+  line-height:1.4;
+  margin-bottom:9px;
+}
+
+.request-description{
+  color:#b8b9ca;
+  font-size:12px;
+  line-height:1.7;
+  margin-bottom:15px;
+  overflow-wrap:anywhere;
+}
+
+.request-info{
+  display:flex;
+  gap:15px;
+  flex-wrap:wrap;
+  border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+  padding:12px 0;
+  margin-bottom:13px;
+}
+
+.info-item{
+  font-size:10px;
+  color:var(--muted);
+}
+
+.info-item strong{
+  display:block;
+  color:#e5e4f1;
+  font-size:11px;
+  margin-top:5px;
+}
+
+.request-bottom{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+
+.budget{
+  color:#c5a4ff;
+  font-weight:bold;
+  font-size:13px;
+}
+
+.contact-btn{
+  border:0;
+  color:white;
+  background:linear-gradient(120deg,var(--purple),var(--blue));
+  border-radius:9px;
+  padding:10px 13px;
+  font-size:11px;
+  cursor:pointer;
+}
+
+/* EMPTY */
+
+.empty{
+  grid-column:1/-1;
+  text-align:center;
+  padding:40px 20px;
+  background:var(--card);
+  border:1px dashed rgba(255,255,255,.12);
+  border-radius:16px;
+  color:var(--muted);
+}
+
+.empty-icon{
+  font-size:35px;
+  margin-bottom:12px;
+}
+
+/* MODAL */
+
+.modal{
+  position:fixed;
+  inset:0;
+  z-index:100;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:15px;
+  background:rgba(0,0,0,.75);
+  backdrop-filter:blur(5px);
+}
+
+.modal.show{display:flex}
+
+.modal-content{
+  background:#151728;
+  border:1px solid rgba(137,92,255,.2);
+  border-radius:18px;
+  width:100%;
+  max-width:600px;
+  max-height:90vh;
+  overflow-y:auto;
+  padding:22px;
+}
+
+.modal-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:20px;
+}
+
+.modal-head h2{font-size:19px}
+
+.close{
+  border:0;
+  background:var(--card2);
+  color:white;
+  border-radius:9px;
+  width:33px;
+  height:33px;
+  cursor:pointer;
+  font-size:18px;
+}
+
+/* FORM */
+
+.form-group{margin-bottom:15px}
+
+.form-group label{
+  display:block;
+  font-size:11px;
+  color:#d0cfe0;
+  margin-bottom:8px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select{
+  width:100%;
+  background:#0e1020;
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:12px;
+  outline:none;
+  color:white;
+  font-size:12px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus{
+  border-color:var(--purple);
+}
+
+.form-group textarea{
+  resize:vertical;
+  min-height:110px;
+  line-height:1.6;
+}
+
+.form-row{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+
+.form-note{
+  color:var(--muted);
+  font-size:10px;
+  line-height:1.6;
+  margin-top:7px;
+}
+
+/* CONTACTS */
+
+.contact-section{
+  background:#101221;
+  border:1px solid var(--border);
+  border-radius:13px;
+  padding:15px;
+  margin:18px 0;
+}
+
+.contact-section h3{
+  font-size:13px;
+  margin-bottom:7px;
+}
+
+.contact-section p{
+  font-size:10px;
+  color:var(--muted);
+  line-height:1.6;
+  margin-bottom:15px;
+}
+
+.contact-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+}
+
+.submit-btn{
+  width:100%;
+  border:0;
+  color:white;
+  background:linear-gradient(120deg,var(--purple),var(--blue));
+  padding:14px;
+  border-radius:11px;
+  font-weight:bold;
+  cursor:pointer;
+  margin-top:8px;
+}
+
+.contact-link{
+  display:block;
+  color:#bca5ff;
+  font-size:12px;
+  margin-top:9px;
+  text-decoration:none;
+  overflow-wrap:anywhere;
+}
+
+footer{
+  text-align:center;
+  color:var(--muted);
+  font-size:10px;
+  padding:30px 10px;
+  margin-top:35px;
+  border-top:1px solid var(--border);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:750px){
+  .request-list{grid-template-columns:1fr}
+}
+
+@media(max-width:500px){
+  header{padding:0 12px}
+  .logo{font-size:21px}
+  .header-btn{padding:9px;font-size:10px}
+  .container{padding:0 11px;margin-top:18px}
+  .hero{padding:23px 18px}
+  .hero h1{font-size:24px}
+  .stats{gap:7px}
+  .stat{padding:12px 9px}
+  .stat strong{font-size:18px}
+  .stat span{font-size:9px}
+  .form-row,.contact-grid{grid-template-columns:1fr}
+  .modal-content{padding:17px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+  <div class="logo">ARLYX</div>
+
+  <div class="header-actions">
+    <a href="home.html" class="header-btn">⌂ Accueil</a>
+    <a href="menu.html" class="header-btn">☰</a>
+  </div>
+
+</header>
+
+<main class="container">
+
+  <!-- PRESENTATION -->
+
+  <section class="hero">
+
+    <div class="hero-label">✦ ARLYX COMMUNITY</div>
+
+    <h1>Les clients recherchent.<br>Les créateurs réalisent.</h1>
+
+    <p>
+      Tu as besoin d'une application, d'un logiciel ou d'un outil particulier ?
+      Publie ta demande et laisse les créateurs ARLYX te proposer leurs solutions.
+    </p>
+
+    <div class="hero-actions">
+
+      <button class="btn-primary" onclick="openModal()">
+        ＋ Publier une demande
+      </button>
+
+      <a href="#demandes" class="btn-secondary">
+        Explorer les demandes
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- STATISTIQUES -->
+
+  <section class="stats">
+
+    <div class="stat">
+      <strong id="totalRequests">0</strong>
+      <span>Demandes publiées</span>
+    </div>
+
+    <div class="stat">
+      <strong id="openRequests">0</strong>
+      <span>Demandes ouvertes</span>
+    </div>
+
+    <div class="stat">
+      <strong id="myRequests">0</strong>
+      <span>Mes demandes</span>
+    </div>
+
+  </section>
+
+  <!-- LISTE -->
+
+  <section id="demandes">
+
+    <div class="section-head">
+      <h2>Demandes des clients</h2>
+      <button class="btn-primary" onclick="openModal()">
+        ＋ Publier
+      </button>
+    </div>
+
+    <div class="filters">
+
+      <div class="search">
+        🔍
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Rechercher une demande..."
+        >
+      </div>
+
+      <select id="categoryFilter" class="filter-select">
+        <option value="">Toutes les catégories</option>
+        <option>Productivité</option>
+        <option>Jeux</option>
+        <option>Éducation</option>
+        <option>Multimédia</option>
+        <option>Design & Création</option>
+        <option>Développement</option>
+        <option>Sécurité</option>
+        <option>Finance</option>
+        <option>Communication</option>
+        <option>Utilitaires</option>
+        <option>Autres</option>
+      </select>
+
+      <select id="sortFilter" class="filter-select">
+        <option value="recent">Plus récentes</option>
+        <option value="old">Plus anciennes</option>
+      </select>
+
+    </div>
+
+    <div class="request-list" id="requestList"></div>
+
+  </section>
+
+</main>
+
+<footer>
+  ARLYX — Connecter les idées aux créateurs.
+</footer>
+
+
+<!-- MODAL PUBLICATION -->
+
+<div class="modal" id="requestModal">
+
+  <div class="modal-content">
+
+    <div class="modal-head">
+      <h2>Publier une demande</h2>
+      <button class="close" onclick="closeModal()">×</button>
+    </div>
+
+    <form id="requestForm">
+
+      <div class="form-group">
+        <label>Titre de ta demande *</label>
+        <input
+          type="text"
+          id="requestTitle"
+          maxlength="100"
+          placeholder="Ex : Je recherche une application de gestion..."
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label>Description détaillée *</label>
+        <textarea
+          id="requestDescription"
+          maxlength="3000"
+          placeholder="Explique précisément ce que tu recherches, les fonctionnalités nécessaires et tes attentes..."
+          required
+        ></textarea>
+      </div>
+
+      <div class="form-row">
+
+        <div class="form-group">
+          <label>Catégorie *</label>
+
+          <select id="requestCategory" required>
+            <option value="">Choisir</option>
+            <option>Productivité</option>
+            <option>Jeux</option>
+            <option>Éducation</option>
+            <option>Multimédia</option>
+            <option>Design & Création</option>
+            <option>Développement</option>
+            <option>Sécurité</option>
+            <option>Finance</option>
+            <option>Communication</option>
+            <option>Utilitaires</option>
+            <option>Autres</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Plateforme souhaitée</label>
+
+          <select id="requestPlatform">
+            <option value="Peu importe">Peu importe</option>
+            <option>Android</option>
+            <option>Windows</option>
+            <option>Linux</option>
+            <option>macOS</option>
+            <option>iOS</option>
+            <option>Web</option>
+            <option>Autre</option>
+          </select>
+        </div>
+
+      </div>
+
+      <div class="form-row">
+
+        <div class="form-group">
+          <label>Budget estimé (USD)</label>
+          <input
+            type="number"
+            id="requestBudget"
+            min="0"
+            step="0.01"
+            placeholder="Ex : 50"
+          >
+          <div class="form-note">
+            Laisse vide si ton budget n'est pas encore défini.
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Délai souhaité</label>
+          <select id="requestDeadline">
+            <option>Pas de délai précis</option>
+            <option>Urgent</option>
+            <option>Dans une semaine</option>
+            <option>Dans un mois</option>
+            <option>À discuter</option>
+          </select>
+        </div>
+
+      </div>
+
+      <!-- CONTACTS -->
+
+      <div class="contact-section">
+
+        <h3>📞 Tes moyens de contact</h3>
+
+        <p>
+          Permets aux créateurs intéressés de te contacter directement.
+          Tu peux renseigner plusieurs moyens de contact.
+        </p>
+
+        <div class="contact-grid">
+
+          <div class="form-group">
+            <label>E-mail</label>
+            <input
+              type="email"
+              id="contactEmail"
+              placeholder="ton@email.com"
+            >
+          </div>
+
+          <div class="form-group">
+            <label>Téléphone</label>
+            <input
+              type="tel"
+              id="contactPhone"
+              placeholder="+261..."
+            >
+          </div>
+
+          <div class="form-group">
+            <label>WhatsApp</label>
+            <input
+              type="tel"
+              id="contactWhatsapp"
+              placeholder="+261..."
+            >
+          </div>
+
+          <div class="form-group">
+            <label>Telegram</label>
+            <input
+              type="text"
+              id="contactTelegram"
+              placeholder="@username"
+            >
+          </div>
+
+          <div class="form-group">
+            <label>Site web</label>
+            <input
+              type="url"
+              id="contactWebsite"
+              placeholder="https://..."
+            >
+          </div>
+
+          <div class="form-group">
+            <label>Autre contact</label>
+            <input
+              type="text"
+              id="contactOther"
+              placeholder="Autre moyen de contact"
+            >
+          </div>
+
+        </div>
+
+        <div class="form-note">
+          Au moins un moyen de contact est nécessaire.
+          Les coordonnées renseignées seront visibles aux personnes
+          consultant ta demande dans cette version de démonstration.
+        </div>
+
+      </div>
+
+      <button type="submit" class="submit-btn">
+        Publier ma demande →
+      </button>
+
+    </form>
+
+  </div>
+
+</div>
+
+
+<!-- MODAL CONTACT -->
+
+<div class="modal" id="contactModal">
+
+  <div class="modal-content">
+
+    <div class="modal-head">
+      <h2>Contacter le client</h2>
+      <button class="close" onclick="closeContact()">×</button>
+    </div>
+
+    <div id="contactDetails"></div>
+
+  </div>
+
+</div>
+
+
+<script>
+
+/* STOCKAGE */
+
+const STORAGE_KEY="arlyx_client_requests";
+
+function readRequests(){
+
+  try{
+    const data=JSON.parse(localStorage.getItem(STORAGE_KEY)||"[]");
+    return Array.isArray(data)?data:[];
+  }catch(e){
+    return [];
+  }
+
+}
+
+function saveRequests(data){
+  localStorage.setItem(STORAGE_KEY,JSON.stringify(data));
+}
+
+
+/* UTILITAIRES */
+
+function escapeHTML(value){
+  return String(value??"").replace(/[&<>"']/g,c=>({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#039;"
+  })[c]);
+}
+
+function getProfile(){
+
+  const profile=
+    JSON.parse(localStorage.getItem("arlyx_user_profile")||"{}");
+
+  return profile && typeof profile==="object"?profile:{};
+}
+
+function getUserName(){
+
+  const profile=getProfile();
+
+  return (
+    profile.firstName ||
+    profile.firstname ||
+    profile.prenom ||
+    profile.username ||
+    "Client ARLYX"
+  );
+
+}
+
+function getUserId(){
+
+  const profile=getProfile();
+
+  return String(
+    profile.id ||
+    profile.userId ||
+    profile.email ||
+    "local-user"
+  );
+
+}
+
+
+/* MODAL */
+
+function openModal(){
+  document.getElementById("requestModal").classList.add("show");
+}
+
+function closeModal(){
+  document.getElementById("requestModal").classList.remove("show");
+}
+
+function closeContact(){
+  document.getElementById("contactModal").classList.remove("show");
+}
+
+
+/* PUBLICATION */
+
+document.getElementById("requestForm")
+.addEventListener("submit",function(e){
+
+  e.preventDefault();
+
+  const contacts={
+    email:document.getElementById("contactEmail").value.trim(),
+    phone:document.getElementById("contactPhone").value.trim(),
+    whatsapp:document.getElementById("contactWhatsapp").value.trim(),
+    telegram:document.getElementById("contactTelegram").value.trim(),
+    website:document.getElementById("contactWebsite").value.trim(),
+    other:document.getElementById("contactOther").value.trim()
+  };
+
+  const hasContact=Object.values(contacts).some(value=>value);
+
+  if(!hasContact){
+    alert("Ajoute au moins un moyen de contact.");
+    return;
+  }
+
+  const budgetValue=document.getElementById("requestBudget").value;
+
+  const request={
+    id:"req_"+Date.now(),
+    userId:getUserId(),
+    author:getUserName(),
+    title:document.getElementById("requestTitle").value.trim(),
+    description:document.getElementById("requestDescription").value.trim(),
+    category:document.getElementById("requestCategory").value,
+    platform:document.getElementById("requestPlatform").value,
+    budget:budgetValue===""?null:Number(budgetValue),
+    deadline:document.getElementById("requestDeadline").value,
+    contacts:contacts,
+    status:"open",
+    createdAt:new Date().toISOString()
+  };
+
+  const requests=readRequests();
+
+  requests.unshift(request);
+
+  saveRequests(requests);
+
+  this.reset();
+
+  closeModal();
+
+  renderRequests();
+
+  alert("Ta demande a été enregistrée localement.");
+
+});
+
+
+/* AFFICHAGE */
+
+function renderRequests(){
+
+  let requests=readRequests();
+
+  const search=document.getElementById("searchInput")
+    .value.trim().toLowerCase();
+
+  const category=document.getElementById("categoryFilter").value;
+
+  const sort=document.getElementById("sortFilter").value;
+
+  const mine=requests.filter(item=>
+    String(item.userId)===getUserId()
+  );
+
+  document.getElementById("totalRequests").textContent=
+    requests.length;
+
+  document.getElementById("openRequests").textContent=
+    requests.filter(item=>item.status==="open").length;
+
+  document.getElementById("myRequests").textContent=
+    mine.length;
+
+  if(category){
+    requests=requests.filter(item=>item.category===category);
+  }
+
+  if(search){
+    requests=requests.filter(item=>
+      (
+        item.title+" "+
+        item.description+" "+
+        item.author+" "+
+        item.category
+      ).toLowerCase().includes(search)
+    );
+  }
+
+  requests.sort((a,b)=>
+    sort==="recent"
+      ? new Date(b.createdAt)-new Date(a.createdAt)
+      : new Date(a.createdAt)-new Date(b.createdAt)
+  );
+
+  const list=document.getElementById("requestList");
+
+  if(!requests.length){
+
+    list.innerHTML=`
+      <div class="empty">
+        <div class="empty-icon">📋</div>
+        <h3>Aucune demande trouvée</h3>
+        <p>
+          Les demandes des clients apparaîtront ici.
+          Tu peux être le premier à publier une demande.
+        </p>
+      </div>
+    `;
+
+    return;
+  }
+
+  list.innerHTML=requests.map(item=>{
+
+    const date=new Date(item.createdAt);
+
+    const formattedDate=
+      isNaN(date.getTime())
+      ? ""
+      : date.toLocaleDateString("fr-FR");
+
+    const budget=item.budget===null ||
+                 item.budget===undefined ||
+                 item.budget===""
+      ? "À discuter"
+      : Number(item.budget).toFixed(2)+" USD";
+
+    const mineRequest=
+      String(item.userId)===getUserId();
+
+    return `
+
+      <article class="request-card">
+
+        <div class="request-top">
+
+          <div class="client">
+
+            <div class="client-avatar">
+              ${escapeHTML((item.author||"A").charAt(0).toUpperCase())}
+            </div>
+
+            <div>
+              <div class="client-name">
+                ${escapeHTML(item.author)}
+                ${mineRequest?" · Moi":""}
+              </div>
+
+              <div class="date">
+                Publié le ${formattedDate}
+              </div>
+            </div>
+
+          </div>
+
+          <span class="status">
+            ${item.status==="open"?"● Ouverte":"● Fermée"}
+          </span>
+
+        </div>
+
+        <div class="request-category">
+          ${escapeHTML(item.category)}
+        </div>
+
+        <h3 class="request-title">
+          ${escapeHTML(item.title)}
+        </h3>
+
+        <p class="request-description">
+          ${escapeHTML(item.description).slice(0,350)}
+        </p>
+
+        <div class="request-info">
+
+          <div class="info-item">
+            Plateforme
+            <strong>${escapeHTML(item.platform)}</strong>
+          </div>
+
+          <div class="info-item">
+            Budget
+            <strong>${escapeHTML(budget)}</strong>
+          </div>
+
+          <div class="info-item">
+            Délai
+            <strong>${escapeHTML(item.deadline)}</strong>
+          </div>
+
+        </div>
+
+        <div class="request-bottom">
+
+          <div class="budget">
+            ${escapeHTML(budget)}
+          </div>
+
+          <button
+            class="contact-btn"
+            onclick="showContact('${escapeHTML(item.id)}')"
+          >
+            ${
+              mineRequest
+              ? "Voir mes contacts"
+              : "Contacter le client →"
+            }
+          </button>
+
+        </div>
+
+      </article>
+
+    `;
+
+  }).join("");
+
+}
+
+
+/* CONTACT DU CLIENT */
+
+function showContact(id){
+
+  const request=readRequests().find(item=>
+    String(item.id)===String(id)
+  );
+
+  if(!request)return;
+
+  const contacts=request.contacts||{};
+
+  let html="";
+
+  if(contacts.email){
+    html+=`
+      <a class="contact-link"
+      href="mailto:${escapeHTML(contacts.email)}">
+      ✉️ E-mail : ${escapeHTML(contacts.email)}
+      </a>`;
+  }
+
+  if(contacts.phone){
+    html+=`
+      <a class="contact-link"
+      href="tel:${escapeHTML(contacts.phone)}">
+      📞 Téléphone : ${escapeHTML(contacts.phone)}
+      </a>`;
+  }
+
+  if(contacts.whatsapp){
+    const number=contacts.whatsapp.replace(/[^0-9]/g,"");
+
+    html+=`
+      <a class="contact-link"
+      target="_blank"
+      rel="noopener"
+      href="https://wa.me/${number}">
+      💬 WhatsApp : ${escapeHTML(contacts.whatsapp)}
+      </a>`;
+  }
+
+  if(contacts.telegram){
+    const username=contacts.telegram.replace(/^@/,"");
+
+    html+=`
+      <a class="contact-link"
+      target="_blank"
+      rel="noopener"
+      href="https://t.me/${encodeURIComponent(username)}">
+      ✈️ Telegram : ${escapeHTML(contacts.telegram)}
+      </a>`;
+  }
+
+  if(contacts.website){
+    html+=`
+      <a class="contact-link"
+      target="_blank"
+      rel="noopener"
+      href="${escapeHTML(contacts.website)}">
+      🌐 Site web : ${escapeHTML(contacts.website)}
+      </a>`;
+  }
+
+  if(contacts.other){
+    html+=`
+      <div class="contact-link">
+      📌 Autre : ${escapeHTML(contacts.other)}
+      </div>`;
+  }
+
+  if(!html){
+    html="<p>Aucun contact renseigné.</p>";
+  }
+
+  document.getElementById("contactDetails").innerHTML=`
+    <p style="font-size:12px;color:#b8b9ce;margin-bottom:15px">
+      Voici les moyens de contacter
+      <strong>${escapeHTML(request.author)}</strong>
+      concernant sa demande :
+    </p>
+    ${html}
+  `;
+
+  document.getElementById("contactModal").classList.add("show");
+
+}
+
+
+/* FILTRES */
+
+document.getElementById("searchInput")
+.addEventListener("input",renderRequests);
+
+document.getElementById("categoryFilter")
+.addEventListener("change",renderRequests);
+
+document.getElementById("sortFilter")
+.addEventListener("change",renderRequests);
+
+
+/* FERMETURE MODALES */
+
+document.querySelectorAll(".modal").forEach(modal=>{
+
+  modal.addEventListener("click",function(e){
+    if(e.target===this){
+      this.classList.remove("show");
+    }
+  });
+
+});
+
+
+/* INITIALISATION */
+
+renderRequests();
+
+window.addEventListener("storage",renderRequests);
+
+</script>
+
+</body>
+</html>

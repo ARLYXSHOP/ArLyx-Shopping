@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mes favoris - ARLYX</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
+body{background:#090b14;color:white}
+header{height:65px;padding:0 18px;display:flex;align-items:center;justify-content:space-between;background:#0e1220;border-bottom:1px solid #242a3e}
+.logo{font-size:22px;font-weight:bold;letter-spacing:2px}
+.logo span{color:#9568ff}
+header a{color:white;text-decoration:none;font-size:23px}
+.container{max-width:750px;margin:auto;padding:25px 17px 100px}
+h1{font-size:25px;margin-bottom:8px}
+.subtitle{color:#969caf;font-size:13px;line-height:1.6}
+.summary{margin:23px 0;background:#151a2a;border:1px solid #292f45;border-radius:14px;padding:17px;display:flex;align-items:center;justify-content:space-between}
+.summary strong{font-size:25px;color:#c2a6ff}
+.summary span{font-size:12px;color:#a2a8bb}
+.search{width:100%;height:47px;background:#141a2a;border:1px solid #292f45;border-radius:12px;padding:0 14px;color:white;outline:none;margin-bottom:20px}
+.search:focus{border-color:#9568ff}
+.list{display:flex;flex-direction:column;gap:12px}
+.app-card{background:#121625;border:1px solid #272d42;border-radius:15px;padding:15px}
+.app-top{display:flex;align-items:center;gap:13px}
+.icon{width:58px;height:58px;border-radius:14px;object-fit:cover;background:#28213e}
+.app-info{flex:1;min-width:0}
+.app-name{font-size:15px;font-weight:bold}
+.developer{font-size:11px;color:#969caf;margin-top:5px}
+.category{font-size:10px;color:#a98cff;margin-top:6px}
+.heart{border:0;background:#302044;color:#ff77a9;border-radius:10px;width:39px;height:39px;font-size:20px;cursor:pointer}
+.description{font-size:12px;color:#aab0c1;line-height:1.6;margin:14px 0}
+.footer{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #292f43;padding-top:13px}
+.price{font-size:14px;font-weight:bold;color:#b99aff}
+.view-btn{background:#9568ff;color:white;border:0;border-radius:9px;padding:11px 15px;font-weight:bold;font-size:12px;cursor:pointer}
+.empty{background:#121625;border:1px solid #252b40;border-radius:15px;padding:37px 20px;text-align:center}
+.empty-icon{font-size:40px;margin-bottom:13px}
+.empty h3{font-size:16px;margin-bottom:8px}
+.empty p{font-size:12px;color:#9298aa;line-height:1.7}
+.empty a{display:inline-block;margin-top:17px;color:#b79aff;text-decoration:none;font-size:12px}
+.bottom-nav{position:fixed;bottom:0;left:0;right:0;background:#101525;border-top:1px solid #252b40;display:flex;justify-content:space-around;padding:12px 5px;z-index:5}
+.bottom-nav a{color:#858ca2;text-decoration:none;font-size:11px;text-align:center}
+.bottom-nav a span{display:block;font-size:19px;margin-bottom:4px}
+.bottom-nav a.active{color:#a786ff}
+</style>
+</head>
+
+<body>
+
+<header>
+<a href="menu.html">‹</a>
+<div class="logo">ARLYX<span>.</span></div>
+<a href="wallet.html">◈</a>
+</header>
+
+<main class="container">
+
+<h1>Mes favoris ♡</h1>
+
+<p class="subtitle">
+Retrouvez toutes les applications que vous avez
+enregistrées pour les consulter plus tard.
+</p>
+
+<div class="summary">
+<span>Applications enregistrées</span>
+<strong id="favoriteCount">0</strong>
+</div>
+
+<input
+type="search"
+class="search"
+id="searchInput"
+placeholder="Rechercher un favori..."
+>
+
+<div class="list" id="favoriteList">
+
+<div class="empty">
+<div class="empty-icon">♡</div>
+<h3>Aucun favori pour le moment</h3>
+<p>
+Ajoutez vos applications préférées pour
+les retrouver facilement ici.
+</p>
+<a href="applications.html">Découvrir les applications →</a>
+</div>
+
+</div>
+
+</main>
+
+<nav class="bottom-nav">
+
+<a href="index.html"><span>⌂</span>Accueil</a>
+<a href="applications.html"><span>▦</span>Applications</a>
+<a href="favorites.html" class="active"><span>♡</span>Favoris</a>
+<a href="downloads.html"><span>↓</span>Téléchargements</a>
+<a href="profile.html"><span>♙</span>Profil</a>
+
+</nav>
+
+<script>
+
+let favorites = JSON.parse(
+localStorage.getItem("arlyx_favorites") || "[]"
+);
+
+const list = document.getElementById("favoriteList");
+const search = document.getElementById("searchInput");
+
+function saveFavorites(){
+
+localStorage.setItem(
+"arlyx_favorites",
+JSON.stringify(favorites)
+);
+
+}
+
+function renderFavorites(){
+
+const query = search.value.trim().toLowerCase();
+
+document.getElementById("favoriteCount").textContent =
+favorites.length;
+
+const filtered = favorites.filter(app =>
+
+(app.name || "").toLowerCase().includes(query) ||
+(app.developer || "").toLowerCase().includes(query) ||
+(app.category || "").toLowerCase().includes(query)
+
+);
+
+list.innerHTML = "";
+
+if(filtered.length === 0){
+
+list.innerHTML = `
+<div class="empty">
+<div class="empty-icon">♡</div>
+<h3>${favorites.length ? "Aucun résultat" : "Aucun favori pour le moment"}</h3>
+<p>
+${favorites.length
+? "Essayez une autre recherche."
+: "Les applications ajoutées à vos favoris apparaîtront ici."}
+</p>
+<a href="applications.html">Découvrir les applications →</a>
+</div>
+`;
+
+return;
+
+}
+
+filtered.forEach(app => {
+
+const card = document.createElement("article");
+card.className = "app-card";
+
+const top = document.createElement("div");
+top.className = "app-top";
+
+const icon = document.createElement("img");
+icon.className = "icon";
+icon.src = app.icon || "";
+icon.alt = "";
+
+const info = document.createElement("div");
+info.className = "app-info";
+
+const name = document.createElement("div");
+name.className = "app-name";
+name.textContent = app.name || "Application";
+
+const developer = document.createElement("div");
+developer.className = "developer";
+developer.textContent = app.developer || "Développeur ARLYX";
+
+const category = document.createElement("div");
+category.className = "category";
+category.textContent = app.category || "Autres";
+
+info.append(name, developer, category);
+
+const heart = document.createElement("button");
+heart.className = "heart";
+heart.textContent = "♥";
+heart.title = "Retirer des favoris";
+
+heart.onclick = () => {
+
+favorites = favorites.filter(item =>
+String(item.id) !== String(app.id)
+);
+
+saveFavorites();
+renderFavorites();
+
+};
+
+top.append(icon, info, heart);
+
+const description = document.createElement("div");
+description.className = "description";
+description.textContent =
+app.description || "Application disponible sur ARLYX.";
+
+const footer = document.createElement("div");
+footer.className = "footer";
+
+const price = document.createElement("div");
+price.className = "price";
+price.textContent = "$" + Number(app.price || 0).toFixed(2);
+
+const view = document.createElement("button");
+view.className = "view-btn";
+view.textContent = "Voir l'application";
+
+view.onclick = () => {
+
+window.location.href =
+"application-details.html?id=" +
+encodeURIComponent(app.id);
+
+};
+
+footer.append(price, view);
+card.append(top, description, footer);
+list.appendChild(card);
+
+});
+
+}
+
+search.addEventListener("input", renderFavorites);
+
+renderFavorites();
+
+</script>
+
+</body>
+</html>

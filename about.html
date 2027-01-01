@@ -1,0 +1,237 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>À propos — ARLYX</title>
+<style>
+:root{
+--bg:#0b0b14;
+--card:#151522;
+--card2:#1d1c2d;
+--text:#f5f4ff;
+--muted:#9291a7;
+--primary:#9865ff;
+--border:#29283b;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+background:var(--bg);
+color:var(--text);
+font-family:Arial,sans-serif;
+min-height:100vh;
+}
+header{
+height:68px;
+padding:0 20px;
+background:#10101b;
+border-bottom:1px solid var(--border);
+display:flex;
+align-items:center;
+justify-content:space-between;
+}
+.logo{font-size:24px;font-weight:900;letter-spacing:2px}
+.logo span{color:var(--primary)}
+.back{
+color:white;
+text-decoration:none;
+background:var(--card2);
+padding:11px 15px;
+border-radius:11px;
+font-size:13px;
+}
+.container{
+max-width:850px;
+margin:30px auto;
+padding:0 16px 50px;
+}
+.hero{
+position:relative;
+overflow:hidden;
+text-align:center;
+padding:45px 20px;
+border:1px solid #49336d;
+border-radius:22px;
+background:radial-gradient(circle at 50% 0%,#53338b55,transparent 60%),linear-gradient(135deg,#211735,#11111e);
+}
+.hero-logo{
+width:82px;height:82px;
+margin:0 auto 20px;
+display:grid;place-items:center;
+border-radius:25px;
+background:linear-gradient(135deg,#a16cff,#5430b8);
+font-size:35px;
+font-weight:900;
+box-shadow:0 0 35px #9865ff44;
+}
+.hero h1{font-size:32px;letter-spacing:3px}
+.hero h1 span{color:var(--primary)}
+.hero p{
+max-width:500px;
+margin:13px auto 0;
+color:#bcb2d1;
+font-size:14px;
+line-height:1.7;
+}
+.tag{
+display:inline-block;
+margin-top:20px;
+padding:8px 13px;
+border:1px solid #67469a;
+border-radius:30px;
+color:#d4baff;
+font-size:11px;
+}
+h2{font-size:19px;margin:27px 0 13px}
+.card{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:16px;
+padding:20px;
+margin-bottom:13px;
+}
+.card h3{font-size:15px;margin-bottom:10px}
+.card p{
+font-size:13px;
+color:var(--muted);
+line-height:1.8;
+}
+.values{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:12px;
+}
+.value{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:15px;
+padding:18px;
+}
+.value .icon{font-size:25px;margin-bottom:12px}
+.value strong{font-size:13px;display:block;margin-bottom:7px}
+.value p{font-size:11px;color:var(--muted);line-height:1.6}
+.steps{display:grid;gap:10px}
+.step{
+display:flex;align-items:center;gap:13px;
+background:var(--card);
+border:1px solid var(--border);
+padding:15px;
+border-radius:13px;
+}
+.number{
+width:34px;height:34px;
+border-radius:11px;
+background:#302044;
+color:#c7a7ff;
+display:grid;place-items:center;
+font-weight:bold;
+flex-shrink:0;
+}
+.step strong{font-size:13px;display:block;margin-bottom:4px}
+.step small{font-size:11px;color:var(--muted);line-height:1.5}
+.footer{
+margin-top:28px;
+padding:24px 15px;
+text-align:center;
+border-top:1px solid var(--border);
+}
+.footer strong{font-size:16px;letter-spacing:2px}
+.footer p{font-size:11px;color:var(--muted);margin-top:9px}
+.links{
+display:flex;justify-content:center;
+gap:17px;flex-wrap:wrap;margin-top:16px;
+}
+.links a{font-size:12px;color:#bda1ff;text-decoration:none}
+@media(max-width:550px){
+.container{margin:20px auto}
+.hero{padding:35px 15px}
+.hero h1{font-size:27px}
+.values{grid-template-columns:1fr 1fr}
+.card{padding:16px}
+.value{padding:14px}
+}
+</style>
+</head>
+<body><header>
+<div class="logo">ARLY<span>YX</span></div>
+<a href="menu.html" class="back">← Menu</a>
+</header><main class="container"><section class="hero">
+<div class="hero-logo">A</div>
+<h1>ARL<span>YX</span></h1>
+<p>
+Un espace numérique dédié aux applications,
+aux créateurs indépendants et aux personnes
+qui recherchent de nouvelles solutions digitales.
+</p>
+<div class="tag">INDEPENDENT DIGITAL MARKETPLACE</div>
+</section><h2>Notre vision</h2>
+<section class="card">
+<h3>Donner plus de possibilités au monde numérique.</h3>
+<p>
+ARLYX a pour ambition de créer un environnement dans lequel
+les développeurs indépendants peuvent présenter et commercialiser
+leurs applications, tandis que les utilisateurs peuvent découvrir
+et acheter des outils numériques adaptés à leurs besoins.
+</p>
+</section><h2>Ce que propose ARLYX</h2>
+<div class="values"><div class="value">
+<div class="icon">📱</div>
+<strong>Applications numériques</strong>
+<p>Découvrir des applications pour différentes plateformes et différents usages.</p>
+</div><div class="value">
+<div class="icon">💻</div>
+<strong>Espace développeur</strong>
+<p>Permettre aux créateurs de présenter et vendre leurs réalisations.</p>
+</div><div class="value">
+<div class="icon">💎</div>
+<strong>Wallet intégré</strong>
+<p>Un système de solde destiné aux achats et à la gestion des revenus.</p>
+</div><div class="value">
+<div class="icon">🛡️</div>
+<strong>Confiance et protection</strong>
+<p>Prévoir une modération des publications et une meilleure protection des utilisateurs.</p>
+</div></div><h2>Comment fonctionne ARLYX ?</h2>
+<div class="steps"><div class="step">
+<div class="number">01</div>
+<div>
+<strong>Créer un compte</strong>
+<small>Rejoindre la plateforme et accéder à son espace personnel.</small>
+</div>
+</div><div class="step">
+<div class="number">02</div>
+<div>
+<strong>Découvrir les applications</strong>
+<small>Explorer le catalogue et consulter les informations des applications.</small>
+</div>
+</div><div class="step">
+<div class="number">03</div>
+<div>
+<strong>Acheter ou publier</strong>
+<small>Les utilisateurs achètent des applications et les développeurs peuvent proposer leurs créations.</small>
+</div>
+</div><div class="step">
+<div class="number">04</div>
+<div>
+<strong>Gérer son activité</strong>
+<small>Retrouver ses téléchargements, ses achats et ses revenus dans les espaces correspondants.</small>
+</div>
+</div></div><h2>Nos engagements</h2>
+<section class="card">
+<h3>Une marketplace organisée et transparente.</h3>
+<p>
+Nous souhaitons favoriser les créations originales, proposer
+des informations claires sur les produits et établir des règles
+de publication et de transaction compréhensibles.
+La sécurité, la transparence et le respect des créateurs
+font partie des principes de conception d'ARLYX.
+</p>
+</section><section class="footer">
+<strong>ARLYX</strong>
+<p>Une nouvelle manière de découvrir et commercialiser le numérique.</p><div class="links">
+<a href="help.html">Centre d'aide</a>
+<a href="settings.html">Paramètres</a>
+<a href="menu.html">Menu principal</a>
+</div><p style="margin-top:22px">© <span id="year"></span> ARLYX. Tous droits réservés.</p>
+</section></main><script>
+document.getElementById("year").textContent=new Date().getFullYear();
+</script></body>
+</html>

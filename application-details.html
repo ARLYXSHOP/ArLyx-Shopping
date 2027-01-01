@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Application - ARLYX</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
+body{background:#090b14;color:white}
+header{height:65px;padding:0 18px;display:flex;align-items:center;justify-content:space-between;background:#0e1220;border-bottom:1px solid #22283b}
+header a{color:white;text-decoration:none;font-size:23px}
+.logo{font-size:22px;font-weight:bold;letter-spacing:2px}
+.logo span{color:#9568ff}
+.container{max-width:750px;margin:auto;padding:23px 17px 50px}
+.app-header{display:flex;gap:17px;align-items:center}
+.icon{width:95px;height:95px;border-radius:22px;background:#24203d;object-fit:cover}
+.app-name{font-size:23px;font-weight:bold;margin-bottom:8px}
+.developer{font-size:13px;color:#a58aff;margin-bottom:7px}
+.category{font-size:11px;color:#9298aa}
+.stats{display:flex;justify-content:space-around;margin:25px 0;padding:18px 5px;background:#121625;border:1px solid #252b40;border-radius:14px}
+.stat{text-align:center}
+.stat strong{display:block;font-size:14px;margin-bottom:6px}
+.stat span{font-size:10px;color:#9298aa}
+.price-box{background:linear-gradient(135deg,#28204c,#151a2d);border:1px solid #493b73;border-radius:16px;padding:20px;margin-bottom:25px}
+.price{font-size:27px;font-weight:bold;color:#c3a7ff;margin-bottom:7px}
+.price-note{font-size:12px;color:#aaaec0}
+.buy-btn{width:100%;padding:15px;margin-top:18px;border:0;border-radius:11px;background:#9568ff;color:white;font-size:15px;font-weight:bold;cursor:pointer}
+.buy-btn:disabled{opacity:.5;cursor:not-allowed}
+.section{margin-top:29px}
+.section h2{font-size:17px;margin-bottom:13px}
+.description{font-size:13px;line-height:1.8;color:#b0b5c6;white-space:pre-line}
+.screenshots{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px}
+.screenshot{width:190px;height:310px;flex-shrink:0;border-radius:13px;object-fit:cover;background:#181d2e}
+.details{background:#121625;border:1px solid #252b40;border-radius:14px;padding:15px}
+.detail-row{display:flex;justify-content:space-between;gap:15px;padding:12px 0;border-bottom:1px solid #252b40;font-size:12px}
+.detail-row:last-child{border:0}
+.detail-row span{color:#969caf}
+.detail-row strong{text-align:right}
+.developer-box{display:flex;align-items:center;gap:13px;background:#121625;border:1px solid #252b40;padding:15px;border-radius:14px}
+.dev-avatar{width:48px;height:48px;border-radius:50%;background:#35245d;display:grid;place-items:center;font-size:22px}
+.dev-name{font-size:14px;font-weight:bold}
+.dev-label{font-size:11px;color:#9298aa;margin-top:5px}
+.reviews{display:flex;flex-direction:column;gap:10px}
+.review{background:#121625;border:1px solid #252b40;border-radius:12px;padding:15px}
+.review strong{font-size:13px}
+.review p{font-size:12px;color:#aeb3c5;line-height:1.6;margin-top:8px}
+.empty{background:#121625;border-radius:12px;padding:22px;text-align:center;color:#969caf;font-size:12px}
+.modal-bg{position:fixed;inset:0;background:#000c;display:none;align-items:center;justify-content:center;padding:18px;z-index:10}
+.modal{width:100%;max-width:390px;background:#151a2b;border:1px solid #343a52;border-radius:18px;padding:22px}
+.modal h2{font-size:19px;margin-bottom:10px}
+.modal p{font-size:12px;color:#a8aec0;line-height:1.6;margin-bottom:18px}
+.modal button{width:100%;padding:14px;border:0;border-radius:10px;background:#9568ff;color:white;font-weight:bold;margin-top:10px;cursor:pointer}
+.modal .cancel{background:#292f43}
+.notice{background:#20243a;padding:12px;border-radius:10px;font-size:11px;color:#b7bbca;line-height:1.5;margin:14px 0}
+</style>
+</head>
+
+<body>
+
+<header>
+<a href="applications.html">‹</a>
+<div class="logo">ARLYX<span>.</span></div>
+<a href="wallet.html">◈</a>
+</header>
+
+<main class="container">
+
+<div class="app-header">
+<img class="icon" id="appIcon" src="" alt="Application">
+<div>
+<div class="app-name" id="appName">Application</div>
+<div class="developer" id="developerName">Développeur</div>
+<div class="category" id="appCategory">Catégorie</div>
+</div>
+</div>
+
+<div class="stats">
+<div class="stat">
+<strong id="appRating">—</strong>
+<span>Note</span>
+</div>
+<div class="stat">
+<strong id="appVersion">—</strong>
+<span>Version</span>
+</div>
+<div class="stat">
+<strong id="appPlatform">—</strong>
+<span>Plateforme</span>
+</div>
+</div>
+
+<div class="price-box">
+<div class="price" id="appPrice">Prix indisponible</div>
+<div class="price-note">Paiement sécurisé avec votre portefeuille ARLYX</div>
+<button class="buy-btn" id="buyButton" onclick="openPurchase()">
+Acheter l'application
+</button>
+</div>
+
+<section class="section">
+<h2>À propos de cette application</h2>
+<div class="description" id="appDescription">
+Description non disponible.
+</div>
+</section>
+
+<section class="section">
+<h2>Captures d'écran</h2>
+<div class="screenshots" id="screenshots">
+<div class="empty">Aucune capture disponible.</div>
+</div>
+</section>
+
+<section class="section">
+<h2>Informations</h2>
+<div class="details">
+<div class="detail-row">
+<span>Nom</span>
+<strong id="detailName">—</strong>
+</div>
+<div class="detail-row">
+<span>Version</span>
+<strong id="detailVersion">—</strong>
+</div>
+<div class="detail-row">
+<span>Plateforme</span>
+<strong id="detailPlatform">—</strong>
+</div>
+<div class="detail-row">
+<span>Catégorie</span>
+<strong id="detailCategory">—</strong>
+</div>
+<div class="detail-row">
+<span>Licence</span>
+<strong id="detailLicense">—</strong>
+</div>
+</div>
+</section>
+
+<section class="section">
+<h2>Développeur</h2>
+<div class="developer-box">
+<div class="dev-avatar">👨‍💻</div>
+<div>
+<div class="dev-name" id="devProfileName">Développeur ARLYX</div>
+<div class="dev-label">Créateur de cette application</div>
+</div>
+</div>
+</section>
+
+<section class="section">
+<h2>Avis des utilisateurs</h2>
+<div class="reviews" id="reviews">
+<div class="empty">Aucun avis pour le moment.</div>
+</div>
+</section>
+
+</main>
+
+<div class="modal-bg" id="purchaseModal">
+<div class="modal">
+<h2>Confirmer votre achat</h2>
+<p id="purchaseDescription"></p>
+
+<div class="notice">
+Le montant sera déduit de votre portefeuille ARLYX.
+Votre achat vous donnera accès au téléchargement
+selon les conditions de licence.
+</div>
+
+<button onclick="confirmPurchase()">Confirmer l'achat</button>
+<button class="cancel" onclick="closePurchase()">Annuler</button>
+</div>
+</div>
+
+<script>
+
+const params = new URLSearchParams(location.search);
+const appId = params.get("id");
+
+/*
+Catalogue de démonstration.
+Les vraies données seront fournies par le serveur ARLYX.
+*/
+
+const applications = JSON.parse(
+localStorage.getItem("arlyx_published_apps") || "[]"
+);
+
+const app = applications.find(item =>
+String(item.id) === String(appId)
+);
+
+const byId = id => document.getElementById(id);
+
+if(!app){
+
+byId("appName").textContent = "Application introuvable";
+byId("appDescription").textContent =
+"Cette application n'est pas disponible ou n'existe plus.";
+
+byId("buyButton").disabled = true;
+byId("buyButton").textContent = "Indisponible";
+
+}else{
+
+byId("appName").textContent = app.name || "Application";
+byId("developerName").textContent = app.developer || "Développeur ARLYX";
+byId("appCategory").textContent = app.category || "Autres";
+byId("appPrice").textContent = "$" + Number(app.price).toFixed(2);
+byId("appDescription").textContent = app.description || "Aucune description.";
+byId("appVersion").textContent = app.version || "—";
+byId("appPlatform").textContent = app.platform || "—";
+byId("appRating").textContent = app.rating || "Nouveau";
+
+byId("appIcon").src = app.icon || "";
+byId("detailName").textContent = app.name || "—";
+byId("detailVersion").textContent = app.version || "—";
+byId("detailPlatform").textContent = app.platform || "—";
+byId("detailCategory").textContent = app.category || "—";
+byId("detailLicense").textContent = app.license || "Licence personnelle";
+byId("devProfileName").textContent = app.developer || "Développeur ARLYX";
+
+if(Array.isArray(app.screenshots) && app.screenshots.length){
+
+byId("screenshots").innerHTML = "";
+
+app.screenshots.forEach(src => {
+const img = document.createElement("img");
+img.className = "screenshot";
+img.src = src;
+img.alt = "Capture d'écran";
+byId("screenshots").appendChild(img);
+});
+
+}
+
+if(Array.isArray(app.reviews) && app.reviews.length){
+
+byId("reviews").innerHTML = "";
+
+app.reviews.forEach(review => {
+
+const div = document.createElement("div");
+div.className = "review";
+
+const name = document.createElement("strong");
+name.textContent = review.name || "Utilisateur";
+
+const comment = document.createElement("p");
+comment.textContent = review.comment || "";
+
+div.append(name, comment);
+byId("reviews").appendChild(div);
+
+});
+
+}
+
+}
+
+function openPurchase(){
+
+if(!app) return;
+
+byId("purchaseDescription").textContent =
+"Vous allez acheter " + app.name +
+" pour $" + Number(app.price).toFixed(2) + ".";
+
+byId("purchaseModal").style.display = "flex";
+
+}
+
+function closePurchase(){
+byId("purchaseModal").style.display = "none";
+}
+
+function confirmPurchase(){
+
+alert(
+"Le paiement n'est pas encore connecté. " +
+"Votre portefeuille ARLYX doit être relié au serveur " +
+"avant de pouvoir effectuer un véritable achat."
+);
+
+closePurchase();
+
+}
+
+</script>
+
+</body>
+</html>
