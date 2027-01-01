@@ -165,6 +165,7 @@ main{
   font-size:17px;
   flex-shrink:0;
 }
+.post-card{background:var(--card2);border:1px solid var(--border);border-radius:14px;padding:14px;margin-bottom:13px}.post-card p{font-size:13px;line-height:1.6;color:#d2d4e2;white-space:pre-wrap}.post-gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:7px;margin-top:10px}.post-gallery img{width:100%;height:190px;object-fit:cover;border-radius:10px}
 .apps-grid{
   display:grid;
   grid-template-columns:repeat(3,1fr);
@@ -266,6 +267,11 @@ main{
   <section class="section">
     <h2 class="section-title">Mes applications</h2>
     <div class="apps-grid" id="appsGrid"></div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Publications</h2>
+    <div id="creatorPosts"><div class="empty">Aucune publication pour le moment.</div></div>
   </section>
 
   <section class="section">
@@ -375,6 +381,7 @@ function displayProfile(){
   }
 
   displayApps();
+  displayPosts();
   displayContacts(p);
 }
 
@@ -407,6 +414,18 @@ function displayApps(){
         <div class="app-category">${safe(app.category || "Application")}</div>
         <div class="app-price">${price.toFixed(2)} USD</div>
       </a>`;
+  }).join("");
+}
+
+
+function displayPosts(){
+  let posts=[];
+  try{posts=JSON.parse(localStorage.getItem("arlyx_creator_posts")||"[]")}catch(e){}
+  const box=document.getElementById("creatorPosts");
+  if(!posts.length){box.innerHTML='<div class="empty">Aucune publication pour le moment.</div>';return;}
+  box.innerHTML=posts.map(post=>{
+    const gallery=(post.images||[]).map(src=>'<img src="'+safe(src)+'" alt="Image de publication" loading="lazy">').join("");
+    return '<article class="post-card"><p>'+safe(post.caption||"")+'</p><div class="post-gallery">'+gallery+'</div><div class="username" style="margin-top:9px">'+new Date(post.createdAt).toLocaleDateString("fr-FR")+'</div></article>';
   }).join("");
 }
 
