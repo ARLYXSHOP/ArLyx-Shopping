@@ -578,8 +578,8 @@ footer{
     <h1>Les clients recherchent.<br>Les créateurs réalisent.</h1>
 
     <p>
-      Tu as besoin d'une application, d'un logiciel ou d'un outil particulier ?
-      Publie ta demande et laisse les créateurs ARLYX te proposer leurs solutions.
+      Explique simplement ce dont tu as besoin. Les créateurs intéressés
+      pourront te proposer une solution. Cela ne prend qu'une minute.
     </p>
 
     <div class="hero-actions">
@@ -679,7 +679,7 @@ footer{
   <div class="modal-content">
 
     <div class="modal-head">
-      <h2>Publier une demande</h2>
+      <h2>Que recherches-tu ?</h2>
       <button class="close" onclick="closeModal()">×</button>
     </div>
 
@@ -697,22 +697,25 @@ footer{
       </div>
 
       <div class="form-group">
-        <label>Description détaillée *</label>
+        <label>Décris simplement ce dont tu as besoin *</label>
         <textarea
           id="requestDescription"
           maxlength="3000"
-          placeholder="Explique précisément ce que tu recherches, les fonctionnalités nécessaires et tes attentes..."
+          placeholder="Ex : Je cherche une application Android pour gérer mes dépenses. J'aimerais pouvoir ajouter mes achats et voir le total du mois."
           required
         ></textarea>
       </div>
 
+      <details class="optional-details">
+        <summary>Ajouter des précisions (facultatif)</summary>
+
       <div class="form-row">
 
         <div class="form-group">
-          <label>Catégorie *</label>
+          <label>Catégorie</label>
 
-          <select id="requestCategory" required>
-            <option value="">Choisir</option>
+          <select id="requestCategory">
+            <option value="Autres" selected>Choix automatique (Autres)</option>
             <option>Productivité</option>
             <option>Jeux</option>
             <option>Éducation</option>
@@ -780,8 +783,8 @@ footer{
         <h3>📞 Tes moyens de contact</h3>
 
         <p>
-          Permets aux créateurs intéressés de te contacter directement.
-          Tu peux renseigner plusieurs moyens de contact.
+          Pas obligatoire. Tu pourras échanger avec les créateurs dans ARLYX.
+          Ajoute un contact externe seulement si tu le souhaites.
         </p>
 
         <div class="contact-grid">
@@ -843,15 +846,15 @@ footer{
         </div>
 
         <div class="form-note">
-          Au moins un moyen de contact est nécessaire.
-          Les coordonnées renseignées seront visibles aux personnes
-          consultant ta demande dans cette version de démonstration.
+          Ces coordonnées seront visibles aux personnes autorisées à consulter
+          ta demande. Ne renseigne que les informations que tu acceptes de partager.
         </div>
 
       </div>
+      </details>
 
       <button type="submit" class="submit-btn">
-        Publier ma demande →
+        Publier ma demande gratuitement →
       </button>
 
     </form>
@@ -980,13 +983,6 @@ document.getElementById("requestForm")
     other:document.getElementById("contactOther").value.trim()
   };
 
-  const hasContact=Object.values(contacts).some(value=>value);
-
-  if(!hasContact){
-    alert("Ajoute au moins un moyen de contact.");
-    return;
-  }
-
   const budgetValue=document.getElementById("requestBudget").value;
 
   const request={
@@ -1016,7 +1012,7 @@ document.getElementById("requestForm")
 
   renderRequests();
 
-  alert("Ta demande a été enregistrée localement.");
+  alert("Ta demande a été enregistrée sur cet appareil. La publication partagée sera disponible après connexion au compte ARLYX.");
 
 });
 
