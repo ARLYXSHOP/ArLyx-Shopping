@@ -119,7 +119,7 @@ body {
     overflow: hidden;
 }
 
-.avatar img {
+.avatar{cursor:pointer}.avatar img {
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -327,7 +327,7 @@ button {
             <div class="avatar-area">
 
                 <div class="avatar-wrapper">
-                    <div class="avatar" id="avatar">A</div>
+                    <button type="button" class="avatar" id="avatar" aria-label="Agrandir la photo de profil">A</button>
                 </div>
 
                 <label class="photo-button" for="photoInput">
@@ -445,7 +445,7 @@ button {
 
     </main>
 
-    <footer class="footer">
+    <div id="photoViewer" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:99;align-items:center;justify-content:center;padding:20px" role="dialog" aria-modal="true" aria-label="Photo de profil agrandie"><button type="button" id="closePhoto" style="position:absolute;top:18px;right:20px;background:#292c40;color:white;border:0;border-radius:50%;width:44px;height:44px;font-size:25px">×</button><img id="largePhoto" alt="Photo de profil agrandie" style="max-width:95vw;max-height:88vh;object-fit:contain;border-radius:14px"></div>\n\n    <footer class="footer">
         © 2026 ARLYX — Tous droits réservés.
     </footer>
 
@@ -461,7 +461,7 @@ $("memberDate").textContent =
         year: "numeric"
     }).format(new Date());
 
-function updatePreview() {
+let currentPhoto = "";\n\nfunction updatePreview() {
     const first = $("firstName").value.trim();
     const last = $("lastName").value.trim();
     const username = $("username").value.trim();
@@ -531,7 +531,7 @@ $("profileForm").addEventListener("reset", () => {
     setTimeout(updatePreview, 0);
 });
 
-$("logout").addEventListener("click", () => {
+function loadSavedProfile() {\n    let p = {};\n    try { p = JSON.parse(localStorage.getItem("arlyx_developer_profile") || localStorage.getItem("arlyx_user_profile") || "{}"); } catch(e) {}\n    ["firstName","lastName","username","email","birthDate","country","bio"].forEach(id => { if (p[id] !== undefined) $(id).value = p[id]; });\n    currentPhoto = p.avatar || p.avatarUrl || "";\n    updatePreview();\n}\n\n$("avatar").addEventListener("click", () => {\n    if (!currentPhoto) return;\n    $("largePhoto").src = currentPhoto;\n    $("photoViewer").style.display = "flex";\n});\n$("closePhoto").addEventListener("click", () => $("photoViewer").style.display = "none");\n$("photoViewer").addEventListener("click", e => { if (e.target === $("photoViewer")) $("photoViewer").style.display = "none"; });\nloadSavedProfile();\n\n$("logout").addEventListener("click", () => {
     if (confirm("Voulez-vous vraiment vous déconnecter ?")) {
         window.location.href = "login.html";
     }
