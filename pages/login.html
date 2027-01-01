@@ -332,9 +332,7 @@ body {
             Se connecter
         </button>
 
-        <p class="message" id="message">
-            La connexion n'est pas encore configurée.
-        </p>
+        <p class="message" id="message" role="status" aria-live="polite"></p>
 
     </form>
 
@@ -354,20 +352,33 @@ body {
 <script>
 const password = document.getElementById("password");
 const toggle = document.getElementById("togglePassword");
-
 toggle.addEventListener("click", () => {
-    const hidden = password.type === "password";
-
-    password.type = hidden ? "text" : "password";
-    toggle.textContent = hidden ? "Masquer" : "Afficher";
-});
-
-document.getElementById("loginForm").addEventListener("submit", (e) => {
-    e.preventDefault();
-
-    document.getElementById("message").style.display = "block";
+  const hidden = password.type === "password";
+  password.type = hidden ? "text" : "password";
+  toggle.textContent = hidden ? "Masquer" : "Afficher";
 });
 </script>
-
+<script type="module">
+import { supabase, showAuthMessage } from "../assets/js/arlyx-supabase.js";
+const form = document.getElementById("loginForm");
+const message = document.getElementById("message");
+const params = new URLSearchParams(location.search);
+if (params.has("confirmed")) showAuthMessage(message, "Adresse e-mail confirmée. Vous pouvez vous connecter.", true);
+form.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const button = form.querySelector("button[type=submit]");
+  button.disabled = true; button.textContent = "Connexion…";
+  try {
+    const { error } = await supabase.auth.signInWithPassword({ email: document.getElementById("email").value.trim(), password: password.value });
+    if (error) throw error;
+    const next = params.get("next");
+    location.href = next && next.startsWith("/ArLyx-Shopping/pages/") ? next : "profile.html";
+  } catch (error) {
+    showAuthMessage(message, error.message || "Connexion impossible. Vérifiez vos identifiants.");
+  } finally {
+    button.disabled = false; button.textContent = "Se connecter";
+  }
+});
+</script>
 </body>
 </html>o
