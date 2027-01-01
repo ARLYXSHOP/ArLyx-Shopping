@@ -348,5 +348,27 @@ alert("La déconnexion réelle sera disponible après l'intégration de l'authen
 }
 
 loadSettings();
-</script></body>
+</script><script type="module">
+import {supabase} from "../assets/js/arlyx-supabase.js";
+let currentUser=null;
+async function syncSettingsRole(){
+ const {data:{session}}=await supabase.auth.getSession();
+ if(!session){return;}
+ currentUser=session.user;
+ const {data:p}=await supabase.from("arlyx_member_profiles").select("account_role").eq("user_id",session.user.id).maybeSingle();
+ if(p){settings.accountRole=p.account_role;localStorage.setItem("arlyx_account_role",p.account_role);updateRoleUI();}
+}
+document.getElementById("roleToggle").addEventListener("click",async()=>{
+ if(!currentUser)return;
+ const role=settings.accountRole;
+ const {error}=await supabase.from("arlyx_member_profiles").upsert({user_id:currentUser.id,account_role:role,display_name:currentUser.user_metadata?.display_name||currentUser.email?.split("@")[0]||"Membre ARLYX"},{onConflict:"user_id"});
+ if(error){document.getElementById("toast").textContent="Impossible de synchroniser le type de profil.";document.getElementById("toast").style.display="block";console.error(error);}
+});
+document.querySelector('.action.danger').addEventListener("click",async event=>{
+ event.preventDefault();
+ if(confirm("Veux-tu vraiment te déconnecter ?")){await supabase.auth.signOut();location.href="login.html";}
+});
+syncSettingsRole();
+</script>
+</body>
 </html>
