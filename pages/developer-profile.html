@@ -99,7 +99,7 @@ main{
   overflow:hidden;
   flex-shrink:0;
 }
-.avatar img{width:100%;height:100%;object-fit:cover}
+.avatar{cursor:zoom-in}.avatar img{width:100%;height:100%;object-fit:cover}.post-gallery img{cursor:zoom-in}
 .identity{padding-bottom:8px;min-width:0}
 .identity h1{font-size:24px;margin-bottom:6px;overflow-wrap:anywhere}
 .username{color:var(--muted);font-size:13px}
@@ -505,7 +505,7 @@ function displayContacts(p){
   `).join("");
 }
 
-displayProfile();
+const lightbox=document.getElementById("imageLightbox");\nconst lightboxImage=document.getElementById("lightboxImage");\nfunction openImage(src){if(!src)return;lightboxImage.src=src;lightbox.style.display="flex";}\ndocument.getElementById("closeLightbox").addEventListener("click",()=>{lightbox.style.display="none";lightboxImage.src="";});\nlightbox.addEventListener("click",e=>{if(e.target===lightbox){lightbox.style.display="none";lightboxImage.src="";}});\ndocument.addEventListener("click",e=>{const img=e.target.closest("#avatar img,.post-gallery img");if(img)openImage(img.src);});\ndocument.addEventListener("keydown",e=>{if(e.key==="Escape"){lightbox.style.display="none";lightboxImage.src="";}});\ndisplayProfile();
 </script>
 
 </body>
