@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b14">
+<title>Administration | ARLYX</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<style>
+:root{--bg:#090b14;--panel:#121727;--panel2:#171e31;--line:#252e45;--text:#f5f7ff;--muted:#929db6;--purple:#9870ff;--blue:#4c9dff;--green:#48d6a0;--amber:#ffc46b;--red:#ff7189}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#1c1740 0,transparent 32%),var(--bg);color:var(--text);font:14px/1.5 Inter,Arial,sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}.shell{display:grid;grid-template-columns:250px minmax(0,1fr);min-height:100vh}.side{background:#0d1220;border-right:1px solid var(--line);padding:23px 15px;position:sticky;top:0;height:100vh;overflow:auto}.brand{font-size:23px;font-weight:900;letter-spacing:3px;background:linear-gradient(90deg,#b08aff,#62b5ff);color:transparent;background-clip:text;padding:0 12px 23px}.brand small{display:block;color:#7f8aa5;font-size:9px;letter-spacing:2px;margin-top:2px}.nav-label{font-size:10px;color:#69758f;text-transform:uppercase;letter-spacing:1.5px;padding:17px 12px 7px}.nav button{width:100%;border:0;background:transparent;color:#aeb8ce;text-align:left;padding:11px 12px;border-radius:10px;cursor:pointer;display:flex;gap:11px;align-items:center}.nav button:hover,.nav button.active{background:#20213c;color:#fff}.nav button.active{box-shadow:inset 3px 0 var(--purple)}.main{min-width:0;padding:25px clamp(16px,3vw,42px) 50px;max-width:1600px;width:100%;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:25px}.eyebrow{color:#9d8bff;font-size:10px;text-transform:uppercase;letter-spacing:2px}.top h1{font-size:clamp(22px,3vw,30px);margin:3px 0}.top p{color:var(--muted);margin:0;font-size:12px}.top-actions{display:flex;align-items:center;gap:10px}.pill{border:1px solid var(--line);border-radius:30px;padding:8px 12px;color:#aeb8ce;font-size:11px}.status-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--amber);margin-right:7px}.btn{border:1px solid var(--line);background:var(--panel2);color:white;border-radius:10px;padding:10px 13px;cursor:pointer}.btn:hover{border-color:var(--purple)}.btn.primary{background:linear-gradient(110deg,#7955e8,#347cdb);border:0}.notice{padding:14px 16px;border:1px solid #6a4d2c;background:#2b2118;border-radius:13px;color:#ffe0b4;margin-bottom:20px;font-size:12px}.notice strong{display:block;margin-bottom:3px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.card{background:linear-gradient(145deg,#151b2d,#111626);border:1px solid var(--line);border-radius:15px;padding:17px;min-width:0}.metric-top{display:flex;justify-content:space-between;color:var(--muted);font-size:11px}.metric-icon{width:33px;height:33px;border-radius:10px;background:#292345;display:grid;place-items:center;font-size:16px}.metric strong{display:block;font-size:25px;margin-top:13px}.metric small{color:#77839d;font-size:10px}.section{margin-top:25px}.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.section-head h2{font-size:16px;margin:0}.section-head p{color:var(--muted);font-size:11px;margin:3px 0 0}.cols{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}.quick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.quick button{background:#171e30;border:1px solid var(--line);border-radius:12px;padding:14px;text-align:left;color:white;cursor:pointer}.quick button:hover{border-color:var(--purple);transform:translateY(-1px)}.quick b{display:block;margin-bottom:4px}.quick small{color:var(--muted);font-size:10px}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px}table{width:100%;border-collapse:collapse;min-width:520px}th,td{text-align:left;padding:12px 13px;border-bottom:1px solid var(--line);font-size:11px}th{color:#8490aa;background:#111727;font-weight:600}td{color:#c8d0e1}tbody tr:last-child td{border-bottom:0}.empty{padding:25px;text-align:center;color:var(--muted);font-size:12px}.badge{display:inline-block;border-radius:20px;padding:4px 8px;background:#252d40;color:#b8c6dc;font-size:10px}.badge.good{background:#14372f;color:#7de5bf}.badge.warn{background:#3b2b19;color:#ffd18a}.badge.bad{background:#3d202b;color:#ff9aae}.panel{display:none}.panel.active{display:block}.field{width:100%;background:#0e1423;color:white;border:1px solid var(--line);border-radius:10px;padding:11px;outline:none}.field:focus{border-color:var(--purple)}.search{max-width:300px}.muted{color:var(--muted)}.footer-note{margin-top:25px;color:#68748d;font-size:10px}.locked{display:none;margin-top:20px}.locked.show{display:block}.mobile-menu{display:none}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cols{grid-template-columns:1fr}}
+@media(max-width:700px){.shell{display:block}.side{height:auto;position:relative;padding:13px;border-right:0;border-bottom:1px solid var(--line)}.brand{padding:0 8px 10px}.nav{display:flex;overflow:auto;gap:5px}.nav-label{display:none}.nav button{white-space:nowrap;width:auto;padding:9px 11px;font-size:11px}.main{padding:20px 13px 40px}.top{align-items:flex-start}.top-actions{flex-direction:column;align-items:flex-end}.grid{gap:9px}.card{padding:12px}.metric strong{font-size:21px}.quick{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="side">
+  <div class="brand">ARLYX<small>ADMIN CONTROL CENTRE</small></div>
+  <nav class="nav" id="nav">
+    <div class="nav-label">Pilotage</div>
+    <button class="active" data-panel="overview">◫ Vue générale</button>
+    <div class="nav-label">Communauté</div>
+    <button data-panel="users">♙ Clients & créateurs</button>
+    <button data-panel="projects">◇ Projets & litiges</button>
+    <button data-panel="moderation">⚑ Signalements</button>
+    <button data-panel="catalogue">▣ Applications</button>
+    <div class="nav-label">Infrastructure</div>
+    <button data-panel="storage">▤ Stockage</button>
+    <button data-panel="finance">＄ Finances</button>
+    <button data-panel="security">⌑ Sécurité & journal</button>
+    <button data-panel="settings">⚙ Paramètres</button>
+  </nav>
+</aside>
+<main class="main">
+  <header class="top">
+    <div><div class="eyebrow">Espace réservé à l'équipe autorisée</div><h1 id="pageTitle">Vue générale</h1><p>Surveillance et administration de la plateforme ARLYX.</p></div>
+    <div class="top-actions"><span class="pill" id="connection"><i class="status-dot"></i>Vérification d'accès…</span><button class="btn" id="refresh">↻ Actualiser</button></div>
+  </header>
+  <div class="notice" id="setupNotice"><strong>Connexion administrateur non configurée</strong>Cette page refuse l'accès tant que la session Supabase et le rôle administrateur ne sont pas vérifiés. Aucun bouton de modération ne simule une action.</div>
+  <section class="panel active" id="panel-overview">
+    <div class="grid">
+      <article class="card metric"><div class="metric-top"><span>Comptes clients & créateurs</span><span class="metric-icon">♙</span></div><strong id="usersCount">—</strong><small>Comptes enregistrés</small></article>
+      <article class="card metric"><div class="metric-top"><span>Projets actifs</span><span class="metric-icon">◇</span></div><strong id="projectsCount">—</strong><small>En cours de traitement</small></article>
+      <article class="card metric"><div class="metric-top"><span>Signalements ouverts</span><span class="metric-icon">⚑</span></div><strong id="reportsCount">—</strong><small>À examiner</small></article>
+      <article class="card metric"><div class="metric-top"><span>Stockage suivi</span><span class="metric-icon">▤</span></div><strong id="storageCount">—</strong><small>Fournisseurs enregistrés</small></article>
+    </div>
+    <div class="section cols">
+      <article class="card"><div class="section-head"><div><h2>Accès rapides</h2><p>Ouvrir un espace de gestion</p></div></div><div class="quick">
+        <button data-go="users"><b>♙ Utilisateurs</b><small>Examiner les comptes et restrictions</small></button>
+        <button data-go="projects"><b>◇ Projets</b><small>Suivre les collaborations et litiges</small></button>
+        <button data-go="storage"><b>▤ Stockage</b><small>Capacité et état des fournisseurs</small></button>
+        <button data-go="security"><b>⌑ Sécurité</b><small>Journal des actions administratives</small></button>
+      </div></article>
+      <article class="card"><div class="section-head"><div><h2>État de la plateforme</h2><p>Contrôles de disponibilité</p></div></div><div id="healthState" class="empty">En attente de la connexion sécurisée.</div></article>
+    </div>
+    <div class="section card"><div class="section-head"><div><h2>Activité administrative récente</h2><p>Actions consignées dans le journal</p></div><button class="btn" data-go="security">Tout voir</button></div><div id="recentAudit" class="empty">Aucune donnée chargée.</div></div>
+  </section>
+  <section class="panel" id="panel-users"><div class="section-head"><div><h2>Clients et créateurs</h2><p>Recherche et contrôle des comptes.</p></div><input class="field search" id="userSearch" placeholder="Rechercher un compte…"></div><div class="card"><div class="empty">Les profils et les actions de suspension seront affichés après activation des fonctions d'administration côté serveur. Les blocages ne seront jamais effectués depuis le navigateur.</div></div></section>
+  <section class="panel" id="panel-projects"><div class="section-head"><div><h2>Projets & litiges</h2><p>Suivi des étapes, livraisons, validations et différends.</p></div></div><div class="card"><div class="empty">Le module projets attend la migration des projets et les fonctions serveur de modération. Aucun statut de paiement ne sera modifié depuis cette page.</div></div></section>
+  <section class="panel" id="panel-moderation"><div class="section-head"><div><h2>Signalements</h2><p>Examiner les alertes et documenter les décisions.</p></div></div><div class="card"><div class="empty">Aucun flux de signalement connecté pour le moment.</div></div></section>
+  <section class="panel" id="panel-catalogue"><div class="section-head"><div><h2>Applications</h2><p>Modération du catalogue et des publications.</p></div></div><div class="card"><div class="empty">Le catalogue existant sera raccordé aux outils de modération sécurisés dans une prochaine étape.</div></div></section>
+  <section class="panel" id="panel-storage"><div class="section-head"><div><h2>Infrastructure de stockage</h2><p>Fournisseurs, capacité et disponibilité. Les secrets OAuth/API restent côté serveur.</p></div></div><div class="grid"><article class="card metric"><div class="metric-top">Fournisseurs configurés</div><strong id="providerTotal">—</strong><small>Registre ARLYX</small></article><article class="card metric"><div class="metric-top">Espace utilisé</div><strong id="storageUsed">—</strong><small>Selon les relevés disponibles</small></article></div><div class="section card"><div id="providersTable" class="empty">Registre de stockage non chargé.</div></div></section>
+  <section class="panel" id="panel-finance"><div class="section-head"><div><h2>Finances</h2><p>Transactions, commissions et retraits.</p></div></div><div class="notice">Les chiffres financiers seront affichés en lecture seule depuis les registres vérifiés. Aucun paiement, remboursement ou retrait ne sera déclenché depuis cette première version.</div><div class="card empty">Module financier non connecté.</div></section>
+  <section class="panel" id="panel-security"><div class="section-head"><div><h2>Sécurité & journal</h2><p>Historique traçable des actions sensibles.</p></div></div><div class="card"><div id="auditTable" class="empty">Journal non chargé.</div></div></section>
+  <section class="panel" id="panel-settings"><div class="section-head"><div><h2>Paramètres d'administration</h2><p>Configuration de la console et des accès.</p></div></div><div class="card"><p class="muted">L'ajout d'administrateurs doit être effectué par un administrateur existant via une opération contrôlée. Aucun rôle administrateur n'est attribué depuis le navigateur.</p></div></section>
+  <div class="footer-note">ARLYX ADMIN · Accès protégé · Les actions critiques doivent être exécutées et journalisées côté serveur.</div>
+</main>
+</div>
+<script>
+const titles={overview:"Vue générale",users:"Clients & créateurs",projects:"Projets & litiges",moderation:"Signalements",catalogue:"Applications",storage:"Stockage",finance:"Finances",security:"Sécurité & journal",settings:"Paramètres"};
+let supabaseClient=null,authorized=false;
+function showPanel(key){if(!titles[key])return;document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("active",p.id==="panel-"+key));document.querySelectorAll("#nav button[data-panel]").forEach(b=>b.classList.toggle("active",b.dataset.panel===key));document.getElementById("pageTitle").textContent=titles[key];}
+document.querySelectorAll("#nav button[data-panel]").forEach(b=>b.addEventListener("click",()=>showPanel(b.dataset.panel)));
+document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>showPanel(b.dataset.go)));
+function failClosed(message){authorized=false;document.getElementById("connection").innerHTML='<i class="status-dot"></i>Accès non vérifié';document.getElementById("setupNotice").style.display="block";document.getElementById("setupNotice").innerHTML="<strong>Accès administrateur indisponible</strong>"+message;}
+async function init(){
+ const cfg=window.ARLYX_SUPABASE_CONFIG;
+ if(!cfg||!cfg.url||!cfg.anonKey||!window.supabase){failClosed("La configuration publique Supabase manque. Définir ARLYX_SUPABASE_CONFIG dans un fichier de configuration non secret.");return;}
+ try{
+  supabaseClient=window.supabase.createClient(cfg.url,cfg.anonKey);
+  const {data:{user},error:authError}=await supabaseClient.auth.getUser();
+  if(authError||!user){failClosed("Connectez-vous avec votre compte ARLYX autorisé.");return;}
+  const {data:admin,error}=await supabaseClient.from("marketplace_admins").select("user_id").eq("user_id",user.id).maybeSingle();
+  if(error||!admin){failClosed("Ce compte ne possède pas le rôle administrateur enregistré. Accès refusé.");return;}
+  authorized=true;document.getElementById("connection").innerHTML='<i class="status-dot" style="background:var(--green)"></i>Administrateur vérifié';document.getElementById("setupNotice").style.display="none";
+  await loadOverview();
+ }catch(e){failClosed("Impossible de vérifier la session. Réessayez après avoir rétabli la connexion.");}
+}
+async function loadOverview(){
+ if(!authorized||!supabaseClient)return;
+ const count=async(table)=>{const r=await supabaseClient.from(table).select("*",{count:"exact",head:true});if(r.error)throw r.error;return r.count??0;};
+ try{
+  const [users,projects,incidents,providers]=await Promise.all([
+   count("profiles"),count("arlyx_projects"),count("arlyx_admin_incidents"),count("arlyx_storage_providers")
+  ]);
+  document.getElementById("usersCount").textContent=users;document.getElementById("projectsCount").textContent=projects;document.getElementById("reportsCount").textContent=incidents;document.getElementById("storageCount").textContent=providers;document.getElementById("providerTotal").textContent=providers;
+  document.getElementById("healthState").textContent="Session administrateur vérifiée · Données de synthèse accessibles.";
+  const {data:rows,error}=await supabaseClient.from("arlyx_storage_providers").select("display_name,status,capacity_bytes,used_bytes,is_primary").order("created_at");
+  if(!error){document.getElementById("providersTable").innerHTML=renderTable(["Fournisseur","État","Utilisé","Capacité","Principal"],rows.map(x=>[esc(x.display_name),esc(x.status),bytes(x.used_bytes),x.capacity_bytes==null?"Non renseignée":bytes(x.capacity_bytes),x.is_primary?"Oui":"Non"]));let used=rows.reduce((n,x)=>n+(Number(x.used_bytes)||0),0);document.getElementById("storageUsed").textContent=bytes(used);}
+  const {data:audit,error:ae}=await supabaseClient.from("arlyx_admin_audit_log").select("action,target_type,target_id,created_at").order("created_at",{ascending:false}).limit(8);
+  if(!ae){const html=renderTable(["Action","Cible","Identifiant","Date"],audit.map(x=>[esc(x.action),esc(x.target_type),esc(x.target_id||"—"),new Date(x.created_at).toLocaleString("fr-FR")]));document.getElementById("recentAudit").innerHTML=html;document.getElementById("auditTable").innerHTML=html;}
+ }catch(e){document.getElementById("healthState").textContent="Certaines tables d'administration ne sont pas encore disponibles.";}
+}
+function renderTable(headers,rows){if(!rows.length)return '<div class="empty">Aucun élément enregistré.</div>';return '<div class="table-wrap"><table><thead><tr>'+headers.map(h=>'<th>'+h+'</th>').join("")+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>';}
+function esc(v){return String(v??"—").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function bytes(n){if(n==null)return"—";const u=["B","KB","MB","GB","TB"];let v=Number(n)||0,i=0;while(v>=1024&&i<u.length-1){v/=1024;i++;}return v.toFixed(i?1:0)+" "+u[i];}
+document.getElementById("refresh").addEventListener("click",()=>authorized?loadOverview():init());
+init();
+</script>
+</body></html>
