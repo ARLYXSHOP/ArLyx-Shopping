@@ -753,7 +753,8 @@ footer{
 
   </form></main><footer>
   ARLYX © 2026 — Espace développeur
-</footer><script>
+</footer><script src="../assets/js/arlyx-image-optimizer.js"></script>
+<script>
 
 // ELEMENTS
 
@@ -845,26 +846,36 @@ platform.addEventListener("change",updatePlatformField);
 
 // APERÇU DES IMAGES
 
-function previewImages(input,container){
+async function previewImages(input,container){
 
-  input.addEventListener("change",()=>{
+  input.addEventListener("change",async()=>{
 
     container.innerHTML = "";
+    const selected=Array.from(input.files || []);
+    const optimized=[];
 
-    Array.from(input.files || []).forEach(file=>{
+    for(const file of selected){
+      if(!file.type.startsWith("image/")) continue;
+      try{
+        const result=await window.ARLYXMedia.optimizeImage(file,{maxSide:1920,quality:0.82});
+        optimized.push(result);
+        const img=document.createElement("img");
+        const url=URL.createObjectURL(result);
+        img.src=url;
+        img.onload=()=>URL.revokeObjectURL(url);
+        container.appendChild(img);
+      }catch(error){
+        console.warn("Compression image ignorée",error);
+        optimized.push(file);
+      }
+    }
 
-      if(!file.type.startsWith("image/")) return;
-
-      const img = document.createElement("img");
-      const url = URL.createObjectURL(file);
-
-      img.src = url;
-
-      img.onload = () => URL.revokeObjectURL(url);
-
-      container.appendChild(img);
-
-    });
+    // Replace only image inputs; the application package and proof file stay untouched.
+    if(optimized.length){
+      const transfer=new DataTransfer();
+      optimized.forEach(file=>transfer.items.add(file));
+      input.files=transfer.files;
+    }
 
   });
 
