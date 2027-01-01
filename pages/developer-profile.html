@@ -236,9 +236,10 @@ main{
       <div class="identity">
         <h1 id="developerName">Développeur ARLYX</h1>
         <div class="username" id="username">@developer</div>
-        <div class="verified" id="verification">✦ Profil développeur</div>
+        <div class="verified" id="verification">✦ Profil ARLYX</div>
       </div>
     </div>
+    <div style="margin-top:16px"><a id="messageOwner" href="messages.html" style="display:inline-flex;align-items:center;gap:8px;padding:12px 17px;border-radius:11px;background:linear-gradient(110deg,#895cff,#4285ff);color:white;text-decoration:none;font-size:13px;font-weight:bold">💬 Envoyer un message</a></div>
 
     <p class="bio" id="bio">
       Bienvenue sur mon espace développeur ARLYX.
@@ -353,7 +354,11 @@ function displayProfile(){
 
   setText("developerName",fullName);
 
-  setText("username",p.username ? "@"+p.username : "@developer");
+  setText("username",p.username ? "@"+p.username : "@utilisateur");
+  const isCreator=(p.role||localStorage.getItem("arlyx_account_role"))==="creator";
+  setText("verification",isCreator?"✦ Profil créateur":"✦ Profil client");
+  document.getElementById("appCount").parentElement.style.display=isCreator?"":"none";
+  document.getElementById("messageOwner").href="messages.html?recipient="+encodeURIComponent(p.username||p.id||fullName);
 
   setText("bio",textValue(p.bio) ||
     "Bienvenue sur mon espace développeur ARLYX.");
