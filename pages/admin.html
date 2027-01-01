@@ -23,6 +23,7 @@
     <div class="nav-label">Communauté</div>
     <button data-panel="users">♙ Clients & créateurs</button>
     <button data-panel="projects">◇ Projets & litiges</button>
+    <button data-panel="complaints">▣ Réclamations de solde</button>
     <button data-panel="moderation">⚑ Signalements</button>
     <button data-panel="catalogue">▣ Applications</button>
     <div class="nav-label">Infrastructure</div>
@@ -58,6 +59,7 @@
   </section>
   <section class="panel" id="panel-users"><div class="section-head"><div><h2>Clients et créateurs</h2><p>Recherche et contrôle des comptes.</p></div><input class="field search" id="userSearch" placeholder="Rechercher un compte…"></div><div class="card"><div class="empty">Les profils et les actions de suspension seront affichés après activation des fonctions d'administration côté serveur. Les blocages ne seront jamais effectués depuis le navigateur.</div></div></section>
   <section class="panel" id="panel-projects"><div class="section-head"><div><h2>Projets & litiges</h2><p>Suivi des étapes, livraisons, validations et différends.</p></div></div><div class="card"><div class="empty">Le module projets attend la migration des projets et les fonctions serveur de modération. Aucun statut de paiement ne sera modifié depuis cette page.</div></div></section>
+  <section class="panel" id="panel-complaints"><div class="section-head"><div><h2>Réclamations de solde</h2><p>Demandes clients à examiner. Une restitution nécessite encore le registre de portefeuille sécurisé.</p></div><button class="btn" id="refreshComplaints">↻ Actualiser</button></div><div class="notice">Ne marquez pas une demande comme remboursée ici : cette console permet le tri et l’examen. Le crédit effectif sera ajouté avec le registre financier atomique.</div><div id="complaintsTable" class="card"><div class="empty">Chargement des réclamations…</div></div></section>
   <section class="panel" id="panel-moderation"><div class="section-head"><div><h2>Signalements</h2><p>Examiner les alertes et documenter les décisions.</p></div></div><div class="card"><div class="empty">Aucun flux de signalement connecté pour le moment.</div></div></section>
   <section class="panel" id="panel-catalogue"><div class="section-head"><div><h2>Applications</h2><p>Modération du catalogue et des publications.</p></div></div><div class="card"><div class="empty">Le catalogue existant sera raccordé aux outils de modération sécurisés dans une prochaine étape.</div></div></section>
   <section class="panel" id="panel-storage"><div class="section-head"><div><h2>Infrastructure de stockage</h2><p>Fournisseurs, capacité et disponibilité. Les secrets OAuth/API restent côté serveur.</p></div></div><div class="grid"><article class="card metric"><div class="metric-top">Fournisseurs configurés</div><strong id="providerTotal">—</strong><small>Registre ARLYX</small></article><article class="card metric"><div class="metric-top">Espace utilisé</div><strong id="storageUsed">—</strong><small>Selon les relevés disponibles</small></article></div><div class="section card"><div id="providersTable" class="empty">Registre de stockage non chargé.</div></div></section>
@@ -68,7 +70,7 @@
 </main>
 </div>
 <script>
-const titles={overview:"Vue générale",users:"Clients & créateurs",projects:"Projets & litiges",moderation:"Signalements",catalogue:"Applications",storage:"Stockage",finance:"Finances",security:"Sécurité & journal",settings:"Paramètres"};
+const titles={overview:"Vue générale",users:"Clients & créateurs",projects:"Projets & litiges",complaints:"Réclamations de solde",moderation:"Signalements",catalogue:"Applications",storage:"Stockage",finance:"Finances",security:"Sécurité & journal",settings:"Paramètres"};
 let supabaseClient=null,authorized=false;
 function showPanel(key){if(!titles[key])return;document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("active",p.id==="panel-"+key));document.querySelectorAll("#nav button[data-panel]").forEach(b=>b.classList.toggle("active",b.dataset.panel===key));document.getElementById("pageTitle").textContent=titles[key];}
 document.querySelectorAll("#nav button[data-panel]").forEach(b=>b.addEventListener("click",()=>showPanel(b.dataset.panel)));
@@ -85,6 +87,7 @@ async function init(){
   if(error||!admin){failClosed("Ce compte ne possède pas le rôle administrateur enregistré. Accès refusé.");return;}
   authorized=true;document.getElementById("connection").innerHTML='<i class="status-dot" style="background:var(--green)"></i>Administrateur vérifié';document.getElementById("setupNotice").style.display="none";
   await loadOverview();
+  await loadComplaints();
  }catch(e){failClosed("Impossible de vérifier la session. Réessayez après avoir rétabli la connexion.");}
 }
 async function loadOverview(){
@@ -102,6 +105,35 @@ async function loadOverview(){
   if(!ae){const html=renderTable(["Action","Cible","Identifiant","Date"],audit.map(x=>[esc(x.action),esc(x.target_type),esc(x.target_id||"—"),new Date(x.created_at).toLocaleString("fr-FR")]));document.getElementById("recentAudit").innerHTML=html;document.getElementById("auditTable").innerHTML=html;}
  }catch(e){document.getElementById("healthState").textContent="Certaines tables d'administration ne sont pas encore disponibles.";}
 }
+
+async function loadComplaints(){
+ if(!authorized||!supabaseClient)return;
+ const host=document.getElementById("complaintsTable");
+ host.innerHTML='<div class="empty">Chargement…</div>';
+ const {data,error}=await supabaseClient.from("marketplace_wallet_complaints").select("id,user_id,transaction_reference,requested_amount,currency,reason,status,admin_response,created_at").order("created_at",{ascending:false}).limit(100);
+ if(error){host.innerHTML='<div class="empty">Impossible de charger les réclamations.</div>';return;}
+ if(!data.length){host.innerHTML='<div class="empty">Aucune réclamation pour le moment.</div>';return;}
+ host.innerHTML="";
+ data.forEach(row=>{
+  const box=document.createElement("article");box.style.cssText="padding:16px;border-bottom:1px solid var(--line)";
+  const head=document.createElement("div");head.style.cssText="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap";
+  const identity=document.createElement("div");identity.innerHTML="<b>Client : </b>"+esc(row.user_id)+"<div class='muted' style='font-size:11px;margin-top:4px'>"+esc(row.transaction_reference||"Sans référence")+" · "+new Date(row.created_at).toLocaleString("fr-FR")+"</div>";
+  const badge=document.createElement("span");badge.className="badge "+(row.status==="pending"?"warn":row.status==="rejected"?"bad":"good");badge.textContent=({pending:"En attente",in_review:"En examen",approved:"Acceptée · restitution à traiter",rejected:"Refusée"})[row.status]||row.status;
+  head.append(identity,badge);
+  const reason=document.createElement("p");reason.style.cssText="color:#c8d0e1;white-space:pre-wrap;font-size:12px;margin:12px 0";reason.textContent=row.reason;
+  const amount=document.createElement("div");amount.className="muted";amount.style.fontSize="11px";amount.textContent="Montant demandé : "+(row.requested_amount==null?"À vérifier":row.requested_amount+" "+row.currency);
+  const note=document.createElement("textarea");note.className="field";note.rows=2;note.maxLength=2000;note.placeholder="Réponse destinée au client";note.value=row.admin_response||"";
+  const actions=document.createElement("div");actions.style.cssText="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px";
+  const review=document.createElement("button");review.className="btn";review.textContent="Mettre en examen";
+  const reject=document.createElement("button");reject.className="btn";reject.textContent="Refuser";
+  async function update(status){review.disabled=true;reject.disabled=true;const {error:e}=await supabaseClient.from("marketplace_wallet_complaints").update({status,admin_response:note.value.trim()||null,reviewed_at:new Date().toISOString(),reviewed_by:(await supabaseClient.auth.getUser()).data.user.id}).eq("id",row.id);if(e){alert("Mise à jour impossible. Vérifiez les autorisations.");}else{await loadComplaints();}}
+  review.addEventListener("click",()=>update("in_review"));reject.addEventListener("click",()=>{if(confirm("Confirmer le refus de cette réclamation ?"))update("rejected");});
+  actions.append(review,reject);
+  box.append(head,reason,amount,note,actions);host.append(box);
+ });
+}
+document.getElementById("refreshComplaints")?.addEventListener("click",loadComplaints);
+
 function renderTable(headers,rows){if(!rows.length)return '<div class="empty">Aucun élément enregistré.</div>';return '<div class="table-wrap"><table><thead><tr>'+headers.map(h=>'<th>'+h+'</th>').join("")+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join("")+'</tr>').join("")+'</tbody></table></div>';}
 function esc(v){return String(v??"—").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function bytes(n){if(n==null)return"—";const u=["B","KB","MB","GB","TB"];let v=Number(n)||0,i=0;while(v>=1024&&i<u.length-1){v/=1024;i++;}return v.toFixed(i?1:0)+" "+u[i];}
