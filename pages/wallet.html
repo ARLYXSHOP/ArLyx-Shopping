@@ -881,7 +881,7 @@ sendBtn.addEventListener("click",async()=>{
     const payload={user_id:user.id,transaction_reference:document.getElementById("complaintRef").value.trim()||null,requested_amount:amount,currency:document.getElementById("complaintCurrency").value,reason};
     const {error}=await supabase.from("marketplace_wallet_complaints").insert(payload);
     if(error)showComplaintMessage("La demande n'a pas pu être envoyée. Réessayez après vérification de votre connexion.");
-    else{showComplaintMessage("Votre demande a été envoyée. L'administration l'examinera avant toute restitution.",true);document.getElementById("complaintRef").value="";document.getElementById("complaintAmount").value="";document.getElementById("complaintReason").value="";await loadComplaints();}
+    else{showComplaintMessage("Votre demande a bien été transmise à l’équipe ARLYX. Nous vous remercions de patienter pendant son examen. Notre équipe vérifiera les informations communiquées et vous adressera une réponse dès que cette vérification sera terminée. Vous pouvez suivre l’évolution de votre demande dans la section « Mes demandes envoyées ». Aucune restitution ne sera effectuée avant la fin de cette vérification.",true);document.getElementById("complaintRef").value="";document.getElementById("complaintAmount").value="";document.getElementById("complaintReason").value="";await loadComplaints();}
   }
   sendBtn.disabled=false;sendBtn.textContent="Envoyer à l'administration";
 });
