@@ -530,7 +530,7 @@ async function loadPublicMember(){
  set("verification",p.account_role==="creator"?"✦ Profil créateur":"✦ Profil client");
  document.getElementById("appCount").parentElement.style.display=p.account_role==="creator"?"":"none";
  set("bio",p.bio||"Bienvenue sur mon espace ARLYX.");
- document.getElementById("messageOwner").href="messages.html?recipient="+encodeURIComponent(p.username||"");
+ document.getElementById("messageOwner").href="messages.html?recipient="+encodeURIComponent(p.username||p.user_id);
  const avatar=document.getElementById("avatar");
  if(p.avatar_path){const {data}=supabase.storage.from("arlyx-avatars").getPublicUrl(p.avatar_path);avatar.innerHTML='<img src="'+safe(data.publicUrl)+'" alt="Photo de profil">';}
  const contact=document.getElementById("contactList");
