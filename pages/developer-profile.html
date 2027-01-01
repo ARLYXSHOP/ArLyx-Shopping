@@ -513,5 +513,37 @@ function displayContacts(p){
 const lightbox=document.getElementById("imageLightbox");\nconst lightboxImage=document.getElementById("lightboxImage");\nfunction openImage(src){if(!src)return;lightboxImage.src=src;lightbox.style.display="flex";}\ndocument.getElementById("closeLightbox").addEventListener("click",()=>{lightbox.style.display="none";lightboxImage.src="";});\nlightbox.addEventListener("click",e=>{if(e.target===lightbox){lightbox.style.display="none";lightboxImage.src="";}});\ndocument.addEventListener("click",e=>{const img=e.target.closest("#avatar img,.post-gallery img");if(img)openImage(img.src);});\ndocument.addEventListener("keydown",e=>{if(e.key==="Escape"){lightbox.style.display="none";lightboxImage.src="";}});\ndisplayProfile();
 </script>
 
+<script type="module">
+import {supabase} from "../assets/js/arlyx-supabase.js";
+const q=new URLSearchParams(location.search), requested=q.get("user")||q.get("username");
+const set=(id,value)=>{const el=document.getElementById(id);if(el)el.textContent=value||"";};
+function safe(v){return String(v||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+async function loadPublicMember(){
+ const {data:{session}}=await supabase.auth.getSession();
+ if(!session)return;
+ let query=supabase.from("arlyx_member_profiles").select("user_id,username,first_name,last_name,display_name,bio,avatar_path,account_role,public_profile,contact_public,public_email,whatsapp,telegram,website,created_at");
+ query=requested?query.eq("username",requested.replace(/^@/,"")):query.eq("user_id",session.user.id);
+ const {data:p,error}=await query.eq("public_profile",true).maybeSingle();
+ if(error||!p)return;
+ const name=p.display_name||[p.first_name,p.last_name].filter(Boolean).join(" ")||"Membre ARLYX";
+ set("developerName",name);set("username",p.username?"@"+p.username:"@utilisateur");
+ set("verification",p.account_role==="creator"?"✦ Profil créateur":"✦ Profil client");
+ document.getElementById("appCount").parentElement.style.display=p.account_role==="creator"?"":"none";
+ set("bio",p.bio||"Bienvenue sur mon espace ARLYX.");
+ document.getElementById("messageOwner").href="messages.html?recipient="+encodeURIComponent(p.username||"");
+ const avatar=document.getElementById("avatar");
+ if(p.avatar_path){const {data}=supabase.storage.from("arlyx-avatars").getPublicUrl(p.avatar_path);avatar.innerHTML='<img src="'+safe(data.publicUrl)+'" alt="Photo de profil">';}
+ const contact=document.getElementById("contactList");
+ const items=[];
+ if(p.contact_public){
+  if(p.public_email)items.push({label:"E-mail",value:p.public_email,href:"mailto:"+p.public_email});
+  if(p.website)items.push({label:"Site web",value:p.website,href:/^https?:\/\//i.test(p.website)?p.website:"https://"+p.website});
+  if(p.whatsapp){const n=p.whatsapp.replace(/[^0-9]/g,"");if(n)items.push({label:"WhatsApp",value:p.whatsapp,href:"https://wa.me/"+n});}
+  if(p.telegram)items.push({label:"Telegram",value:p.telegram,href:"https://t.me/"+p.telegram.replace(/^@/,"")});
+ }
+ if(contact)contact.innerHTML=items.length?items.map(x=>'<a class="contact-item" href="'+safe(x.href)+'" target="_blank" rel="noopener noreferrer"><strong>'+safe(x.label)+'</strong><br><span>'+safe(x.value)+'</span></a>').join(""):'<div class="empty">Aucun moyen de contact public disponible.</div>';
+}
+loadPublicMember();
+</script>
 </body>
 </html>
