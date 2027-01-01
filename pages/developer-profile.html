@@ -510,7 +510,14 @@ function displayContacts(p){
   `).join("");
 }
 
-const lightbox=document.getElementById("imageLightbox");\nconst lightboxImage=document.getElementById("lightboxImage");\nfunction openImage(src){if(!src)return;lightboxImage.src=src;lightbox.style.display="flex";}\ndocument.getElementById("closeLightbox").addEventListener("click",()=>{lightbox.style.display="none";lightboxImage.src="";});\nlightbox.addEventListener("click",e=>{if(e.target===lightbox){lightbox.style.display="none";lightboxImage.src="";}});\ndocument.addEventListener("click",e=>{const img=e.target.closest("#avatar img,.post-gallery img");if(img)openImage(img.src);});\ndocument.addEventListener("keydown",e=>{if(e.key==="Escape"){lightbox.style.display="none";lightboxImage.src="";}});\ndisplayProfile();
+const lightbox=document.getElementById("imageLightbox");
+const lightboxImage=document.getElementById("lightboxImage");
+function openImage(src){if(!src)return;lightboxImage.src=src;lightbox.style.display="flex";}
+document.getElementById("closeLightbox").addEventListener("click",()=>{lightbox.style.display="none";lightboxImage.src="";});
+lightbox.addEventListener("click",e=>{if(e.target===lightbox){lightbox.style.display="none";lightboxImage.src="";}});
+document.addEventListener("click",e=>{const img=e.target.closest("#avatar img,.post-gallery img");if(img)openImage(img.src);});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){lightbox.style.display="none";lightboxImage.src="";}});
+displayProfile();
 </script>
 
 <script type="module">
