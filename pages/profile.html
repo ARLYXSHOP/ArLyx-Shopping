@@ -406,6 +406,12 @@ button {
                         </select>
                     </div>
 
+                    <div class="form-group">
+                        <label for="publicEmail">E-mail public (facultatif)</label><input type="email" id="publicEmail" placeholder="contact@exemple.com">
+                    </div>
+                    <div class="form-group"><label for="whatsapp">WhatsApp (facultatif)</label><input type="text" id="whatsapp" placeholder="+971..."></div>
+                    <div class="form-group"><label for="telegram">Telegram (facultatif)</label><input type="text" id="telegram" placeholder="@utilisateur"></div>
+                    <div class="form-group"><label for="website">Site web (facultatif)</label><input type="url" id="website" placeholder="https://..."></div>
                     <div class="form-group full">
                         <label for="bio">À propos de moi</label>
                         <textarea id="bio"
@@ -510,6 +516,7 @@ $("photoInput").addEventListener("change", async event => {
 
     const reader = new FileReader();
     reader.onload = () => {
+        currentPhoto=reader.result;
         $("avatar").innerHTML =
             `<img src="${reader.result}" alt="Photo de profil">`;
     };
@@ -521,8 +528,14 @@ $("profileForm").addEventListener("submit", event => {
 
     updatePreview();
 
-    $("status").textContent =
-        "Aperçu mis à jour. La sauvegarde du compte sera configurée ultérieurement.";
+    const profile={};
+    ["firstName","lastName","username","email","birthDate","country","bio","publicEmail","whatsapp","telegram","website"].forEach(id=>profile[id]=$(id).value.trim());
+    profile.name=(profile.firstName+" "+profile.lastName).trim();
+    profile.avatar=currentPhoto;
+    profile.role=localStorage.getItem("arlyx_account_role")||"client";
+    localStorage.setItem("arlyx_user_profile",JSON.stringify(profile));
+    localStorage.setItem("arlyx_developer_profile",JSON.stringify(profile));
+    $("status").textContent="Profil enregistré sur cet appareil.";
 
     $("status").style.display = "block";
 });
@@ -531,7 +544,8 @@ $("profileForm").addEventListener("reset", () => {
     setTimeout(updatePreview, 0);
 });
 
-function loadSavedProfile() {\n    let p = {};\n    try { p = JSON.parse(localStorage.getItem("arlyx_developer_profile") || localStorage.getItem("arlyx_user_profile") || "{}"); } catch(e) {}\n    ["firstName","lastName","username","email","birthDate","country","bio"].forEach(id => { if (p[id] !== undefined) $(id).value = p[id]; });\n    currentPhoto = p.avatar || p.avatarUrl || "";\n    updatePreview();\n}\n\n$("avatar").addEventListener("click", () => {\n    if (!currentPhoto) return;\n    $("largePhoto").src = currentPhoto;\n    $("photoViewer").style.display = "flex";\n});\n$("closePhoto").addEventListener("click", () => $("photoViewer").style.display = "none");\n$("photoViewer").addEventListener("click", e => { if (e.target === $("photoViewer")) $("photoViewer").style.display = "none"; });\nloadSavedProfile();\n\n$("logout").addEventListener("click", () => {
+function loadSavedProfile() {\n    let p = {};\n    try { p = JSON.parse(localStorage.getItem("arlyx_developer_profile") || localStorage.getItem("arlyx_user_profile") || "{}"); } catch(e) {}\n    ["firstName","lastName","username","email","birthDate","country","bio"].forEach(id => { if (p[id] !== undefined) $(id).value = p[id]; });\n    currentPhoto = p.avatar || p.avatarUrl || p.photo || "";
+    ["publicEmail","whatsapp","telegram","website"].forEach(id=>{if(p[id]!==undefined)$(id).value=p[id];});\n    updatePreview();\n}\n\n$("avatar").addEventListener("click", () => {\n    if (!currentPhoto) return;\n    $("largePhoto").src = currentPhoto;\n    $("photoViewer").style.display = "flex";\n});\n$("closePhoto").addEventListener("click", () => $("photoViewer").style.display = "none");\n$("photoViewer").addEventListener("click", e => { if (e.target === $("photoViewer")) $("photoViewer").style.display = "none"; });\nloadSavedProfile();\n\n$("logout").addEventListener("click", () => {
     if (confirm("Voulez-vous vraiment vous déconnecter ?")) {
         window.location.href = "login.html";
     }
