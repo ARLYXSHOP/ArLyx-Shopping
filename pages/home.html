@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARLYX — Mon accueil</title>
+
+<style>
+:root{
+  --bg:#090a12;
+  --card:#141625;
+  --card2:#1b1e30;
+  --text:#f5f5ff;
+  --muted:#9699b0;
+  --purple:#895cff;
+  --blue:#4285ff;
+  --border:rgba(255,255,255,.08);
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:Arial,sans-serif;
+  padding-bottom:75px;
+}
+
+/* HEADER */
+
+header{
+  height:65px;
+  background:#0d0e19;
+  border-bottom:1px solid var(--border);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 5%;
+  position:sticky;
+  top:0;
+  z-index:50;
+}
+
+.logo{
+  font-size:25px;
+  font-weight:900;
+  letter-spacing:2px;
+  background:linear-gradient(90deg,#aa83ff,#6baaff);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+.header-right{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.wallet-mini{
+  display:none;
+  align-items:center;
+  gap:5px;
+  padding:6px 9px;
+  background:rgba(137,92,255,.08);
+  border:1px solid rgba(137,92,255,.17);
+  border-radius:9px;
+  font-size:10px;
+  white-space:nowrap;
+}
+
+.wallet-mini strong{color:#c5aaff}
+.wallet-mini .crypto{color:#83b7ff}
+
+.header-icon{
+  width:36px;
+  height:36px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-decoration:none;
+  color:white;
+  background:var(--card2);
+  border:1px solid var(--border);
+  border-radius:11px;
+  font-size:17px;
+}
+
+.avatar-small{
+  width:36px;
+  height:36px;
+  border-radius:50%;
+  object-fit:cover;
+  border:2px solid var(--purple);
+  background:var(--card2);
+}
+
+/* LAYOUT */
+
+.layout{
+  max-width:1100px;
+  margin:25px auto;
+  padding:0 15px;
+  display:grid;
+  grid-template-columns:minmax(0,680px) 280px;
+  gap:25px;
+  align-items:start;
+}
+
+/* ACCUEIL */
+
+.welcome{margin-bottom:22px}
+
+.welcome h1{
+  font-size:23px;
+  margin-bottom:7px;
+}
+
+.welcome p{
+  font-size:13px;
+  color:var(--muted);
+}
+
+/* RECHERCHE */
+
+.search-box{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  background:var(--card);
+  border:1px solid var(--border);
+  padding:5px 12px;
+  border-radius:13px;
+  margin-bottom:22px;
+}
+
+.search-box span{font-size:17px}
+
+.search-box input{
+  width:100%;
+  background:transparent;
+  border:0;
+  outline:none;
+  color:white;
+  padding:10px 0;
+  font-size:13px;
+}
+
+/* RACCOURCIS */
+
+.stories{
+  display:flex;
+  gap:17px;
+  overflow-x:auto;
+  padding:5px 2px 15px;
+  margin-bottom:12px;
+  scrollbar-width:none;
+}
+
+.stories::-webkit-scrollbar{display:none}
+
+.story{
+  flex:0 0 65px;
+  text-align:center;
+  text-decoration:none;
+  color:white;
+}
+
+.story-circle{
+  width:59px;
+  height:59px;
+  margin:auto auto 7px;
+  border-radius:50%;
+  padding:3px;
+  background:linear-gradient(135deg,#a36aff,#438dff);
+}
+
+.story-circle div{
+  width:100%;
+  height:100%;
+  border-radius:50%;
+  background:var(--card2);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:24px;
+  border:2px solid var(--bg);
+}
+
+.story-name{
+  font-size:10px;
+  color:#c5c6d6;
+}
+
+/* FIL */
+
+.feed-title{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:15px;
+}
+
+.feed-title h2{font-size:18px}
+
+.feed-title a{
+  font-size:12px;
+  color:#aa8aff;
+  text-decoration:none;
+}
+
+/* PUBLICATION */
+
+.post{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:17px;
+  overflow:hidden;
+  margin-bottom:22px;
+}
+
+.post-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px;
+}
+
+.creator-info{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  min-width:0;
+}
+
+.creator-avatar{
+  width:39px;
+  height:39px;
+  border-radius:50%;
+  background:linear-gradient(135deg,#895cff,#4285ff);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  flex-shrink:0;
+  font-size:18px;
+}
+
+.creator-avatar img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.creator-name{
+  font-size:12px;
+  font-weight:bold;
+  margin-bottom:4px;
+}
+
+.creator-category{
+  color:var(--muted);
+  font-size:10px;
+}
+
+.more{
+  color:#a6a8bd;
+  font-size:20px;
+}
+
+/* IMAGE APPLICATION */
+
+.app-image{
+  width:100%;
+  aspect-ratio:16/10;
+  background:
+    radial-gradient(circle at 20% 20%,rgba(137,92,255,.4),transparent 40%),
+    linear-gradient(135deg,#18162b,#17233a);
+  position:relative;
+  overflow:hidden;
+}
+
+.app-image img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+
+.image-placeholder{
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+}
+
+.image-placeholder .icon{
+  width:75px;
+  height:75px;
+  border-radius:20px;
+  background:rgba(255,255,255,.1);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:38px;
+}
+
+.image-placeholder span{
+  color:#c7c5dc;
+  font-size:12px;
+}
+
+/* DETAILS */
+
+.post-actions{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:12px 14px 5px;
+}
+
+.action-left{
+  display:flex;
+  gap:17px;
+}
+
+.action-btn{
+  background:none;
+  border:0;
+  color:white;
+  font-size:21px;
+  cursor:pointer;
+}
+
+.action-btn.liked{color:#ff5481}
+
+.post-content{padding:7px 14px 15px}
+
+.app-title{
+  font-size:16px;
+  font-weight:bold;
+  margin-bottom:7px;
+}
+
+.app-description{
+  font-size:12px;
+  line-height:1.6;
+  color:#b5b7cb;
+  margin-bottom:12px;
+}
+
+.post-bottom{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+
+.price{
+  color:#c5a4ff;
+  font-weight:bold;
+  font-size:14px;
+}
+
+.details-btn{
+  text-decoration:none;
+  color:white;
+  background:linear-gradient(120deg,var(--purple),var(--blue));
+  padding:10px 15px;
+  border-radius:10px;
+  font-size:11px;
+  font-weight:bold;
+}
+
+/* BARRE LATERALE */
+
+.sidebar{
+  position:sticky;
+  top:90px;
+}
+
+.side-card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:17px;
+  margin-bottom:15px;
+}
+
+.profile-line{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  margin-bottom:15px;
+}
+
+.profile-line img{
+  width:43px;
+  height:43px;
+  border-radius:50%;
+  object-fit:cover;
+  background:var(--card2);
+}
+
+.profile-line strong{
+  display:block;
+  font-size:12px;
+  margin-bottom:5px;
+}
+
+.profile-line span{
+  font-size:10px;
+  color:var(--muted);
+}
+
+.side-title{
+  font-size:13px;
+  margin-bottom:13px;
+}
+
+.side-link{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  color:#c7c8d8;
+  text-decoration:none;
+  font-size:12px;
+  padding:10px 0;
+  border-bottom:1px solid var(--border);
+}
+
+.side-link:last-child{border-bottom:0}
+.side-link:hover{color:#b99cff}
+
+/* AUCUN CONTENU */
+
+.empty{
+  text-align:center;
+  padding:40px 20px;
+  background:var(--card);
+  border:1px dashed rgba(255,255,255,.12);
+  border-radius:17px;
+  color:var(--muted);
+}
+
+.empty-icon{
+  font-size:38px;
+  margin-bottom:13px;
+}
+
+.empty h3{
+  color:white;
+  font-size:15px;
+  margin-bottom:8px;
+}
+
+.empty p{
+  font-size:12px;
+  line-height:1.6;
+}
+
+/* NAVIGATION MOBILE */
+
+.bottom-nav{
+  display:none;
+  position:fixed;
+  bottom:0;
+  left:0;
+  width:100%;
+  height:62px;
+  background:#10111d;
+  border-top:1px solid var(--border);
+  z-index:100;
+  align-items:center;
+  justify-content:space-around;
+}
+
+.bottom-nav a{
+  color:#a5a6b9;
+  text-decoration:none;
+  font-size:20px;
+  text-align:center;
+  padding:8px;
+}
+
+.bottom-nav a.active{color:#b69aff}
+
+.bottom-nav small{
+  display:block;
+  font-size:9px;
+  margin-top:3px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:850px){
+  .layout{
+    display:block;
+    max-width:680px;
+  }
+
+  .sidebar{display:none}
+  .bottom-nav{display:flex}
+}
+
+@media(max-width:500px){
+  header{
+    padding:0 12px;
+    height:59px;
+  }
+
+  .logo{font-size:21px}
+  .header-right{gap:5px}
+
+  .wallet-mini{
+    padding:5px 6px;
+    font-size:9px;
+    gap:3px;
+  }
+
+  .wallet-mini strong{font-size:9px}
+
+  .header-icon{
+    width:32px;
+    height:32px;
+  }
+
+  .avatar-small{
+    width:32px;
+    height:32px;
+  }
+
+  .layout{
+    padding:0 10px;
+    margin-top:18px;
+  }
+
+  .welcome h1{font-size:20px}
+
+  .post{
+    border-radius:13px;
+    margin-bottom:16px;
+  }
+
+  .app-image{aspect-ratio:4/3}
+  .post-content{padding:7px 12px 13px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+  <div class="logo">ARLYX</div>
+
+  <div class="header-right">
+
+    <!-- MOBILE MONEY : visible uniquement si solde positif -->
+    <div class="wallet-mini" id="mobileWallet" style="display:none">
+      💳 <strong id="mobileBalance">0 MGA</strong>
+    </div>
+
+    <!-- CRYPTO : visible uniquement si solde positif -->
+    <div class="wallet-mini" id="cryptoWallet" style="display:none">
+      ₿ <strong class="crypto" id="cryptoBalance">0 USD</strong>
+    </div>
+
+    <a href="notifications.html" class="header-icon">♧</a>
+    <a href="menu.html" class="header-icon">☰</a>
+
+    <a href="profile.html">
+      <img id="headerAvatar" class="avatar-small" alt="Profil">
+    </a>
+
+  </div>
+
+</header>
+
+<div class="layout">
+
+<main>
+
+  <!-- BIENVENUE -->
+
+  <section class="welcome">
+    <h1>Salut <span id="firstName">👋</span></h1>
+    <p>Découvre les créations de la communauté ARLYX.</p>
+  </section>
+
+  <!-- RECHERCHE -->
+
+  <div class="search-box">
+    <span>🔍</span>
+    <input
+      id="searchInput"
+      type="search"
+      placeholder="Rechercher une application..."
+    >
+  </div>
+
+  <!-- RACCOURCIS -->
+
+  <div class="stories">
+
+    <a href="applications.html" class="story">
+      <div class="story-circle"><div>✨</div></div>
+      <div class="story-name">Découvrir</div>
+    </a>
+
+    <a href="categories.html" class="story">
+      <div class="story-circle"><div>🧩</div></div>
+      <div class="story-name">Catégories</div>
+    </a>
+
+    <a href="favorites.html" class="story">
+      <div class="story-circle"><div>💜</div></div>
+      <div class="story-name">Favoris</div>
+    </a>
+
+    <a href="downloads.html" class="story">
+      <div class="story-circle"><div>📥</div></div>
+      <div class="story-name">Bibliothèque</div>
+    </a>
+
+    <a href="developer.html" class="story">
+      <div class="story-circle"><div>🚀</div></div>
+      <div class="story-name">Créer</div>
+    </a>
+
+  </div>
+
+  <!-- FIL D'ACTUALITÉ -->
+
+  <div class="feed-title">
+    <h2>Découvrir les applications</h2>
+    <a href="applications.html">Tout voir →</a>
+  </div>
+
+  <div id="feed"></div>
+
+</main>
+
+<!-- BARRE LATERALE -->
+
+<aside class="sidebar">
+
+  <div class="side-card">
+
+    <div class="profile-line">
+      <img id="sideAvatar" alt="Profil">
+
+      <div>
+        <strong id="sideName">Mon profil</strong>
+        <span>Bienvenue sur ARLYX</span>
+      </div>
+    </div>
+
+    <a href="profile.html" class="side-link">👤 Mon profil</a>
+    <a href="wallet.html" class="side-link">💳 Mon wallet</a>
+    <a href="favorites.html" class="side-link">💜 Mes favoris</a>
+    <a href="downloads.html" class="side-link">📥 Mes téléchargements</a>
+
+  </div>
+
+  <div class="side-card">
+
+    <div class="side-title">Espace développeur</div>
+
+    <a href="developer.html" class="side-link">🚀 Publier une application</a>
+    <a href="my-applications.html" class="side-link">📱 Mes applications</a>
+    <a href="creator-earnings.html" class="side-link">💎 Mes revenus</a>
+    <a href="developer-profile.html" class="side-link">🌐 Mon profil public</a>
+
+  </div>
+
+  <div class="side-card">
+
+    <div class="side-title">ARLYX</div>
+
+    <a href="help.html" class="side-link">❓ Centre d'aide</a>
+    <a href="settings.html" class="side-link">⚙️ Paramètres</a>
+    <a href="about.html" class="side-link">ℹ️ À propos</a>
+
+  </div>
+
+</aside>
+
+</div>
+
+<!-- NAVIGATION MOBILE -->
+
+<nav class="bottom-nav">
+
+  <a href="home.html" class="active">
+    ⌂
+    <small>Accueil</small>
+  </a>
+
+  <a href="applications.html">
+    🔍
+    <small>Explorer</small>
+  </a>
+
+  <a href="favorites.html">
+    ♡
+    <small>Favoris</small>
+  </a>
+
+  <a href="downloads.html">
+    📥
+    <small>Bibliothèque</small>
+  </a>
+
+  <a href="profile.html">
+    👤
+    <small>Profil</small>
+  </a>
+
+</nav>
+
+<script>
+
+/* LECTURE DU STOCKAGE */
+
+function read(key,fallback){
+  try{
+    const value=localStorage.getItem(key);
+    return value ? JSON.parse(value) : fallback;
+  }catch(e){
+    return fallback;
+  }
+}
+
+
+/* PROFIL */
+
+function loadProfile(){
+
+  const profile=
+    read("arlyx_user_profile",{}) ||
+    read("arlyx_profile",{});
+
+  const first=
+    profile.firstName ||
+    profile.firstname ||
+    profile.prenom ||
+    "";
+
+  const last=
+    profile.lastName ||
+    profile.lastname ||
+    profile.nom ||
+    "";
+
+  const fullName=(first+" "+last).trim() || "Utilisateur";
+
+  document.getElementById("firstName").textContent=
+    first ? first+" 👋" : "👋";
+
+  document.getElementById("sideName").textContent=fullName;
+
+  const avatar=
+    profile.avatar ||
+    profile.avatarUrl ||
+    profile.photo ||
+    "";
+
+  const fallbackAvatar=
+    "data:image/svg+xml,"+
+    encodeURIComponent(
+      '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><rect width="100%" height="100%" fill="#24213c"/><text x="50%" y="60%" text-anchor="middle" font-size="45" fill="#b99cff">👤</text></svg>'
+    );
+
+  document.getElementById("headerAvatar").src=
+    avatar || fallbackAvatar;
+
+  document.getElementById("sideAvatar").src=
+    avatar || fallbackAvatar;
+}
+
+
+/* SOLDES DES WALLETS */
+
+function updateWallet(){
+
+  const wallet=read("arlyx_buyer_wallet",{});
+
+  const mobile=Number(wallet.mobileBalance||0);
+  const crypto=Number(wallet.cryptoBalance||0);
+
+  const mobileBox=document.getElementById("mobileWallet");
+  const cryptoBox=document.getElementById("cryptoWallet");
+
+  /*
+    Chaque wallet est indépendant.
+    Un solde nul ou négatif reste invisible.
+  */
+
+  mobileBox.style.display=
+    Number.isFinite(mobile) && mobile>0
+    ? "flex"
+    : "none";
+
+  cryptoBox.style.display=
+    Number.isFinite(crypto) && crypto>0
+    ? "flex"
+    : "none";
+
+  document.getElementById("mobileBalance").textContent=
+    mobile.toLocaleString("fr-FR")+" MGA";
+
+  document.getElementById("cryptoBalance").textContent=
+    crypto.toFixed(2)+" USD";
+}
+
+
+/* APPLICATIONS APPROUVÉES */
+
+function getApprovedApps(){
+
+  const published=read("arlyx_published_apps",[]);
+  const pending=read("arlyx_pending_publication",[]);
+
+  let apps=Array.isArray(published)
+    ? [...published]
+    : (published && typeof published==="object"
+      ? [...(published.applications||[])]
+      : []);
+
+  const waiting=Array.isArray(pending)
+    ? pending
+    : (pending && typeof pending==="object"
+      ? [pending]
+      : []);
+
+  waiting.forEach(app=>{
+    if(app && !apps.some(x=>
+      x.id && app.id && String(x.id)===String(app.id)
+    )){
+      apps.push(app);
+    }
+  });
+
+  return apps.filter(app=>{
+    const status=String(app.status||"").toLowerCase();
+
+    return [
+      "approved",
+      "published",
+      "active",
+      "approuve",
+      "approuvée"
+    ].includes(status);
+  });
+}
+
+
+/* PROTECTION HTML */
+
+function safe(value){
+  return String(value??"").replace(/[&<>"']/g,c=>({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#039;"
+  })[c]);
+}
+
+
+/* FAVORIS */
+
+function getFavorites(){
+  const data=read("arlyx_favorites",[]);
+  return Array.isArray(data)?data:[];
+}
+
+function isFavorite(id){
+  return getFavorites().some(item=>
+    String(typeof item==="object"?item.id:item)===String(id)
+  );
+}
+
+function toggleFavorite(id){
+
+  let favorites=getFavorites();
+
+  if(isFavorite(id)){
+    favorites=favorites.filter(item=>
+      String(typeof item==="object"?item.id:item)!==String(id)
+    );
+  }else{
+    favorites.push(id);
+  }
+
+  localStorage.setItem(
+    "arlyx_favorites",
+    JSON.stringify(favorites)
+  );
+
+  showFeed();
+}
+
+
+/* IMAGE APPLICATION */
+
+function getImage(app){
+
+  if(app.previewImages && app.previewImages.length){
+    return app.previewImages[0];
+  }
+
+  if(app.screenshots && app.screenshots.length){
+    return app.screenshots[0];
+  }
+
+  return app.previewUrl ||
+         app.banner ||
+         app.iconUrl ||
+         app.icon ||
+         "";
+}
+
+
+/* FIL D'ACTUALITÉ */
+
+function showFeed(){
+
+  const feed=document.getElementById("feed");
+  const apps=getApprovedApps();
+
+  if(!apps.length){
+
+    feed.innerHTML=`
+      <div class="empty">
+        <div class="empty-icon">🌌</div>
+        <h3>Ton fil commence ici</h3>
+        <p>
+          Les applications approuvées par ARLYX apparaîtront ici.
+          Reviens découvrir les prochaines créations de la communauté !
+        </p>
+      </div>
+    `;
+
+    return;
+  }
+
+  const ordered=[...apps].sort((a,b)=>
+    new Date(b.createdAt||b.date||0)-
+    new Date(a.createdAt||a.date||0)
+  );
+
+  feed.innerHTML=ordered.map(app=>{
+
+    const id=String(app.id||"");
+    const name=app.name||app.title||"Application";
+    const creator=app.creatorName||
+                  app.developerName||
+                  app.author||
+                  "Développeur ARLYX";
+
+    const avatar=app.creatorAvatar||"";
+    const image=getImage(app);
+
+    const description=app.shortDescription||
+                      app.description||
+                      "Découvre cette application disponible sur ARLYX.";
+
+    const price=Number(app.price||0);
+    const liked=isFavorite(id);
+
+    return `
+
+      <article class="post">
+
+        <div class="post-header">
+
+          <div class="creator-info">
+
+            <div class="creator-avatar">
+              ${
+                avatar
+                ? `<img src="${safe(avatar)}" alt="">`
+                : "👨‍💻"
+              }
+            </div>
+
+            <div>
+              <div class="creator-name">${safe(creator)}</div>
+              <div class="creator-category">${safe(app.category||"Application")}</div>
+            </div>
+
+          </div>
+
+          <div class="more">···</div>
+
+        </div>
+
+        <div class="app-image">
+
+          ${
+            image
+            ? `<img src="${safe(image)}" alt="${safe(name)}">`
+            : `
+              <div class="image-placeholder">
+                <div class="icon">📱</div>
+                <span>${safe(name)}</span>
+              </div>
+            `
+          }
+
+        </div>
+
+        <div class="post-actions">
+
+          <div class="action-left">
+
+            <button
+              class="action-btn ${liked?"liked":""}"
+              onclick="toggleFavorite('${safe(id)}')"
+              title="Ajouter aux favoris"
+            >
+              ${liked?"♥":"♡"}
+            </button>
+
+            <a
+              class="action-btn"
+              href="application-details.html?id=${encodeURIComponent(id)}"
+              style="text-decoration:none"
+              title="Découvrir"
+            >◉</a>
+
+          </div>
+
+          <button
+            class="action-btn"
+            onclick="shareApp('${safe(id)}')"
+            title="Partager"
+          >↗</button>
+
+        </div>
+
+        <div class="post-content">
+
+          <div class="app-title">${safe(name)}</div>
+
+          <div class="app-description">
+            ${safe(description).slice(0,180)}
+          </div>
+
+          <div class="post-bottom">
+
+            <div class="price">
+              ${price.toFixed(2)} USD
+            </div>
+
+            <a
+              class="details-btn"
+              href="application-details.html?id=${encodeURIComponent(id)}"
+            >
+              Découvrir l'application →
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+
+    `;
+
+  }).join("");
+}
+
+
+/* PARTAGE */
+
+function shareApp(id){
+
+  const url=new URL(
+    "application-details.html?id="+encodeURIComponent(id),
+    location.href
+  ).href;
+
+  if(navigator.share){
+
+    navigator.share({
+      title:"Découvre cette application sur ARLYX",
+      url:url
+    }).catch(()=>{});
+
+  }else if(navigator.clipboard){
+
+    navigator.clipboard.writeText(url)
+      .then(()=>alert("Lien copié !"))
+      .catch(()=>alert(url));
+
+  }else{
+    alert(url);
+  }
+}
+
+
+/* RECHERCHE */
+
+document.getElementById("searchInput")
+.addEventListener("keydown",function(e){
+
+  if(e.key==="Enter"){
+    location.href=
+      "applications.html?search="+
+      encodeURIComponent(this.value.trim());
+  }
+
+});
+
+
+/* INITIALISATION */
+
+function initializeHome(){
+  loadProfile();
+  updateWallet();
+  showFeed();
+}
+
+initializeHome();
+
+
+/* ACTUALISATION AU RETOUR SUR LA PAGE */
+
+window.addEventListener("pageshow",initializeHome);
+
+window.addEventListener("storage",function(event){
+
+  if(
+    event.key==="arlyx_buyer_wallet" ||
+    event.key==="arlyx_user_profile" ||
+    event.key==="arlyx_profile" ||
+    event.key==="arlyx_published_apps" ||
+    event.key==="arlyx_favorites"
+  ){
+    initializeHome();
+  }
+
+});
+
+</script>
+
+</body>
+</html>

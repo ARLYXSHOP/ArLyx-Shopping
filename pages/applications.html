@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Applications - ARLYX</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #090b14;
+    color: white;
+}
+
+header {
+    height: 65px;
+    padding: 0 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #202438;
+    background: #0e1220;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #9568ff;
+}
+
+.header-actions {
+    display: flex;
+    gap: 17px;
+    align-items: center;
+}
+
+.header-actions a {
+    color: white;
+    text-decoration: none;
+    font-size: 21px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    padding: 22px 17px 50px;
+}
+
+h1 {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #9298aa;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #151a2a;
+    border: 1px solid #292f45;
+    border-radius: 13px;
+    padding: 0 14px;
+    margin-top: 23px;
+}
+
+.search-box span {
+    color: #9a9fb3;
+    font-size: 19px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    height: 48px;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 14px;
+}
+
+.search-box input::placeholder {
+    color: #777e92;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 27px 0 13px;
+}
+
+.section-heading h2 {
+    font-size: 17px;
+}
+
+.section-heading a {
+    text-decoration: none;
+    color: #a786ff;
+    font-size: 12px;
+}
+
+.categories {
+    display: flex;
+    gap: 9px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+    scrollbar-width: none;
+}
+
+.categories::-webkit-scrollbar {
+    display: none;
+}
+
+.category {
+    white-space: nowrap;
+    padding: 10px 15px;
+    background: #151a2a;
+    color: #aeb3c5;
+    border: 1px solid #292f45;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.category.active {
+    background: #35245d;
+    border-color: #9568ff;
+    color: white;
+}
+
+.filters {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.filters h2 {
+    font-size: 17px;
+}
+
+.filters select {
+    background: #151a2a;
+    border: 1px solid #30364c;
+    color: white;
+    padding: 10px;
+    border-radius: 9px;
+    outline: none;
+    font-size: 12px;
+    max-width: 160px;
+}
+
+.results {
+    margin-top: 17px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+}
+
+.app-card {
+    background: #121625;
+    border: 1px solid #242a3e;
+    border-radius: 15px;
+    padding: 13px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.app-card:hover {
+    border-color: #9568ff;
+    transform: translateY(-2px);
+}
+
+.app-top {
+    display: flex;
+    gap: 11px;
+    align-items: center;
+}
+
+.app-icon {
+    width: 53px;
+    height: 53px;
+    flex-shrink: 0;
+    border-radius: 13px;
+    object-fit: cover;
+    background: #25213d;
+}
+
+.app-name {
+    font-size: 14px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.app-developer {
+    color: #8f96aa;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.app-description {
+    color: #a7adbf;
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 14px 0;
+}
+
+.app-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #252a3c;
+    padding-top: 12px;
+}
+
+.app-price {
+    color: #b99aff;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.app-category {
+    color: #9298aa;
+    font-size: 10px;
+}
+
+.empty {
+    grid-column: 1 / -1;
+    text-align: center;
+    background: #121625;
+    border: 1px solid #242a3e;
+    border-radius: 16px;
+    padding: 42px 18px;
+}
+
+.empty-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.empty h3 {
+    font-size: 16px;
+    margin-bottom: 9px;
+}
+
+.empty p {
+    color: #9298aa;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #101525;
+    border-top: 1px solid #252b40;
+    display: flex;
+    justify-content: space-around;
+    padding: 12px 5px;
+    z-index: 5;
+}
+
+.bottom-nav a {
+    color: #858ca2;
+    text-decoration: none;
+    font-size: 11px;
+    text-align: center;
+}
+
+.bottom-nav a span {
+    display: block;
+    font-size: 19px;
+    margin-bottom: 4px;
+}
+
+.bottom-nav a.active {
+    color: #a786ff;
+}
+
+@media(max-width:380px) {
+    .results {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ARLYX<span>.</span></div>
+
+    <div class="header-actions">
+        <a href="wallet.html" title="Mon portefeuille">◈</a>
+        <a href="menu.html" title="Menu">☰</a>
+    </div>
+</header>
+
+<main class="container">
+
+    <h1>Applications</h1>
+
+    <p class="subtitle">
+        Découvrez des créations originales et trouvez
+        les applications qui vous correspondent.
+    </p>
+
+    <div class="search-box">
+        <span>⌕</span>
+        <input
+            type="search"
+            id="searchInput"
+            placeholder="Rechercher une application..."
+        >
+    </div>
+
+    <div class="section-heading">
+        <h2>Catégories</h2>
+        <a href="categories.html">Toutes les catégories →</a>
+    </div>
+
+    <div class="categories" id="categories">
+
+        <button class="category active" data-category="all">
+            Toutes
+        </button>
+
+        <button class="category" data-category="Productivité">
+            Productivité
+        </button>
+
+        <button class="category" data-category="Jeux">
+            Jeux
+        </button>
+
+        <button class="category" data-category="Éducation">
+            Éducation
+        </button>
+
+        <button class="category" data-category="Multimédia">
+            Multimédia
+        </button>
+
+        <button class="category" data-category="Design & Création">
+            Design
+        </button>
+
+        <button class="category" data-category="Développement">
+            Développement
+        </button>
+
+        <button class="category" data-category="Sécurité">
+            Sécurité
+        </button>
+
+        <button class="category" data-category="Finance">
+            Finance
+        </button>
+
+        <button class="category" data-category="Communication">
+            Communication
+        </button>
+
+        <button class="category" data-category="Utilitaires">
+            Utilitaires
+        </button>
+
+        <button class="category" data-category="Style de vie">
+            Style de vie
+        </button>
+
+        <button class="category" data-category="Autres">
+            Autres
+        </button>
+
+    </div>
+
+    <div class="filters">
+
+        <h2>Catalogue</h2>
+
+        <select id="sortSelect">
+            <option value="recent">Plus récentes</option>
+            <option value="cheap">Prix croissant</option>
+            <option value="expensive">Prix décroissant</option>
+            <option value="name">Nom A - Z</option>
+        </select>
+
+    </div>
+
+    <div class="results" id="results">
+
+        <div class="empty">
+            <div class="empty-icon">📦</div>
+
+            <h3>Aucune application disponible</h3>
+
+            <p>
+                Les applications approuvées par ARLYX
+                apparaîtront ici automatiquement.
+                Revenez bientôt découvrir les créations
+                de nos développeurs.
+            </p>
+        </div>
+
+    </div>
+
+</main>
+
+<nav class="bottom-nav">
+
+    <a href="index.html">
+        <span>⌂</span>
+        Accueil
+    </a>
+
+    <a href="applications.html" class="active">
+        <span>▦</span>
+        Applications
+    </a>
+
+    <a href="favorites.html">
+        <span>♡</span>
+        Favoris
+    </a>
+
+    <a href="downloads.html">
+        <span>↓</span>
+        Téléchargements
+    </a>
+
+    <a href="profile.html">
+        <span>♙</span>
+        Profil
+    </a>
+
+</nav>
+
+<script>
+let selectedCategory = "all";
+
+const searchInput = document.getElementById("searchInput");
+const sortSelect = document.getElementById("sortSelect");
+const results = document.getElementById("results");
+
+let applications = [];
+
+/*
+Les applications seront ajoutées ici
+automatiquement lorsque le catalogue
+sera connecté au serveur ARLYX.
+*/
+
+function renderApplications() {
+
+    const search = searchInput.value
+        .trim()
+        .toLowerCase();
+
+    let filtered = applications.filter(app => {
+
+        const matchesSearch =
+            app.name.toLowerCase().includes(search) ||
+            app.developer.toLowerCase().includes(search) ||
+            app.description.toLowerCase().includes(search);
+
+        const matchesCategory =
+            selectedCategory === "all" ||
+            app.category === selectedCategory;
+
+        return matchesSearch && matchesCategory;
+    });
+
+    if(sortSelect.value === "cheap") {
+        filtered.sort((a, b) => a.price - b.price);
+    }
+
+    if(sortSelect.value === "expensive") {
+        filtered.sort((a, b) => b.price - a.price);
+    }
+
+    if(sortSelect.value === "name") {
+        filtered.sort((a, b) =>
+            a.name.localeCompare(b.name)
+        );
+    }
+
+    if(sortSelect.value === "recent") {
+        filtered.sort((a, b) =>
+            new Date(b.date) - new Date(a.date)
+        );
+    }
+
+    results.innerHTML = "";
+
+    if(filtered.length === 0) {
+
+        results.innerHTML = `
+            <div class="empty">
+                <div class="empty-icon">🔎</div>
+                <h3>Aucun résultat</h3>
+                <p>
+                    Aucune application ne correspond
+                    à votre recherche.
+                </p>
+            </div>
+        `;
+
+        return;
+    }
+
+    filtered.forEach(app => {
+
+        const card = document.createElement("article");
+
+        card.className = "app-card";
+
+        card.innerHTML = `
+            <div class="app-top">
+
+                <img
+                    class="app-icon"
+                    src="${app.icon}"
+                    alt=""
+                >
+
+                <div>
+                    <div class="app-name"></div>
+                    <div class="app-developer"></div>
+                </div>
+
+            </div>
+
+            <div class="app-description"></div>
+
+            <div class="app-bottom">
+                <div class="app-price"></div>
+                <div class="app-category"></div>
+            </div>
+        `;
+
+        card.querySelector(".app-name").textContent = app.name;
+        card.querySelector(".app-developer").textContent = app.developer;
+        card.querySelector(".app-description").textContent = app.description;
+        card.querySelector(".app-price").textContent =
+            "$" + Number(app.price).toFixed(2);
+        card.querySelector(".app-category").textContent = app.category;
+
+        card.addEventListener("click", () => {
+            window.location.href =
+                "application-details.html?id=" +
+                encodeURIComponent(app.id);
+        });
+
+        results.appendChild(card);
+    });
+}
+
+document.querySelectorAll(".category").forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        document.querySelectorAll(".category")
+            .forEach(btn => btn.classList.remove("active"));
+
+        button.classList.add("active");
+
+        selectedCategory = button.dataset.category;
+
+        renderApplications();
+    });
+});
+
+searchInput.addEventListener("input", renderApplications);
+sortSelect.addEventListener("change", renderApplications);
+
+renderApplications();
+</script>
+
+</body>
+</html>

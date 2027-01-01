@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b14">
+<title>Mon profil — ARLYX</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #090b14;
+    color: white;
+    min-height: 100vh;
+    padding: 25px 15px;
+}
+
+.background {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.glow {
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    filter: blur(120px);
+    opacity: .2;
+}
+
+.glow.one {
+    background: #7046ff;
+    top: -150px;
+    left: -100px;
+}
+
+.glow.two {
+    background: #087cff;
+    bottom: -150px;
+    right: -100px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.back {
+    color: #a78bff;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.profile-card {
+    background: rgba(20, 23, 38, .96);
+    border: 1px solid #292d42;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,.3);
+}
+
+.cover {
+    height: 150px;
+    background: linear-gradient(120deg, #4524a8, #1768b8, #7046ff);
+    position: relative;
+}
+
+.profile-header {
+    padding: 0 30px 25px;
+    position: relative;
+}
+
+.avatar-area {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    margin-top: -55px;
+    margin-bottom: 20px;
+}
+
+.avatar-wrapper {
+    position: relative;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 5px solid #141726;
+    background: linear-gradient(135deg, #8758ff, #287cff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 38px;
+    font-weight: bold;
+    overflow: hidden;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.photo-button {
+    background: #252a40;
+    border: 1px solid #414965;
+    color: white;
+    border-radius: 8px;
+    padding: 9px 12px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.profile-name {
+    font-size: 25px;
+    margin-bottom: 7px;
+}
+
+.username {
+    color: #9b83ff;
+    font-size: 13px;
+}
+
+.member-since {
+    color: #777f98;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.section {
+    padding: 25px 30px;
+    border-top: 1px solid #292d42;
+}
+
+.section-title {
+    font-size: 16px;
+    margin-bottom: 22px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group.full {
+    grid-column: 1 / -1;
+}
+
+label {
+    color: #aeb3c8;
+    font-size: 12px;
+}
+
+input, textarea, select {
+    width: 100%;
+    background: #101321;
+    border: 1px solid #30354b;
+    border-radius: 9px;
+    padding: 12px;
+    color: white;
+    font-size: 13px;
+    outline: none;
+    font-family: inherit;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: #8057ff;
+}
+
+input:disabled {
+    opacity: .65;
+    cursor: not-allowed;
+}
+
+textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.primary-button {
+    background: linear-gradient(110deg, #7549f5, #347cff);
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.secondary-button {
+    background: #252a40;
+    color: #c5c9dc;
+    border: 1px solid #414965;
+    padding: 13px 22px;
+    border-radius: 9px;
+    font-size: 13px;
+}
+
+.logout {
+    color: #ff777f;
+    background: transparent;
+    border: 1px solid #71353e;
+    padding: 12px 18px;
+    border-radius: 9px;
+    font-size: 13px;
+}
+
+.status {
+    color: #75dba6;
+    font-size: 12px;
+    margin-top: 15px;
+    display: none;
+}
+
+.footer {
+    text-align: center;
+    color: #555d73;
+    font-size: 11px;
+    margin-top: 25px;
+}
+
+@media(max-width: 550px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full {
+        grid-column: auto;
+    }
+
+    .profile-header {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .section {
+        padding: 22px 20px;
+    }
+
+    .profile-name {
+        font-size: 22px;
+    }
+
+    .cover {
+        height: 120px;
+    }
+
+    .avatar {
+        width: 95px;
+        height: 95px;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+
+    .actions button {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="background">
+    <div class="glow one"></div>
+    <div class="glow two"></div>
+</div>
+
+<div class="container">
+
+    <header class="topbar">
+        <div class="logo">ARLYX</div>
+        <a href="index.html" class="back">← Retour à l'accueil</a>
+    </header>
+
+    <main class="profile-card">
+
+        <div class="cover"></div>
+
+        <div class="profile-header">
+
+            <div class="avatar-area">
+
+                <div class="avatar-wrapper">
+                    <div class="avatar" id="avatar">A</div>
+                </div>
+
+                <label class="photo-button" for="photoInput">
+                    📷 Modifier la photo
+                </label>
+
+                <input type="file" id="photoInput"
+                       accept="image/*" hidden>
+
+            </div>
+
+            <h1 class="profile-name" id="displayName">
+                Votre nom
+            </h1>
+
+            <p class="username" id="displayUsername">
+                @utilisateur
+            </p>
+
+            <p class="member-since">
+                Membre ARLYX depuis <span id="memberDate"></span>
+            </p>
+
+        </div>
+
+        <form id="profileForm">
+
+            <section class="section">
+
+                <h2 class="section-title">Informations personnelles</h2>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="firstName">Prénom</label>
+                        <input type="text" id="firstName"
+                               placeholder="Votre prénom" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lastName">Nom</label>
+                        <input type="text" id="lastName"
+                               placeholder="Votre nom" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="username">Nom d'utilisateur</label>
+                        <input type="text" id="username"
+                               placeholder="nom_utilisateur" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Adresse e-mail</label>
+                        <input type="email" id="email"
+                               placeholder="nom@exemple.com" disabled>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="birthDate">Date de naissance</label>
+                        <input type="date" id="birthDate">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="country">Pays</label>
+                        <select id="country">
+                            <option value="">Sélectionner un pays</option>
+                            <option>Émirats arabes unis</option>
+                            <option>France</option>
+                            <option>Belgique</option>
+                            <option>Suisse</option>
+                            <option>Canada</option>
+                            <option>Maroc</option>
+                            <option>Algérie</option>
+                            <option>Tunisie</option>
+                            <option>Autre</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="bio">À propos de moi</label>
+                        <textarea id="bio"
+                                  maxlength="300"
+                                  placeholder="Présentez-vous en quelques mots..."></textarea>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="section">
+
+                <div class="actions">
+
+                    <button type="submit" class="primary-button">
+                        Enregistrer les modifications
+                    </button>
+
+                    <button type="reset" class="secondary-button">
+                        Annuler
+                    </button>
+
+                    <button type="button" class="logout" id="logout">
+                        Déconnexion
+                    </button>
+
+                </div>
+
+                <p class="status" id="status">
+                    Modifications enregistrées localement.
+                </p>
+
+            </section>
+
+        </form>
+
+    </main>
+
+    <footer class="footer">
+        © 2026 ARLYX — Tous droits réservés.
+    </footer>
+
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+
+$("memberDate").textContent =
+    new Intl.DateTimeFormat("fr-FR", {
+        month: "long",
+        year: "numeric"
+    }).format(new Date());
+
+function updatePreview() {
+    const first = $("firstName").value.trim();
+    const last = $("lastName").value.trim();
+    const username = $("username").value.trim();
+
+    $("displayName").textContent =
+        (first + " " + last).trim() || "Votre nom";
+
+    $("displayUsername").textContent =
+        username ? "@" + username.replace(/^@/, "") : "@utilisateur";
+
+    const avatar = $("avatar");
+    if (!avatar.querySelector("img")) {
+        avatar.textContent = first
+            ? first.charAt(0).toUpperCase()
+            : "A";
+    }
+}
+
+["firstName", "lastName", "username"].forEach(id => {
+    $(id).addEventListener("input", updatePreview);
+});
+
+$("photoInput").addEventListener("change", event => {
+    const file = event.target.files[0];
+
+    if (!file) return;
+
+    if (!file.type.startsWith("image/")) {
+        alert("Veuillez sélectionner une image.");
+        return;
+    }
+
+    if (file.size > 5 * 1024 * 1024) {
+        alert("La photo ne doit pas dépasser 5 Mo.");
+        return;
+    }
+
+    const reader = new FileReader();
+
+    reader.onload = () => {
+        $("avatar").innerHTML =
+            `<img src="${reader.result}" alt="Photo de profil">`;
+    };
+
+    reader.readAsDataURL(file);
+});
+
+$("profileForm").addEventListener("submit", event => {
+    event.preventDefault();
+
+    updatePreview();
+
+    $("status").textContent =
+        "Aperçu mis à jour. La sauvegarde du compte sera configurée ultérieurement.";
+
+    $("status").style.display = "block";
+});
+
+$("profileForm").addEventListener("reset", () => {
+    setTimeout(updatePreview, 0);
+});
+
+$("logout").addEventListener("click", () => {
+    if (confirm("Voulez-vous vraiment vous déconnecter ?")) {
+        window.location.href = "login.html";
+    }
+});
+</script>
+
+</body>
+</html>

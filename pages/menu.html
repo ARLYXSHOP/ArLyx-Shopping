@@ -1,0 +1,356 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu | ARLYX</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:Arial,sans-serif;
+  background:#0b0d16;
+  color:#f5f5fa;
+  min-height:100vh;
+}
+a{text-decoration:none;color:inherit}
+.header{
+  position:sticky;
+  top:0;
+  z-index:10;
+  background:#111421;
+  border-bottom:1px solid #252a3d;
+  padding:17px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.logo{
+  font-size:25px;
+  font-weight:900;
+  letter-spacing:2px;
+  background:linear-gradient(90deg,#9b72ff,#52baff);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+.close{
+  width:40px;height:40px;
+  border:1px solid #30364d;
+  border-radius:12px;
+  background:#1b2030;
+  color:white;
+  font-size:23px;
+  cursor:pointer;
+}
+.container{
+  width:min(100%,650px);
+  margin:0 auto;
+  padding:22px 16px 45px;
+}
+.profile{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  padding:18px;
+  background:linear-gradient(135deg,#191b30,#151d31);
+  border:1px solid #303653;
+  border-radius:18px;
+  margin-bottom:22px;
+}
+.avatar{
+  width:55px;height:55px;
+  border-radius:50%;
+  background:linear-gradient(135deg,#8155ed,#358de9);
+  display:grid;
+  place-items:center;
+  font-size:25px;
+}
+.profile-info{flex:1;min-width:0}
+.profile-info h2{font-size:17px;margin-bottom:5px}
+.profile-info p{font-size:12px;color:#9da5bc}
+.arrow{font-size:23px;color:#9b83ff}
+.section-title{
+  font-size:13px;
+  color:#929bb4;
+  margin:24px 5px 12px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+.search-box{margin-bottom:20px}
+.search-box input{
+  width:100%;
+  padding:15px 17px;
+  border-radius:13px;
+  border:1px solid #30364d;
+  outline:none;
+  background:#151a29;
+  color:white;
+  font-size:14px;
+}
+.search-box input:focus{border-color:#9270ff}
+.shortcuts{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:11px;
+}
+.shortcut{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:15px 12px;
+  border-radius:14px;
+  background:#151a29;
+  border:1px solid #252c41;
+  transition:.2s;
+}
+.shortcut:hover{
+  background:#20263a;
+  border-color:#8064e8;
+  transform:translateY(-2px);
+}
+.icon{
+  width:39px;height:39px;
+  flex-shrink:0;
+  border-radius:12px;
+  display:grid;
+  place-items:center;
+  font-size:19px;
+  background:#292542;
+}
+.shortcut-text{min-width:0}
+.shortcut-text strong{
+  display:block;
+  font-size:13px;
+  margin-bottom:4px;
+}
+.shortcut-text small{
+  display:block;
+  color:#8992aa;
+  font-size:10px;
+}
+.menu-list{
+  background:#151a29;
+  border:1px solid #252c41;
+  border-radius:15px;
+  overflow:hidden;
+}
+.menu-item{
+  display:flex;
+  align-items:center;
+  gap:13px;
+  padding:15px;
+  border-bottom:1px solid #252c41;
+  transition:.2s;
+}
+.menu-item:last-child{border-bottom:none}
+.menu-item:hover{background:#20263a}
+.menu-item .icon{width:36px;height:36px}
+.menu-item span:nth-child(2){font-size:13px;flex:1}
+.item-arrow{color:#737d98;font-size:19px}
+.developer-card{
+  margin-top:22px;
+  padding:19px;
+  border:1px solid #4b3b80;
+  border-radius:16px;
+  background:linear-gradient(135deg,#211a3d,#17243b);
+}
+.developer-card h3{font-size:16px;margin-bottom:7px}
+.developer-card p{
+  color:#a7acc1;
+  font-size:12px;
+  line-height:1.6;
+  margin-bottom:14px;
+}
+.developer-btn{
+  display:inline-block;
+  padding:11px 16px;
+  border-radius:10px;
+  background:linear-gradient(90deg,#8057e8,#477fe8);
+  color:white;
+  font-size:12px;
+  font-weight:bold;
+}
+.logout{
+  display:block;
+  width:100%;
+  margin-top:20px;
+  padding:15px;
+  border-radius:13px;
+  border:1px solid #713b4b;
+  background:#291923;
+  color:#ff8296;
+  font-weight:bold;
+  font-size:13px;
+  cursor:pointer;
+}
+.no-results{
+  display:none;
+  text-align:center;
+  padding:25px;
+  color:#8992aa;
+  font-size:13px;
+}
+.footer{
+  text-align:center;
+  color:#626b83;
+  font-size:11px;
+  margin-top:28px;
+}
+@media(max-width:390px){
+  .shortcuts{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body><header class="header">
+  <div class="logo">ARLYX</div>
+  <button class="close" onclick="history.back()" aria-label="Fermer">×</button>
+</header><main class="container">  <a href="profile.html" class="profile">
+    <div class="avatar">👤</div>
+    <div class="profile-info">
+      <h2>Mon profil</h2>
+      <p>Gérer mes informations personnelles</p>
+    </div>
+    <span class="arrow">›</span>
+  </a>  <div class="search-box">
+    <input type="search" id="menuSearch" placeholder="🔍 Rechercher dans le menu..." oninput="filterMenu()">
+  </div>  <h3 class="section-title">Mes raccourcis</h3>  <div class="shortcuts"><a href="index.html" class="shortcut">
+  <span class="icon">🏠</span>
+  <span class="shortcut-text">
+    <strong>Accueil</strong>
+    <small>Page principale</small>
+  </span>
+</a>
+
+<a href="applications.html" class="shortcut">
+  <span class="icon">📱</span>
+  <span class="shortcut-text">
+    <strong>Applications</strong>
+    <small>Découvrir les applications</small>
+  </span>
+</a>
+
+<a href="categories.html" class="shortcut">
+  <span class="icon">🗂️</span>
+  <span class="shortcut-text">
+    <strong>Catégories</strong>
+    <small>Explorer les catégories</small>
+  </span>
+</a>
+
+<a href="favorites.html" class="shortcut">
+  <span class="icon">❤️</span>
+  <span class="shortcut-text">
+    <strong>Favoris</strong>
+    <small>Mes applications préférées</small>
+  </span>
+</a>
+
+<a href="downloads.html" class="shortcut">
+  <span class="icon">⬇️</span>
+  <span class="shortcut-text">
+    <strong>Téléchargements</strong>
+    <small>Mes téléchargements</small>
+  </span>
+</a>
+
+<a href="developer.html" class="shortcut">
+  <span class="icon">👨‍💻</span>
+  <span class="shortcut-text">
+    <strong>Espace développeur</strong>
+    <small>Publier mes applications</small>
+  </span>
+</a>
+
+<a href="creator-earnings.html" class="shortcut">
+  <span class="icon">💎</span>
+  <span class="shortcut-text">
+    <strong>Mon solde</strong>
+    <small>Gains et revenus du créateur</small>
+  </span>
+</a>
+
+  </div>  <div class="no-results" id="noResults">
+    Aucun résultat trouvé.
+  </div>  <h3 class="section-title">Collaboration ARLYX</h3><div class="shortcuts">
+<a href="messages.html" class="shortcut"><span class="icon">💬</span><span class="shortcut-text"><strong>Messages</strong><small>Discuter avec clients et créateurs</small></span></a>
+<a href="my-projects.html" class="shortcut"><span class="icon">🧩</span><span class="shortcut-text"><strong>Mes projets</strong><small>Commandes et collaborations</small></span></a>
+<a href="project-workspace.html" class="shortcut"><span class="icon">🛡️</span><span class="shortcut-text"><strong>Workspace sécurisé</strong><small>Financement et livraisons</small></span></a>
+<a href="creator-reputation.html" class="shortcut"><span class="icon">✦</span><span class="shortcut-text"><strong>Réputation créateur</strong><small>Approbations et recommandations</small></span></a>
+</div>
+<h3 class="section-title">Autres fonctionnalités</h3>  <div class="menu-list"><a href="my-applications.html" class="menu-item">
+  <span class="icon">📦</span>
+  <span>Mes applications</span>
+  <span class="item-arrow">›</span>
+</a>
+
+<a href="reviews.html" class="menu-item">
+  <span class="icon">⭐</span>
+  <span>Mes avis</span>
+  <span class="item-arrow">›</span>
+</a>
+
+<a href="settings.html" class="menu-item">
+  <span class="icon">⚙️</span>
+  <span>Paramètres</span>
+  <span class="item-arrow">›</span>
+</a>
+
+<a href="security.html" class="menu-item">
+  <span class="icon">🔐</span>
+  <span>Sécurité et confidentialité</span>
+  <span class="item-arrow">›</span>
+</a>
+
+<a href="help.html" class="menu-item">
+  <span class="icon">❓</span>
+  <span>Aide et assistance</span>
+  <span class="item-arrow">›</span>
+</a>
+
+<a href="about.html" class="menu-item">
+  <span class="icon">ℹ️</span>
+  <span>À propos d'ARLYX</span>
+  <span class="item-arrow">›</span>
+</a>
+
+  </div>  <div class="developer-card">
+    <h3>🚀 Développez avec ARLYX</h3>
+    <p>
+      Partagez vos créations avec la communauté.
+      Publiez vos applications et développez votre activité.
+    </p>
+    <a href="developer.html" class="developer-btn">
+      Accéder à l'espace développeur →
+    </a>
+  </div>  <button class="logout" onclick="logout()">
+    ↪ Déconnexion
+  </button>  <div class="footer">
+    ARLYX · Votre espace personnel
+  </div></main><script>
+function filterMenu(){
+  const input=document.getElementById("menuSearch");
+  const query=input.value.toLowerCase().trim();
+
+  const items=document.querySelectorAll(".menu-item,.shortcut");
+  let visible=0;
+
+  items.forEach(item=>{
+    const text=item.innerText.toLowerCase();
+    const match=text.includes(query);
+
+    item.style.display=match?"flex":"none";
+
+    if(match) visible++;
+  });
+
+  document.getElementById("noResults").style.display=
+    visible===0?"block":"none";
+}
+
+function logout(){
+  const confirmLogout=confirm("Voulez-vous vraiment vous déconnecter ?");
+
+  if(confirmLogout){
+    window.location.href="login.html";
+  }
+}
+</script></body>
+</html>
