@@ -458,98 +458,63 @@ button {
 </div>
 
 <script src="../assets/js/arlyx-image-optimizer.js"></script>
-<script>
+<script type="module">
+import { supabase, showAuthMessage } from "../assets/js/arlyx-supabase.js";
 const $ = id => document.getElementById(id);
-
-$("memberDate").textContent =
-    new Intl.DateTimeFormat("fr-FR", {
-        month: "long",
-        year: "numeric"
-    }).format(new Date());
-
-let currentPhoto = "";\n\nfunction updatePreview() {
-    const first = $("firstName").value.trim();
-    const last = $("lastName").value.trim();
-    const username = $("username").value.trim();
-
-    $("displayName").textContent =
-        (first + " " + last).trim() || "Votre nom";
-
-    $("displayUsername").textContent =
-        username ? "@" + username.replace(/^@/, "") : "@utilisateur";
-
-    const avatar = $("avatar");
-    if (!avatar.querySelector("img")) {
-        avatar.textContent = first
-            ? first.charAt(0).toUpperCase()
-            : "A";
-    }
+let session=null, currentPhotoPath="", selectedPhoto=null;
+$("memberDate").textContent=new Intl.DateTimeFormat("fr-FR",{month:"long",year:"numeric"}).format(new Date());
+function updatePreview(){
+ const first=$("firstName").value.trim(),last=$("lastName").value.trim(),username=$("username").value.trim();
+ $("displayName").textContent=(first+" "+last).trim()||"Votre nom";
+ $("displayUsername").textContent=username?"@"+username.replace(/^@/,""):"@utilisateur";
+ if(!$("avatar").querySelector("img")) $("avatar").textContent=first?first.charAt(0).toUpperCase():"A";
 }
-
-["firstName", "lastName", "username"].forEach(id => {
-    $(id).addEventListener("input", updatePreview);
+["firstName","lastName","username"].forEach(id=>$(id).addEventListener("input",updatePreview));
+$("photoInput").addEventListener("change",async e=>{
+ let file=e.target.files[0];if(!file)return;
+ if(!file.type.startsWith("image/")||file.size>5*1024*1024){showAuthMessage($("status"),"Choisissez une image de 5 Mo maximum.");return;}
+ try{if(window.ARLYXMedia)file=await window.ARLYXMedia.optimizeImage(file,{maxSide:1200,quality:.82});}catch(err){console.warn(err);}
+ selectedPhoto=file;const preview=URL.createObjectURL(file);$("avatar").innerHTML='<img src="'+preview+'" alt="Photo de profil">';
 });
-
-$("photoInput").addEventListener("change", async event => {
-    let file = event.target.files[0];
-
-    if (!file) return;
-
-    if (!file.type.startsWith("image/")) {
-        alert("Veuillez sélectionner une image.");
-        return;
-    }
-
-    if (file.size > 5 * 1024 * 1024) {
-        alert("La photo ne doit pas dépasser 5 Mo.");
-        return;
-    }
-
-    try {
-        file = await window.ARLYXMedia.optimizeImage(file,{maxSide:1200,quality:0.82});
-        const transfer = new DataTransfer();
-        transfer.items.add(file);
-        event.target.files = transfer.files;
-    } catch (error) {
-        console.warn("Compression de la photo impossible, image originale conservée.",error);
-    }
-
-    const reader = new FileReader();
-    reader.onload = () => {
-        currentPhoto=reader.result;
-        $("avatar").innerHTML =
-            `<img src="${reader.result}" alt="Photo de profil">`;
-    };
-    reader.readAsDataURL(file);
+async function loadProfile(){
+ const {data:{session:active},error}=await supabase.auth.getSession();
+ if(error||!active){location.href="login.html?next="+encodeURIComponent(location.pathname);return;}
+ session=active;$("email").value=active.user.email||"";
+ const {data:p,error:loadError}=await supabase.from("arlyx_member_profiles").select("*").eq("user_id",active.user.id).maybeSingle();
+ if(loadError){showAuthMessage($("status"),"Impossible de charger le profil : "+loadError.message);return;}
+ const meta=active.user.user_metadata||{};
+ const profile=p||{};
+ const values={firstName:profile.first_name??meta.first_name??"",lastName:profile.last_name??meta.last_name??"",username:profile.username??"",birthDate:profile.birth_date??meta.birth_date??"",country:profile.country??"",bio:profile.bio??"",publicEmail:profile.public_email??"",whatsapp:profile.whatsapp??"",telegram:profile.telegram??"",website:profile.website??""};
+ Object.entries(values).forEach(([id,value])=>{if($(id))$(id).value=value||"";});
+ currentPhotoPath=profile.avatar_path||"";
+ if(currentPhotoPath){const {data}=supabase.storage.from("arlyx-avatars").getPublicUrl(currentPhotoPath);$("avatar").innerHTML='<img src="'+data.publicUrl+'" alt="Photo de profil">';}
+ localStorage.setItem("arlyx_account_role",profile.account_role||"client");
+ updatePreview();
+}
+$("profileForm").addEventListener("submit",async event=>{
+ event.preventDefault();if(!session)return;
+ const button=$("profileForm").querySelector('button[type="submit"]');if(button){button.disabled=true;button.textContent="Enregistrement…";}
+ try{
+  if(selectedPhoto){
+   const ext=(selectedPhoto.name.split(".").pop()||"jpg").toLowerCase().replace(/[^a-z0-9]/g,"")||"jpg";
+   const path=session.user.id+"/avatar."+ext;
+   const {error:uploadError}=await supabase.storage.from("arlyx-avatars").upload(path,selectedPhoto,{upsert:true,contentType:selectedPhoto.type,cacheControl:"3600"});
+   if(uploadError)throw uploadError;currentPhotoPath=path;
+  }
+  const first=$("firstName").value.trim(),last=$("lastName").value.trim();
+  const row={user_id:session.user.id,first_name:first,last_name:last,display_name:(first+" "+last).trim(),username:$("username").value.trim().replace(/^@/,"")||null,birth_date:$("birthDate").value||null,country:$("country").value,bio:$("bio").value.trim(),avatar_path:currentPhotoPath,account_role:localStorage.getItem("arlyx_account_role")||"client",public_profile:true,contact_public:!!$("publicEmail").value.trim()||!!$("whatsapp").value.trim()||!!$("telegram").value.trim()||!!$("website").value.trim(),public_email:$("publicEmail").value.trim(),whatsapp:$("whatsapp").value.trim(),telegram:$("telegram").value.trim(),website:$("website").value.trim(),updated_at:new Date().toISOString()};
+  const {error}=await supabase.from("arlyx_member_profiles").upsert(row,{onConflict:"user_id"});if(error)throw error;
+  selectedPhoto=null;localStorage.setItem("arlyx_user_profile",JSON.stringify({...row,avatar:currentPhotoPath}));
+  $("status").textContent="Profil synchronisé avec votre compte ARLYX."; $("status").style.display="block";
+ }catch(error){showAuthMessage($("status"),error.message||"Enregistrement impossible.");}
+ finally{if(button){button.disabled=false;button.textContent="Enregistrer les modifications";}}
 });
-
-$("profileForm").addEventListener("submit", event => {
-    event.preventDefault();
-
-    updatePreview();
-
-    const profile={};
-    ["firstName","lastName","username","email","birthDate","country","bio","publicEmail","whatsapp","telegram","website"].forEach(id=>profile[id]=$(id).value.trim());
-    profile.name=(profile.firstName+" "+profile.lastName).trim();
-    profile.avatar=currentPhoto;
-    profile.role=localStorage.getItem("arlyx_account_role")||"client";
-    localStorage.setItem("arlyx_user_profile",JSON.stringify(profile));
-    localStorage.setItem("arlyx_developer_profile",JSON.stringify(profile));
-    $("status").textContent="Profil enregistré sur cet appareil.";
-
-    $("status").style.display = "block";
-});
-
-$("profileForm").addEventListener("reset", () => {
-    setTimeout(updatePreview, 0);
-});
-
-function loadSavedProfile() {\n    let p = {};\n    try { p = JSON.parse(localStorage.getItem("arlyx_developer_profile") || localStorage.getItem("arlyx_user_profile") || "{}"); } catch(e) {}\n    ["firstName","lastName","username","email","birthDate","country","bio"].forEach(id => { if (p[id] !== undefined) $(id).value = p[id]; });\n    currentPhoto = p.avatar || p.avatarUrl || p.photo || "";
-    ["publicEmail","whatsapp","telegram","website"].forEach(id=>{if(p[id]!==undefined)$(id).value=p[id];});\n    updatePreview();\n}\n\n$("avatar").addEventListener("click", () => {\n    if (!currentPhoto) return;\n    $("largePhoto").src = currentPhoto;\n    $("photoViewer").style.display = "flex";\n});\n$("closePhoto").addEventListener("click", () => $("photoViewer").style.display = "none");\n$("photoViewer").addEventListener("click", e => { if (e.target === $("photoViewer")) $("photoViewer").style.display = "none"; });\nloadSavedProfile();\n\n$("logout").addEventListener("click", () => {
-    if (confirm("Voulez-vous vraiment vous déconnecter ?")) {
-        window.location.href = "login.html";
-    }
-});
+$("profileForm").addEventListener("reset",()=>setTimeout(updatePreview,0));
+$("avatar").addEventListener("click",()=>{if(!$("avatar").querySelector("img"))return;$("largePhoto").src=$("avatar").querySelector("img").src;$("photoViewer").style.display="flex";});
+$("closePhoto").addEventListener("click",()=>$("photoViewer").style.display="none");
+$("photoViewer").addEventListener("click",e=>{if(e.target===$("photoViewer"))$("photoViewer").style.display="none";});
+$("logout").addEventListener("click",async()=>{if(confirm("Voulez-vous vraiment vous déconnecter ?")){await supabase.auth.signOut();location.href="login.html";}});
+loadProfile();
 </script>
 
 </body>
